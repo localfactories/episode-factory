@@ -5,8 +5,9 @@
 #   /episode-factory     docs/episode-factory.html
 #   /ad-factory/...      the Ad Factory studio - served by ITS OWN Worker (_AD_FACTORY/worker); its more specific route
 #                        wins over the /* below
-# Deployed by .github/workflows/site.yml on every push that changes docs/ (needs the repo secrets CLOUDFLARE_API_TOKEN
-# and CLOUDFLARE_ACCOUNT_ID - his to add), or by hand from his terminal:  wrangler deploy  (in this folder).
+# Deployed BY CLOUDFLARE ITSELF on every push to main (Workers Builds: the repo is connected in the Worker's Settings >
+# Builds, through the Cloudflare GitHub app on this one repository - no key kept anywhere; 30 Nov 2026). By hand, from
+# his terminal: python C:\SleepAnchorage\_pipeline_tools\deploy_site.py
 name = "local-factories-site"
 compatibility_date = "2026-11-01"
 workers_dev = true
