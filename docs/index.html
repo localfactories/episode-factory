@@ -16,7 +16,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   var tagged = (/[?&](utm_[a-z]+|gclid|gbraid|wbraid|msclkid|ttclid|aff)=/i.test(s) || /[?&]ref=[0-9a-f]{64}(&|$)/i.test(s))
                && !/[?&]utm_campaign=lf-/i.test(s);
   var old = /^#(how|need|pricing|faq|demo|run|why|subscribe-here)$/.test(h);
-  if (tagged || old) location.replace("episode-factory.html" + s + h);
+  if (tagged || old) location.replace("/episode-factory" + s + h);
 })();</script>
 <title>Local Factories — studio work, made on your own PC</title>
 <meta name="description" content="Local Factories makes Windows apps that do a studio's work on your own PC and NVIDIA graphics card. Episode Factory turns a written script into a narrated 4K film; Voice Factory turns any text into a checked narration with subtitles - and dubs, changes voices and makes music. Ad Factory turns your photos or your website into a premium video ad on your phone or computer, in seven languages.">
@@ -447,8 +447,8 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     <a class="brand" href="#top"><img src="icon-192.png" width="30" height="30" alt=""> Local Factories</a>
     <nav aria-label="Sections">
       <a href="#apps">Apps</a>
-      <a href="episode-factory.html" data-goatcounter-click="home-ef-nav">Episode Factory</a>
-      <a href="voice-factory.html" data-goatcounter-click="home-vf-nav">Voice Factory</a>
+      <a href="/episode-factory" data-goatcounter-click="home-ef-nav">Episode Factory</a>
+      <a href="/voice-factory" data-goatcounter-click="home-vf-nav">Voice Factory</a>
       <a href="#app-af" data-goatcounter-click="home-af-nav">Ad Factory</a>
       <a href="#questions">Questions</a>
       <a href="mailto:support@local-factories.com">Contact</a>
@@ -478,55 +478,55 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     <div class="wrap" id="apps">
       <div class="apps">
     <article class="app" id="app-ef" data-reveal>
-      <a class="app-visual" href="episode-factory.html" data-goatcounter-click="home-ef-picture" aria-label="Episode Factory">
+      <a class="app-visual" href="/episode-factory" data-goatcounter-click="home-ef-picture" aria-label="Episode Factory">
         <div class="window"><div class="bar"><img src="img/ef-icon.png" alt="" width="16" height="16">Episode Factory<span class="ctl" aria-hidden="true"><svg viewBox="0 0 10 10"><line x1="0" y1="5" x2="10" y2="5"/></svg><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9"/></svg><svg viewBox="0 0 10 10"><line x1="0" y1="0" x2="10" y2="10"/><line x1="10" y1="0" x2="0" y2="10"/></svg></span></div><img class="shot-img" src="img/run.webp" alt="Episode Factory — the program's own window" width="2000" height="1162"></div>
         <span class="inset inset-film"><img src="img/still-3.webp" alt="" width="640" height="360" loading="lazy"><span class="tag"><svg class="ico"><use href="#i-film"/></svg>4K film</span></span>
       </a>
       <div class="app-body">
         <p class="app-kicker">For faceless YouTube channels</p>
-        <h2 class="app-name"><img src="img/ef-icon.png" alt="" width="36" height="36"><a href="episode-factory.html" data-goatcounter-click="home-ef-name">Episode Factory</a></h2>
+        <h2 class="app-name"><img src="img/ef-icon.png" alt="" width="36" height="36"><a href="/episode-factory" data-goatcounter-click="home-ef-name">Episode Factory</a></h2>
         <p class="app-line">A written script in. <em>A narrated, long-form 4K film out.</em></p>
         <p class="app-text">Give it ten to fifteen seconds of a voice once. Then paste a script and press Run: every line narrated, the footage picked sentence by sentence and the whole film rendered in 4K on your own PC — with the title, description, chapters and tags ready to paste.</p>
         <ul class="points"><li><svg class="ico"><use href="#i-check"/></svg>No per-minute voice bills</li><li><svg class="ico"><use href="#i-check"/></svg>No editing timeline</li><li><svg class="ico"><use href="#i-check"/></svg>No limit on length</li></ul>
         <p class="app-price"><b>£19</b> a month, unlimited <span class="free">7 days free, no card</span></p>
         <div class="actions">
-          <a class="btn btn-primary" href="episode-factory.html" data-goatcounter-click="home-ef-see">See Episode Factory<svg class="ico"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-primary" href="/episode-factory" data-goatcounter-click="home-ef-see">See Episode Factory<svg class="ico"><use href="#i-arrow"/></svg></a>
           <a class="btn btn-ghost" href="https://episode-factory-keys.usage-worker.workers.dev/download" data-checkout="https://localfactories.lemonsqueezy.com/checkout/buy/d30ed21a-2f1c-40e4-926b-7a47c9bbd35d" data-app="EpisodeFactory" data-goatcounter-click="home-ef-trial"><svg class="ico"><use href="#i-download"/></svg>Try it free</a>
         </div>
       </div>
     </article>
     <article class="app" id="app-vf" data-reveal>
-      <a class="app-visual" href="voice-factory.html" data-goatcounter-click="home-vf-picture" aria-label="Voice Factory">
+      <a class="app-visual" href="/voice-factory" data-goatcounter-click="home-vf-picture" aria-label="Voice Factory">
         <div class="window"><div class="bar"><img src="img/vf-icon.png" alt="" width="16" height="16">Voice Factory<span class="ctl" aria-hidden="true"><svg viewBox="0 0 10 10"><line x1="0" y1="5" x2="10" y2="5"/></svg><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9"/></svg><svg viewBox="0 0 10 10"><line x1="0" y1="0" x2="10" y2="10"/><line x1="10" y1="0" x2="0" y2="10"/></svg></span></div><img class="shot-img" src="img/vf-studio.webp" alt="Voice Factory — the program's own window" width="1440" height="900"></div>
         <span class="inset inset-audio"><span class="t"><svg class="ico"><use href="#i-ear"/></svg>St Kilda — narration ready</span><span class="wave"><i style="height:25%"></i><i style="height:39%"></i><i style="height:61%"></i><i style="height:83%"></i><i style="height:50%"></i><i style="height:72%"></i><i style="height:94%"></i><i style="height:67%"></i><i style="height:42%"></i><i style="height:78%"></i><i style="height:100%"></i><i style="height:83%"></i><i style="height:56%"></i><i style="height:33%"></i><i style="height:67%"></i><i style="height:89%"></i><i style="height:75%"></i><i style="height:47%"></i><i style="height:28%"></i><i style="height:58%"></i><i style="height:86%"></i><i style="height:97%"></i><i style="height:69%"></i><i style="height:44%"></i><i class="later" style="height:61%"></i><i class="later" style="height:81%"></i><i class="later" style="height:53%"></i><i class="later" style="height:31%"></i><i class="later" style="height:50%"></i><i class="later" style="height:75%"></i><i class="later" style="height:92%"></i><i class="later" style="height:64%"></i><i class="later" style="height:39%"></i><i class="later" style="height:56%"></i><i class="later" style="height:83%"></i><i class="later" style="height:72%"></i></span><span class="m"><span>1 h 51 min</span><span class="ok">488 of 488 checked</span></span></span>
       </a>
       <div class="app-body">
         <p class="app-kicker">For narrators, audiobooks and long videos</p>
-        <h2 class="app-name"><img src="img/vf-icon.png" alt="" width="36" height="36"><a href="voice-factory.html" data-goatcounter-click="home-vf-name">Voice Factory</a></h2>
+        <h2 class="app-name"><img src="img/vf-icon.png" alt="" width="36" height="36"><a href="/voice-factory" data-goatcounter-click="home-vf-name">Voice Factory</a></h2>
         <p class="app-line">Any text in. <em>A checked narration out.</em></p>
         <p class="app-text">Give it ten to fifteen seconds of a voice once. Then paste a script or open a book: every sentence is read in that voice and listened to again — a missing or wrong word is recorded again, a stumble or a gap is cut. With subtitles in your own words.</p>
         <ul class="points"><li><svg class="ico"><use href="#i-check"/></svg>Every sentence listened to</li><li><svg class="ico"><use href="#i-check"/></svg>Dubbing, speech to text, clean audio</li><li><svg class="ico"><use href="#i-check"/></svg>A voice changer and music</li></ul>
         <p class="app-price"><b>£9</b> a month, unlimited <span class="free">7 days free, no card</span></p>
         <div class="actions">
-          <a class="btn btn-primary" href="voice-factory.html" data-goatcounter-click="home-vf-see">See Voice Factory<svg class="ico"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-primary" href="/voice-factory" data-goatcounter-click="home-vf-see">See Voice Factory<svg class="ico"><use href="#i-arrow"/></svg></a>
           <a class="btn btn-ghost" href="https://voice-factory-keys.usage-worker.workers.dev/download" data-checkout="https://localfactories.lemonsqueezy.com/checkout/buy/b77baa4e-236e-497d-9c43-af5af82ef697" data-app="VoiceFactory" data-goatcounter-click="home-vf-trial"><svg class="ico"><use href="#i-download"/></svg>Try it free</a>
         </div>
       </div>
     </article>
     <article class="app wide" id="app-af" data-reveal>
-      <a class="app-visual" href="https://ad-factory.usage-worker.workers.dev/" data-goatcounter-click="home-af-picture" aria-label="Ad Factory">
+      <a class="app-visual" href="/ad-factory/" data-goatcounter-click="home-af-picture" aria-label="Ad Factory">
         <span class="stack"><span class="window"><div class="bar"><img src="img/af-icon.png" alt="" width="16" height="16">Ad Factory<span class="ctl" aria-hidden="true"><svg viewBox="0 0 10 10"><line x1="0" y1="5" x2="10" y2="5"/></svg><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9"/></svg><svg viewBox="0 0 10 10"><line x1="0" y1="0" x2="10" y2="10"/><line x1="10" y1="0" x2="0" y2="10"/></svg></span></div><img class="shot-img" src="img/af-studio.webp" alt="Ad Factory — the studio" width="1440" height="900" loading="lazy"></span>
         <span class="inset inset-phone"><video src="img/af-ad.mp4" poster="img/af-ad.jpg" width="432" height="768" muted loop playsinline autoplay preload="metadata" aria-label="An ad made with Ad Factory"></video></span></span>
       </a>
       <div class="app-body">
         <p class="app-kicker">For every small business<span class="new">New</span></p>
-        <h2 class="app-name"><img src="img/af-icon.png" alt="" width="36" height="36"><a href="https://ad-factory.usage-worker.workers.dev/" data-goatcounter-click="home-af-name">Ad Factory</a></h2>
+        <h2 class="app-name"><img src="img/af-icon.png" alt="" width="36" height="36"><a href="/ad-factory/" data-goatcounter-click="home-af-name">Ad Factory</a></h2>
         <p class="app-line">Your photos or your website in. <em>A premium video ad out.</em></p>
         <p class="app-text">Add a few photos or video clips — or just your website's address. Ad Factory sets your words in a premium style, cuts every picture on the music's beat and makes the ad in seconds, on your phone or your computer. In seven languages, with offers, customer reviews and a QR code.</p>
         <ul class="points"><li><svg class="ico"><use href="#i-check"/></svg>Nothing to install, your photos stay with you</li><li><svg class="ico"><use href="#i-check"/></svg>7 languages, Arabic and Chinese included</li><li><svg class="ico"><use href="#i-check"/></svg>A safe music library of 48 tracks</li></ul>
         <p class="app-price"><b>Free</b> to make ads &middot; Pro &pound;4.99 a month <span class="free">Opens in your browser</span></p>
         <div class="actions">
-          <a class="btn btn-primary" href="https://ad-factory.usage-worker.workers.dev/" data-goatcounter-click="home-af-open">Open Ad Factory<svg class="ico"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-primary" href="/ad-factory/" data-goatcounter-click="home-af-open">Open Ad Factory<svg class="ico"><use href="#i-arrow"/></svg></a>
         </div>
         <p class="app-soon">On Android and on your computer now &middot; in Google Play soon</p>
       </div>
@@ -586,9 +586,9 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     <div>
       <h4>Apps</h4>
       <ul>
-        <li><a href="episode-factory.html">Episode Factory</a></li>
-        <li><a href="voice-factory.html">Voice Factory</a></li>
-        <li><a href="https://ad-factory.usage-worker.workers.dev/">Ad Factory</a></li>
+        <li><a href="/episode-factory">Episode Factory</a></li>
+        <li><a href="/voice-factory">Voice Factory</a></li>
+        <li><a href="/ad-factory/">Ad Factory</a></li>
       </ul>
     </div>
     <div>

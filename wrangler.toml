@@ -1,0 +1,20 @@
+# The website local-factories.com on Cloudflare (30 Nov 2026, his "Yes" to moving the whole site there).
+# docs/ is served exactly as it is: no code runs, so pages cost nothing and load from Cloudflare everywhere.
+#   /                    the home page (docs/index.html)
+#   /voice-factory       docs/voice-factory.html   (/voice-factory.html forwards here by itself, tags and all)
+#   /episode-factory     docs/episode-factory.html
+#   /ad-factory/...      the Ad Factory studio - served by ITS OWN Worker (_AD_FACTORY/worker); its more specific route
+#                        wins over the /* below
+# Deployed by .github/workflows/site.yml on every push that changes docs/ (needs the repo secrets CLOUDFLARE_API_TOKEN
+# and CLOUDFLARE_ACCOUNT_ID - his to add), or by hand from his terminal:  wrangler deploy  (in this folder).
+name = "local-factories-site"
+compatibility_date = "2026-11-01"
+workers_dev = true
+routes = [
+  { pattern = "local-factories.com/*", zone_name = "local-factories.com" },
+  { pattern = "www.local-factories.com/*", zone_name = "local-factories.com" },
+]
+
+[assets]
+directory = "./docs"
+html_handling = "auto-trailing-slash"
