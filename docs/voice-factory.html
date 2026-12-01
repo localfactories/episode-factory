@@ -541,7 +541,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
         <h2>Episode Factory</h2>
       </div>
       <div class="card other" data-reveal>
-        <div><h3>A written script in. A narrated, long-form 4K film out.</h3><p>The same voice and the same check, plus footage found sentence by sentence and a finished 4K film with its title, description, chapters and tags. £19 a month, 7 days free.</p></div>
+        <div><h3>A written script in. A narrated, long-form 4K film out.</h3><p>The same voice and the same check, plus footage found sentence by sentence and a finished 4K film with its title, description, chapters and tags. £19 a month + VAT, 7 days free.</p></div>
         <a class="btn btn-ghost" href="/episode-factory" data-goatcounter-click="vf-to-ef">See Episode Factory</a>
       </div>
     </div>
@@ -607,10 +607,13 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   (function () {
     var m = /[?&]ref=([0-9a-f]{64})(?:&|$)/.exec(location.search);
     if (!m) return;
-    document.querySelectorAll('a[href*="lemonsqueezy.com/checkout/buy/"]').forEach(function (a) {
+    // (1 Dec 2026) the subscription is sold through Stripe: its payment link carries the reference as client_reference_id
+    // (a Lemon Squeezy checkout, while any is left, as its custom data)
+    document.querySelectorAll('a[href*="buy.stripe.com/"], a[href*="lemonsqueezy.com/checkout/buy/"]').forEach(function (a) {
       try {
         var u = new URL(a.href);
-        u.searchParams.set("checkout[custom][ref]", m[1]);
+        if (u.hostname === "buy.stripe.com") u.searchParams.set("client_reference_id", m[1]);
+        else u.searchParams.set("checkout[custom][ref]", m[1]);
         a.href = u.toString();
       } catch (e) {}
     });
