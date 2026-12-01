@@ -1,15 +1,15 @@
 {
   "product": "EpisodeFactory",
-  "version": "3.6.5",
-  "date": "2026-11-27",
+  "version": "3.6.6",
+  "date": "2026-12-01",
   "applies_from": "",
-  "file": "EpisodeFactory_update_3.6.5_2026-11-27.7z",
+  "file": "EpisodeFactory_update_3.6.6_2026-12-01.7z",
   "format": "7z",
-  "zip": "EpisodeFactory_3.6.5_2026-11-27.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.6.5_2026-11-27.7z",
-  "size": 7411299,
-  "sha256": "23a0c0095da9db5f7a3936e19a9a0340d239c47395833ebf95ede8fce1187b26",
-  "notes": "",
+  "zip": "EpisodeFactory_3.6.6_2026-12-01.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.6.6_2026-12-01.7z",
+  "size": 7415683,
+  "sha256": "08258411d2f6f681ea618a6ea61003a7467fda23b76bd36b149717dfb3111709",
+  "notes": "Adding your narrator's voice now asks you to confirm it is your own voice, or that you have the speaker's written permission.",
   "python": [
     "3.12",
     "3.14"
