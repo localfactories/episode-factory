@@ -1,15 +1,15 @@
 {
   "product": "VoiceFactory",
-  "version": "1.4.9",
+  "version": "1.5.0",
   "date": "2026-12-02",
   "applies_from": "",
-  "file": "VoiceFactory_update_1.4.9_2026-12-02.7z",
+  "file": "VoiceFactory_update_1.5.0_2026-12-02.7z",
   "format": "7z",
-  "zip": "VoiceFactory_1.4.9_2026-12-02.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.4.9_2026-12-02.7z",
-  "size": 6908707,
-  "sha256": "14effba95a9118193357b081ff0eb68c91bb89a6d51989dd8d3f1efabfdd9e2c",
-  "notes": "First downloads fetch only the models this PC uses: one copy of each translator, and the music engine without the parts your card never sings with.",
+  "zip": "VoiceFactory_1.5.0_2026-12-02.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.5.0_2026-12-02.7z",
+  "size": 6911699,
+  "sha256": "21fc048678fa565a03bd01feb98d6b493a872fcd9f21a5c43a435569f0c5bd6b",
+  "notes": "Each translator downloads once as one file and then works with no internet; the first song downloads only the music parts your card uses; a finished job always shows its result at once.",
   "python": [
     "3.12",
     "3.14"
