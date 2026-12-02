@@ -1,15 +1,15 @@
 {
   "product": "EpisodeFactory",
-  "version": "3.6.8",
-  "date": "2026-12-01",
+  "version": "3.6.9",
+  "date": "2026-12-02",
   "applies_from": "",
-  "file": "EpisodeFactory_update_3.6.8_2026-12-01.7z",
+  "file": "EpisodeFactory_update_3.6.9_2026-12-02.7z",
   "format": "7z",
-  "zip": "EpisodeFactory_3.6.8_2026-12-01.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.6.8_2026-12-01.7z",
-  "size": 7415731,
-  "sha256": "4adefe1913c96bb6c7391a956149bcbcce3c0188f32527c319096d09bdeedcc9",
-  "notes": "",
+  "zip": "EpisodeFactory_3.6.9_2026-12-02.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.6.9_2026-12-02.7z",
+  "size": 7390787,
+  "sha256": "d62dd0b08052933d48d185beaec8e51beb56cc0981f01b2a378ba76ab63455d4",
+  "notes": "One voice engine: IndexTTS-2.5 only. The old IndexTTS2 studio route is gone; a config that still names the old engine now speaks through IndexTTS-2.5.",
   "python": [
     "3.12",
     "3.14"
