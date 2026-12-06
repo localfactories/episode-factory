@@ -1,0 +1,9 @@
+# (6 Dec 2026, security review) every page of local-factories.com: never framed by another site, no guessing of file
+# types, https remembered by the browser, nothing passed on beyond the site's own address, no camera/microphone/place.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Content-Security-Policy: frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), usb=(), payment=()
+  Strict-Transport-Security: max-age=31536000
