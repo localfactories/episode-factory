@@ -1,18 +1,18 @@
 {
   "product": "EpisodeFactory",
-  "version": "3.7.1",
+  "version": "3.7.2",
   "date": "2026-12-06",
   "applies_from": "",
-  "file": "EpisodeFactory_update_3.7.1_2026-12-06.7z",
+  "file": "EpisodeFactory_update_3.7.2_2026-12-06.7z",
   "format": "7z",
-  "zip": "EpisodeFactory_3.7.1_2026-12-06.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.7.1_2026-12-06.7z",
+  "zip": "EpisodeFactory_3.7.2_2026-12-06.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.7.2_2026-12-06.7z",
   "size": 7444483,
-  "sha256": "fb97c64504a67fb09fc2ebe20ae16d635d3de26c00cb4b7f22f3ade12b5136f7",
-  "notes": "Security update. Prices are now shown with VAT included.",
+  "sha256": "9a7540b026404d76ef43f2aa0bb79cba85799e65d907a02e874e13a75aa452b5",
+  "notes": "Security improvements; prices are shown with tax included.",
   "python": [
     "3.12",
     "3.14"
   ],
-  "signature": "9d825c8ed47aa2299dfedaa6799e0d4e39d630d098f13091f4ae1717bbad635d7e9789b057ba03b5a2a444f539ff733f5865d3d5cca13a09b6d3871b9ceccb0cb3094694f99235f1294e6dda2fdbe805e0e8c7121caad551fd1c45ef263a5e9e2daed763f937bf75c31613e1d3bd200a6b8d6711550a8b67b36bc86fd4ee4cb542425c64d1a13be3cb52ab779b971ff7321abb5bb41d46afad207665c6b068c9c0d2ee9cfbbc298cf97caee31a5da9333f9030c5a045db04d6780186d3db3c49d45506d8390e0ae3cbcbaaef886418af365a7cb6ea284e3b2acef38604df663367c8383ef5e48a6c294c0057ec72ac10a9cb3ba4d514d817811ad4bc4601a4e7"
+  "signature": "fc73414a0ffbabc9f472b914d94342374e1a56fc6403c1288892d9648b699b13cadbb34aa47ee80a21be5e49ff5479c4290251ad98c29b5a1afae16b3203a039a0e81c7544cbd4ffed67fe68fbff47ef2a7b91286c82924137dd68598ca1804b59e04f1896805ec9151af9f5d48cfbbac164be96d4f6cfdc92f3f3b258d39b905a044bb4b92fb8aabaee97a697595defdebd173bda4b292c1f7c0b4b59fe745dd5cf184a25e0c1d743849f51fd3c670300696fff4f43cfa3268952a5e6f17b6717e7773d69b3885bed7dd7c5eeb4d7f93c3e4d290a00bcd20fb8639908d44d3bd3ae10b8f8d6c20c8c7f3ff479a137bc6eb251dce0890dfc1abdbf0fbb08ccb"
 }
