@@ -297,7 +297,11 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   .sample { display:flex; flex-direction:column; gap:12px; padding:22px; border-radius:16px; background:var(--panel, #11151a);
             border:1px solid rgba(255,255,255,.07); }
   .sample audio { width:100%; }
-  .sample .what { font-size:14px; opacity:.8; }
+  .sample .what { font-size:15px; opacity:.9; margin:0; }
+  .sample .what b { color:#e9b65a; }
+  .hero-stage .sample { margin-top:26px; }
+  .how-shot { max-width:1010px; margin:52px auto 0; }
+  .how-shot figcaption { text-align:center; color:var(--muted); font-size:14px; margin-top:16px; }
   .langs { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; justify-content:center; }
   .langs.fmts { justify-content:flex-start; }
   .langs span { padding:6px 14px; border-radius:99px; border:1px solid rgba(233,182,90,.35); color:#e9b65a; font-size:14px; }
@@ -356,18 +360,22 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
         </ul>
         <div class="actions">
           <a class="btn btn-primary" href="https://local-factories.com/voice-factory/download" data-app="VoiceFactory" data-goatcounter-click="vf-trial-hero"><svg class="ico"><use href="#i-download"/></svg><span class="dl-label">Download free – 7 days, no card</span></a>
-          <a class="btn btn-ghost" href="#sample" data-goatcounter-click="vf-sample-button"><svg class="ico solid"><use href="#i-play"/></svg>Hear a sample</a>
+          <a class="btn btn-ghost" href="#demo" data-goatcounter-click="vf-demo-button" onclick="playDemo(); return false;"><svg class="ico solid"><use href="#i-play"/></svg>Watch the demo</a>
         </div>
         <p class="reassure" data-phone-note="On a phone? Voice Factory runs on a Windows PC – the button sends this page to your PC. After the 7 days it is £9 a month + VAT, unlimited.">No payment card, no email – it downloads straight away. For Windows 10 or 11 with an NVIDIA graphics card of 8 GB or more. After the 7 days it is £9 a month + VAT, unlimited.</p>
     </div>
     <div class="wrap hero-stage">
       <figure>
-        <div class="frame"><img src="img/vf-studio.webp" alt="The Voice Factory studio: a 20,445-word sleep documentary, all 488 parts recorded and checked, with its MP3, WAV, subtitles and text ready" width="1440" height="900" fetchpriority="high"></div>
-        <figcaption>The studio after one real run: a full sleep documentary, every one of its 488 parts listened to and passed.</figcaption>
+        <!-- (6 Dec 2026, the owner: "voice factory is only photo no demo ?!") the demo plays here, like Episode
+             Factory's: a picture until pressed, then YouTube's privacy-enhanced player (his approved Advert 2) -->
+        <div class="frame">
+          <a class="player" id="demo" href="https://youtu.be/e_1aFDG2PxQ" data-goatcounter-click="vf-demo-thumbnail" onclick="playDemo(); return false;" aria-label="Play the demo"><img src="img/vf-demo-thumbnail.jpg" alt="Voice Factory demo — any text in your voice, any video in another language, any recording in a new voice, your words as a song" width="1280" height="720" fetchpriority="high"><span class="play"><svg class="ico solid"><use href="#i-play"/></svg></span></a>
+        </div>
+        <figcaption>The demo, one minute: any text in your voice, any video in another language, any recording in a new voice — and your words as a song.</figcaption>
       </figure>
       <div class="sample" id="sample">
+        <p class="what"><b>Hear it:</b> the first minute of a real narration Voice Factory made — a sleep documentary of 1 hour 51 minutes, nothing edited by hand.</p>
         <audio controls preload="metadata" data-goatcounter-click="vf-sample-play"><source src="img/vf-sample.flac" type="audio/flac"><source src="img/vf-sample.mp3" type="audio/mpeg"></audio>
-        <p class="what">The first minute of that narration, as Voice Factory made it — nothing edited by hand.</p>
       </div>
       <div class="needs">
         <svg class="ico"><use href="#i-monitor"/></svg>
@@ -416,6 +424,10 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
         <div class="card step" data-reveal><p class="no">03 · MAKE</p><svg class="ico"><use href="#i-ear"/></svg><h3>Recorded, listened to, repaired</h3><p>Every part is recorded, checked word by word and fixed. Then it is joined, the loudness is levelled, and the subtitles are written.</p></div>
         <div class="card step" data-reveal><p class="no">04 · FILES</p><svg class="ico"><use href="#i-download"/></svg><h3>Ready to use</h3><p>WAV, MP3, M4A, SRT and VTT subtitles and the text — for a video, a podcast, an audiobook or a course.</p></div>
       </div>
+      <figure class="how-shot" data-reveal>
+        <div class="frame"><img src="img/vf-studio.webp" alt="The Voice Factory studio: a 20,445-word sleep documentary, all 488 parts recorded and checked, with its MP3, WAV, subtitles and text ready" width="1440" height="900" loading="lazy"></div>
+        <figcaption>The studio after one real run: a full sleep documentary, every one of its 488 parts listened to and passed.</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -598,6 +610,21 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   <p class="legal-links"><a href="/my-plan">My plan</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms and refunds</a></p></div>
 </footer>
 <script>
+  // the demo plays here, on the page: the picture is swapped for YouTube's privacy-enhanced player only when pressed
+  function playDemo() {
+    var p = document.getElementById("demo");
+    if (!p || p.querySelector("iframe")) return;
+    var f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/e_1aFDG2PxQ?autoplay=1&rel=0&playsinline=1";
+    f.title = "Voice Factory demo";
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    f.allowFullscreen = true;
+    p.replaceChildren(f);
+    p.removeAttribute("href");
+    p.onclick = null;
+    p.style.cursor = "default";
+    p.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
   // sections arrive as they are reached; with no script, or where the reader asks for less motion, everything is simply there
   (function () {
     var items = document.querySelectorAll("[data-reveal]");
