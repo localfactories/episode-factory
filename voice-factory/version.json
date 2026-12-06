@@ -1,18 +1,18 @@
 {
   "product": "VoiceFactory",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "date": "2026-12-06",
   "applies_from": "",
-  "file": "VoiceFactory_update_1.5.2_2026-12-06.7z",
+  "file": "VoiceFactory_update_1.5.3_2026-12-06.7z",
   "format": "7z",
-  "zip": "VoiceFactory_1.5.2_2026-12-06.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.5.2_2026-12-06.7z",
-  "size": 6951395,
-  "sha256": "b61ed25d983b047b7433e41d7f9637f43c934361529e604561d85ce98e59415c",
-  "notes": "Security update. Prices are now shown with VAT included.",
+  "zip": "VoiceFactory_1.5.3_2026-12-06.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.5.3_2026-12-06.7z",
+  "size": 6950467,
+  "sha256": "187e82d962f062da9946c4551f7fb20be284236ba1f1fd66cb29422c9505ab36",
+  "notes": "Security improvements; prices are shown with tax included.",
   "python": [
     "3.12",
     "3.14"
   ],
-  "signature": "86bcb2fae4971a37bb2ce831f287ebed8619c1a682c340f1981acc221fc996c2c0e2e412f5bc6c5fb7d42846e2391b7106eae902dc75d0035f290407c164c13741866e0e8415bb73c2389ca7f21fbdf0e0154c9c5ca527637319f92cad5ec6aaca9395cfbf1bb2c8365d830ae6e1b3cf084374a42e47ae4479ddae69e40fabb770c8087a69865e38d88f65d559a3a01e7b51121bb2306324085bf4383f5578eb0eb3ee31cb2e4eee167656f4c4ea7bcdd30252d02146625184eb5e221cc4a49fdc92251bf6f27a51b0c4562ec50275dd45424485412fb1e9403f3f4bd2f3387739887b84aeb032ec156180704a20142753fcfa6709f93eee63cd77c08e999505"
+  "signature": "762a43cfc1e9fc0842351ed99388563c4cf58249ada68aac89c127915a35330669cdf20db90df52f3152c06de9dd3a5b6f568560e1c59f89fccb40aad8e8a3e648b79bc15c8672f688a38ae5931a7dd04b2de85cf914a3e6cd4e4214e9e4468a4ef17ec87f7e5d08366302525060a48916e53addd4f0be9e0c7485261691d4302806c98a36d6499cf1c2c4f471d3ccde04ce3f3a7caecc690a194adf6d74468412576563f6cd6ba824cae284bea6fcf077fc10e1b5e495df6fe606543aca62ea578dab8f3fcc5f4d1e1f81ebf59e771939b29c680993f1752df726a7c899abfd2e1dc63aaf63837877c36d101ba3418786e1df144503348d51aa831ec78735c7"
 }
