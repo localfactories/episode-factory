@@ -1,18 +1,18 @@
 {
   "product": "EpisodeFactory",
-  "version": "3.7.0",
+  "version": "3.7.1",
   "date": "2026-12-06",
   "applies_from": "",
-  "file": "EpisodeFactory_update_3.7.0_2026-12-06.7z",
+  "file": "EpisodeFactory_update_3.7.1_2026-12-06.7z",
   "format": "7z",
-  "zip": "EpisodeFactory_3.7.0_2026-12-06.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.7.0_2026-12-06.7z",
-  "size": 7442563,
-  "sha256": "f237df967e093d8a98753dd8c9c91a7dba41f608d24f8c2b37e27fb51fec79c5",
-  "notes": "Signed updates; move your plan to a new PC with your email; nothing sent about your computer",
+  "zip": "EpisodeFactory_3.7.1_2026-12-06.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.7.1_2026-12-06.7z",
+  "size": 7444483,
+  "sha256": "fb97c64504a67fb09fc2ebe20ae16d635d3de26c00cb4b7f22f3ade12b5136f7",
+  "notes": "Security update. Prices are now shown with VAT included.",
   "python": [
     "3.12",
     "3.14"
   ],
-  "signature": "175441dff15f4a425e0467ae7fa242bd8a1a0e744a6682bde5c91a8d59afbc4393bfe56b04465da2d5ee07c3a4e4f3317be3589b347ddfdfb102d361e7795217a94b7ca13945a17a158f56162f22645497591951f482451f7fa4cb1900fc3142ec05142ec128314a542e8ae5d2f017562c02a2ba2acbe75f35bba6a1afab28149480bd388ac81c5748f86272d41af51d6b9debf355002dbd48c549f769aff9d8572201e715799d29acbc11d30436f0492051b2494f1a05b119216b91f80895063e9f2bd03f325c11c4d2570143be0ec3d5c8f7a9ccd2946cf11c1e0b9856729ecc46f458557b6f356840a0d5c13ae92ae1ded1fecc934714f3e752dbb312dcad"
+  "signature": "9d825c8ed47aa2299dfedaa6799e0d4e39d630d098f13091f4ae1717bbad635d7e9789b057ba03b5a2a444f539ff733f5865d3d5cca13a09b6d3871b9ceccb0cb3094694f99235f1294e6dda2fdbe805e0e8c7121caad551fd1c45ef263a5e9e2daed763f937bf75c31613e1d3bd200a6b8d6711550a8b67b36bc86fd4ee4cb542425c64d1a13be3cb52ab779b971ff7321abb5bb41d46afad207665c6b068c9c0d2ee9cfbbc298cf97caee31a5da9333f9030c5a045db04d6780186d3db3c49d45506d8390e0ae3cbcbaaef886418af365a7cb6ea284e3b2acef38604df663367c8383ef5e48a6c294c0057ec72ac10a9cb3ba4d514d817811ad4bc4601a4e7"
 }
