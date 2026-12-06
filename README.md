@@ -3,7 +3,7 @@
 **A written script and 10-15 seconds of a voice in. A finished, narrated 4K documentary out - any length, any
 style, made entirely on your own Windows PC and NVIDIA graphics card.**
 
-[![Episode Factory demo - a written script becomes a narrated 4K film](docs/demo-thumbnail.jpg)](https://youtu.be/CytSaWRcsCs)
+[![Episode Factory demo - a written script becomes a narrated 4K film](docs/img/ef-demo-thumbnail.jpg)](https://youtu.be/CytSaWRcsCs)
 
 ▶ [Watch the 3-minute demo](https://youtu.be/CytSaWRcsCs) · 🌐 [Website and free 7-day trial, no card](https://local-factories.com/?utm_source=github&utm_campaign=readme)
 
