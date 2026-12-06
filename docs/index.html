@@ -354,12 +354,8 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   .wave i.later { background: rgba(255, 255, 255, .18); }
   .inset-audio .m { display: flex; justify-content: space-between; gap: 10px; color: var(--muted); font-size: 12px; }
   .inset-audio .ok { color: #8fd6a0; }
-  /* a card whose picture is its demo film: the same height as the other cards' program window (16:10 + its bar), the
-     film's picture centred on the dark of its own edges */
-  .app-visual.poster .player { aspect-ratio: auto; height: 0; padding-top: calc(62.5% + 32px); border-radius: 14px 14px 0 0;
-    background: #0b0c0f; box-shadow: 0 30px 80px -40px #000; }
-  .app-visual.poster .player img { position: absolute; inset: 0; object-fit: contain; }
-  .app-visual.poster .player .play { left: 75%; top: 48%; }   /* on the film frame in the picture, clear of its words */
+  /* a card whose picture is its demo film (6 Dec 2026): the whole 16:9 picture, a play button, the film plays in the card */
+  .app-visual.poster .player { border-radius: 14px 14px 0 0; box-shadow: 0 30px 80px -40px #000; }
   .app-body { display: flex; flex-direction: column; flex: 1; padding: 30px 32px 32px; }
   .app-kicker { margin: 0 0 12px; color: var(--amber); font: 650 12.5px/1.3 var(--font); letter-spacing: .14em; text-transform: uppercase; }
   .app-name { display: flex; align-items: center; gap: 12px; margin: 0 0 12px; font: 700 2rem/1.1 var(--display); letter-spacing: -.025em; }
@@ -498,9 +494,8 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     <div class="wrap" id="apps">
       <div class="apps">
     <article class="app" id="app-ef" data-reveal>
-      <a class="app-visual" href="/episode-factory" data-goatcounter-click="home-ef-picture" aria-label="Episode Factory">
-        <div class="window"><div class="bar"><img src="img/ef-icon.png" alt="" width="16" height="16">Episode Factory<span class="ctl" aria-hidden="true"><svg viewBox="0 0 10 10"><line x1="0" y1="5" x2="10" y2="5"/></svg><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9"/></svg><svg viewBox="0 0 10 10"><line x1="0" y1="0" x2="10" y2="10"/><line x1="10" y1="0" x2="0" y2="10"/></svg></span></div><img class="shot-img" src="img/run.webp" alt="Episode Factory — the program's own window" width="2000" height="1162"></div>
-        <span class="inset inset-film"><img src="img/still-3.webp" alt="A frame from a 4K film made with Episode Factory" width="640" height="360" loading="lazy"><span class="tag"><svg class="ico"><use href="#i-film"/></svg>4K film</span></span>
+      <a class="app-visual poster" href="/episode-factory#demo" data-goatcounter-click="home-ef-demo" onclick="playIn(this, 'CytSaWRcsCs', 'Episode Factory demo'); return false;" aria-label="Play the Episode Factory demo">
+        <span class="player"><img src="demo-thumbnail.jpg" alt="Episode Factory demo — a written script becomes a narrated 4K film" width="1280" height="720"><span class="play"><svg class="ico solid"><use href="#i-play"/></svg></span></span>
       </a>
       <div class="app-body">
         <p class="app-kicker">For faceless YouTube channels</p>
@@ -517,7 +512,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     </article>
     <article class="app" id="app-vf" data-reveal>
       <a class="app-visual poster" href="/voice-factory#demo" data-goatcounter-click="home-vf-demo" onclick="playIn(this, 'e_1aFDG2PxQ', 'Voice Factory demo'); return false;" aria-label="Play the Voice Factory demo">
-        <span class="player"><img src="img/vf-demo-thumbnail.jpg" alt="Voice Factory demo — any text in your voice, any video in another language, any recording in a new voice, your words as a song" width="1280" height="720"><span class="play"><svg class="ico solid"><use href="#i-play"/></svg></span></span>
+        <span class="player"><img src="img/vf-demo-thumbnail.jpg" alt="Voice Factory demo — any text in your voice, any video in another language, any recording in a new voice, your words as a song" width="1280" height="720"><span class="play" style="left:75%;top:46%"><svg class="ico solid"><use href="#i-play"/></svg></span></span>
       </a>
       <div class="app-body">
         <p class="app-kicker">For narrators, audiobooks and long videos</p>
