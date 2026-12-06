@@ -1,17 +1,18 @@
 {
   "product": "EpisodeFactory",
-  "version": "3.6.9",
-  "date": "2026-12-02",
+  "version": "3.7.0",
+  "date": "2026-12-06",
   "applies_from": "",
-  "file": "EpisodeFactory_update_3.6.9_2026-12-02.7z",
+  "file": "EpisodeFactory_update_3.7.0_2026-12-06.7z",
   "format": "7z",
-  "zip": "EpisodeFactory_3.6.9_2026-12-02.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.6.9_2026-12-02.7z",
-  "size": 7390787,
-  "sha256": "d62dd0b08052933d48d185beaec8e51beb56cc0981f01b2a378ba76ab63455d4",
-  "notes": "One voice engine: IndexTTS-2.5 only. The old IndexTTS2 studio route is gone; a config that still names the old engine now speaks through IndexTTS-2.5.",
+  "zip": "EpisodeFactory_3.7.0_2026-12-06.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.7.0_2026-12-06.7z",
+  "size": 7442563,
+  "sha256": "f237df967e093d8a98753dd8c9c91a7dba41f608d24f8c2b37e27fb51fec79c5",
+  "notes": "Signed updates; move your plan to a new PC with your email; nothing sent about your computer",
   "python": [
     "3.12",
     "3.14"
-  ]
+  ],
+  "signature": "175441dff15f4a425e0467ae7fa242bd8a1a0e744a6682bde5c91a8d59afbc4393bfe56b04465da2d5ee07c3a4e4f3317be3589b347ddfdfb102d361e7795217a94b7ca13945a17a158f56162f22645497591951f482451f7fa4cb1900fc3142ec05142ec128314a542e8ae5d2f017562c02a2ba2acbe75f35bba6a1afab28149480bd388ac81c5748f86272d41af51d6b9debf355002dbd48c549f769aff9d8572201e715799d29acbc11d30436f0492051b2494f1a05b119216b91f80895063e9f2bd03f325c11c4d2570143be0ec3d5c8f7a9ccd2946cf11c1e0b9856729ecc46f458557b6f356840a0d5c13ae92ae1ded1fecc934714f3e752dbb312dcad"
 }
