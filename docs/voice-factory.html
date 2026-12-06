@@ -611,20 +611,21 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
 </footer>
 <script>
   // the demo plays here, on the page: the picture is swapped for YouTube's privacy-enhanced player only when pressed
-  function playDemo() {
-    var p = document.getElementById("demo");
+  function playIn(p, id, title) {
     if (!p || p.querySelector("iframe")) return;
     var f = document.createElement("iframe");
-    f.src = "https://www.youtube-nocookie.com/embed/e_1aFDG2PxQ?autoplay=1&rel=0&playsinline=1";
-    f.title = "Voice Factory demo";
+    f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0&playsinline=1";
+    f.title = title;
     f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
     f.allowFullscreen = true;
-    p.replaceChildren(f);
+    var box = p.querySelector(".player") || p;
+    box.replaceChildren(f);
     p.removeAttribute("href");
     p.onclick = null;
     p.style.cursor = "default";
     p.scrollIntoView({ behavior: "smooth", block: "center" });
   }
+  function playDemo() { playIn(document.getElementById("demo"), "e_1aFDG2PxQ", "Voice Factory demo"); }
   // sections arrive as they are reached; with no script, or where the reader asks for less motion, everything is simply there
   (function () {
     var items = document.querySelectorAll("[data-reveal]");

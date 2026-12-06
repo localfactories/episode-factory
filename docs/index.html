@@ -354,6 +354,12 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   .wave i.later { background: rgba(255, 255, 255, .18); }
   .inset-audio .m { display: flex; justify-content: space-between; gap: 10px; color: var(--muted); font-size: 12px; }
   .inset-audio .ok { color: #8fd6a0; }
+  /* a card whose picture is its demo film: the same height as the other cards' program window (16:10 + its bar), the
+     film's picture centred on the dark of its own edges */
+  .app-visual.poster .player { aspect-ratio: auto; height: 0; padding-top: calc(62.5% + 32px); border-radius: 14px 14px 0 0;
+    background: #0b0c0f; box-shadow: 0 30px 80px -40px #000; }
+  .app-visual.poster .player img { position: absolute; inset: 0; object-fit: contain; }
+  .app-visual.poster .player .play { left: 75%; top: 48%; }   /* on the film frame in the picture, clear of its words */
   .app-body { display: flex; flex-direction: column; flex: 1; padding: 30px 32px 32px; }
   .app-kicker { margin: 0 0 12px; color: var(--amber); font: 650 12.5px/1.3 var(--font); letter-spacing: .14em; text-transform: uppercase; }
   .app-name { display: flex; align-items: center; gap: 12px; margin: 0 0 12px; font: 700 2rem/1.1 var(--display); letter-spacing: -.025em; }
@@ -510,9 +516,8 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
       </div>
     </article>
     <article class="app" id="app-vf" data-reveal>
-      <a class="app-visual" href="/voice-factory" data-goatcounter-click="home-vf-picture" aria-label="Voice Factory">
-        <div class="window"><div class="bar"><img src="img/vf-icon.png" alt="" width="16" height="16">Voice Factory<span class="ctl" aria-hidden="true"><svg viewBox="0 0 10 10"><line x1="0" y1="5" x2="10" y2="5"/></svg><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9"/></svg><svg viewBox="0 0 10 10"><line x1="0" y1="0" x2="10" y2="10"/><line x1="10" y1="0" x2="0" y2="10"/></svg></span></div><img class="shot-img" src="img/vf-studio.webp" alt="Voice Factory — the program's own window" width="1440" height="900"></div>
-        <span class="inset inset-audio"><span class="t"><svg class="ico"><use href="#i-ear"/></svg>St Kilda — narration ready</span><span class="wave"><i style="height:25%"></i><i style="height:39%"></i><i style="height:61%"></i><i style="height:83%"></i><i style="height:50%"></i><i style="height:72%"></i><i style="height:94%"></i><i style="height:67%"></i><i style="height:42%"></i><i style="height:78%"></i><i style="height:100%"></i><i style="height:83%"></i><i style="height:56%"></i><i style="height:33%"></i><i style="height:67%"></i><i style="height:89%"></i><i style="height:75%"></i><i style="height:47%"></i><i style="height:28%"></i><i style="height:58%"></i><i style="height:86%"></i><i style="height:97%"></i><i style="height:69%"></i><i style="height:44%"></i><i class="later" style="height:61%"></i><i class="later" style="height:81%"></i><i class="later" style="height:53%"></i><i class="later" style="height:31%"></i><i class="later" style="height:50%"></i><i class="later" style="height:75%"></i><i class="later" style="height:92%"></i><i class="later" style="height:64%"></i><i class="later" style="height:39%"></i><i class="later" style="height:56%"></i><i class="later" style="height:83%"></i><i class="later" style="height:72%"></i></span><span class="m"><span>1 h 51 min</span><span class="ok">488 of 488 checked</span></span></span>
+      <a class="app-visual poster" href="/voice-factory#demo" data-goatcounter-click="home-vf-demo" onclick="playIn(this, 'e_1aFDG2PxQ', 'Voice Factory demo'); return false;" aria-label="Play the Voice Factory demo">
+        <span class="player"><img src="img/vf-demo-thumbnail.jpg" alt="Voice Factory demo — any text in your voice, any video in another language, any recording in a new voice, your words as a song" width="1280" height="720"><span class="play"><svg class="ico solid"><use href="#i-play"/></svg></span></span>
       </a>
       <div class="app-body">
         <p class="app-kicker">For narrators, audiobooks and long videos</p>
@@ -615,6 +620,21 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   <p class="legal-links"><a href="/my-plan">My plan</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms and refunds</a></p></div>
 </footer>
 <script>
+  // the demo plays here, on the page: the picture is swapped for YouTube's privacy-enhanced player only when pressed
+  function playIn(p, id, title) {
+    if (!p || p.querySelector("iframe")) return;
+    var f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0&playsinline=1";
+    f.title = title;
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    f.allowFullscreen = true;
+    var box = p.querySelector(".player") || p;
+    box.replaceChildren(f);
+    p.removeAttribute("href");
+    p.onclick = null;
+    p.style.cursor = "default";
+    p.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
   // sections arrive as they are reached; with no script, or where the reader asks for less motion, everything is simply there
   (function () {
     var items = document.querySelectorAll("[data-reveal]");
