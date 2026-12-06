@@ -1,18 +1,18 @@
 {
   "product": "EpisodeFactory",
-  "version": "3.7.2",
+  "version": "3.8.0",
   "date": "2026-12-06",
   "applies_from": "",
-  "file": "EpisodeFactory_update_3.7.2_2026-12-06.7z",
+  "file": "EpisodeFactory_update_3.8.0_2026-12-06.7z",
   "format": "7z",
-  "zip": "EpisodeFactory_3.7.2_2026-12-06.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.7.2_2026-12-06.7z",
-  "size": 7444483,
-  "sha256": "9a7540b026404d76ef43f2aa0bb79cba85799e65d907a02e874e13a75aa452b5",
-  "notes": "Security improvements; prices are shown with tax included.",
+  "zip": "EpisodeFactory_3.8.0_2026-12-06.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.8.0_2026-12-06.7z",
+  "size": 17729411,
+  "sha256": "23921044364d4261f9428290d78c5502c5a4cdd89e42a178c675fe71d3e37160",
+  "notes": "The working steps of every episode folder are compiled and check the plan themselves.",
   "python": [
     "3.12",
     "3.14"
   ],
-  "signature": "fc73414a0ffbabc9f472b914d94342374e1a56fc6403c1288892d9648b699b13cadbb34aa47ee80a21be5e49ff5479c4290251ad98c29b5a1afae16b3203a039a0e81c7544cbd4ffed67fe68fbff47ef2a7b91286c82924137dd68598ca1804b59e04f1896805ec9151af9f5d48cfbbac164be96d4f6cfdc92f3f3b258d39b905a044bb4b92fb8aabaee97a697595defdebd173bda4b292c1f7c0b4b59fe745dd5cf184a25e0c1d743849f51fd3c670300696fff4f43cfa3268952a5e6f17b6717e7773d69b3885bed7dd7c5eeb4d7f93c3e4d290a00bcd20fb8639908d44d3bd3ae10b8f8d6c20c8c7f3ff479a137bc6eb251dce0890dfc1abdbf0fbb08ccb"
+  "signature": "1543ab8cd803684f073b51ec5a89370990fb76b9f22f999de496fd8db4de15bbf5fbce4fb8d3f9113a7b42f7b2d4ce6a225080943681b1759a7405bff03f666e579672fe6bd8cfd0f72bd03161b3bb73630adef3ea1eb02fd456e8909a147676f0cd6083c5ca9b983454a4b5aea8dc19fa99347ff906ea9ca10ba4b89e3e88092d2677e9adf634f3b3fb7fae3b400b7a28d10ccf7e0e92003080c1dba91a63cea99c35598a5adf976d4477cc9b6cdac53ca30f64d50c0dae10e80aa92434878791ea30354c093b2fe99622ae35b4e8d30df0d27988db1a5f8abe8b81f6399ccabdd69ca052b627e8ebb7aeaac2e0835c7d1c4fe8f383bed340393a62ab439091"
 }
