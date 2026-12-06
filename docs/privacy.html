@@ -52,6 +52,17 @@
   .top nav a, .top .btn { white-space: nowrap; }
   /* the header stays one line: the section links give way before they would wrap */
   @media (max-width: 1180px) { .top nav { display: none; } .top .btn { margin-left: auto; } }
+  /* (6 Dec 2026, the owner: "my plan should be big visible on top no too tiny hidden at the end of page") My plan is a
+     gold-edged button in the top bar of every page, at every screen width - never only a small footer link */
+  .top .myplan { color: #f5cb7c; border-color: rgba(233, 182, 90, .65); background: rgba(233, 182, 90, .09); }
+  .top .myplan:hover, .top .myplan[aria-current] { color: #ffe0a3; border-color: #e9b65a; background: rgba(233, 182, 90, .18); }
+  .top .myplan + .btn { margin-left: 0 !important; }
+  .top .wrap:has(.myplan) .brand small { display: none; }   /* the bar is 1160 wide: with My plan, the menu needs that room */
+  @media (max-width: 560px) {
+    .top .wrap { gap: 10px; }
+    .top .btn-sm { padding: 9px 12px; font-size: 13.5px; }
+    .top .wrap:has(.myplan + .btn) .brand { font-size: 0; gap: 0; }
+  }
   /* ---- the other Local Factories apps ---- */
   .other { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; }
   @media (max-width: 760px) { .other { grid-template-columns: 1fr; } }
@@ -289,6 +300,7 @@
   .doc li { margin: 6px 0; }
   .doc a { color: #e9b65a; }
   .doc strong { color: #e9edf2; }
+  .doc p.small { font-size: 14.5px; color: #9aa4b0; }
 </style>
 
 </head>
@@ -302,6 +314,7 @@
       <a href="/ad-factory/">Ad Factory</a>
       <a href="mailto:support@local-factories.com">Contact</a>
     </nav>
+    <a class="btn btn-ghost btn-sm myplan" href="/my-plan">My plan</a>
   </div>
 </header>
 <main class="doc">
@@ -330,8 +343,8 @@
 
   <h2>This website</h2>
   <ul>
-    <li><strong>Hosting.</strong> The site is served by Cloudflare, which handles your internet address and browser
-    details to deliver the pages and keep them safe from attacks.</li>
+    <li><strong>Hosting.</strong> The site's host handles your internet address and browser details only to deliver
+    the pages and keep them safe from attacks.</li>
     <li><strong>Visit counting.</strong> We count visits and button presses with GoatCounter, which uses no cookies. It
     records the page, the site that sent you, your browser type, screen size and country &ndash; not who you are.</li>
     <li><strong>The demo video</strong> is a picture until you press it; only then does it load from YouTube's
@@ -402,18 +415,22 @@
   <h2>Moving your plan, and the My plan page</h2>
   <p>When you choose <strong>Move your plan here</strong> in an app, or use the <a href="/my-plan">My plan</a> page, the
   email you type is used only to find your subscription and to send you a 6-digit code, through Resend's email service.
-  The code is kept only in a scrambled form for 15 minutes, and the My plan page's session for 30 minutes. Nobody is
-  told whether an email has a plan.</p>
+  The code is kept only in a scrambled form for 15 minutes, and the My plan page's session for 30 minutes. If no plan
+  was paid for with that email, the email says so instead &ndash; the page itself never shows whether an email has a
+  plan, so only the inbox's owner learns it.</p>
 
   <h2>Email to us</h2>
-  <p>Messages to <a href="mailto:support@local-factories.com">support@local-factories.com</a> reach us through
-  Cloudflare's email routing and are kept in our Google email account, so we can answer you.</p>
+  <p>When you write to <a href="mailto:support@local-factories.com">support@local-factories.com</a>, your message is
+  kept in our mailbox so we can answer you &ndash; and used for nothing else.</p>
 
-  <h2>Questions about your information</h2>
-  <p>Want to see what we hold about you, correct it, or have it removed? Just email
-  <a href="mailto:support@local-factories.com">support@local-factories.com</a> and we will sort it out. Some of the
-  services named here work outside the United Kingdom. You can also contact the UK Information Commissioner's Office
-  at <a href="https://ico.org.uk">ico.org.uk</a>.</p>
+  <h2>Your information</h2>
+  <p>If you only try our apps, we hold nothing that tells us who you are. If you subscribe, we hold only the email you
+  paid with and your plan's details &ndash; just so your payment is right and your plan keeps working.</p>
+  <p>Would you like to see it, change it or have it removed? Just write to
+  <a href="mailto:support@local-factories.com">support@local-factories.com</a> &ndash; we are always happy to help.</p>
+  <p class="small">Some of the services named on this page are outside the United Kingdom. If you are ever unhappy with
+  how your information is looked after, the UK's Information Commissioner's Office is there for you too:
+  <a href="https://ico.org.uk">ico.org.uk</a>.</p>
 </main>
 <footer>
   <div class="wrap foot">

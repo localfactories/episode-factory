@@ -52,6 +52,17 @@
   .top nav a, .top .btn { white-space: nowrap; }
   /* the header stays one line: the section links give way before they would wrap */
   @media (max-width: 1180px) { .top nav { display: none; } .top .btn { margin-left: auto; } }
+  /* (6 Dec 2026, the owner: "my plan should be big visible on top no too tiny hidden at the end of page") My plan is a
+     gold-edged button in the top bar of every page, at every screen width - never only a small footer link */
+  .top .myplan { color: #f5cb7c; border-color: rgba(233, 182, 90, .65); background: rgba(233, 182, 90, .09); }
+  .top .myplan:hover, .top .myplan[aria-current] { color: #ffe0a3; border-color: #e9b65a; background: rgba(233, 182, 90, .18); }
+  .top .myplan + .btn { margin-left: 0 !important; }
+  .top .wrap:has(.myplan) .brand small { display: none; }   /* the bar is 1160 wide: with My plan, the menu needs that room */
+  @media (max-width: 560px) {
+    .top .wrap { gap: 10px; }
+    .top .btn-sm { padding: 9px 12px; font-size: 13.5px; }
+    .top .wrap:has(.myplan + .btn) .brand { font-size: 0; gap: 0; }
+  }
   /* ---- the other Local Factories apps ---- */
   .other { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; }
   @media (max-width: 760px) { .other { grid-template-columns: 1fr; } }
@@ -289,6 +300,7 @@
   .doc li { margin: 6px 0; }
   .doc a { color: #e9b65a; }
   .doc strong { color: #e9edf2; }
+  .doc p.small { font-size: 14.5px; color: #9aa4b0; }
 </style>
 
 </head>
@@ -302,6 +314,7 @@
       <a href="/ad-factory/">Ad Factory</a>
       <a href="mailto:support@local-factories.com">Contact</a>
     </nav>
+    <a class="btn btn-ghost btn-sm myplan" href="/my-plan">My plan</a>
   </div>
 </header>
 <main class="doc">
