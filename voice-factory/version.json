@@ -1,17 +1,18 @@
 {
   "product": "VoiceFactory",
-  "version": "1.5.0",
-  "date": "2026-12-02",
+  "version": "1.5.1",
+  "date": "2026-12-06",
   "applies_from": "",
-  "file": "VoiceFactory_update_1.5.0_2026-12-02.7z",
+  "file": "VoiceFactory_update_1.5.1_2026-12-06.7z",
   "format": "7z",
-  "zip": "VoiceFactory_1.5.0_2026-12-02.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.5.0_2026-12-02.7z",
-  "size": 6911699,
-  "sha256": "21fc048678fa565a03bd01feb98d6b493a872fcd9f21a5c43a435569f0c5bd6b",
-  "notes": "Each translator downloads once as one file and then works with no internet; the first song downloads only the music parts your card uses; a finished job always shows its result at once.",
+  "zip": "VoiceFactory_1.5.1_2026-12-06.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.5.1_2026-12-06.7z",
+  "size": 6947859,
+  "sha256": "e56cc7e49c75c1dab53f6f86ed3215996bf24122606889daa5aaa50d92404bdb",
+  "notes": "Signed updates; move your plan to a new PC with your email; nothing sent about your computer",
   "python": [
     "3.12",
     "3.14"
-  ]
+  ],
+  "signature": "a1c4b8c3ed36a11812e321e907ded183ba4cdc91d2417c2dc80b159d272c8d5d620497e9e98074541ee8bfab9bfad128ae5371ad3ea019eabc3714f6efd8f8f4cd5faee28ca3c815beb3ba7c2bfe5a48823677d1ffbec08295adc8d42537fd7a1ee54145389d97a25e7ff0c260ff1d48c210f5dd1d5abb751b1b3062a52cc1f0f28e7482ee846790c935e220b32c9441cc753c03f93e6828bffc2f95ec95af9c3519711ff3b796109c0c328faee578de590d7aa1397e407b1c7e804317733869c329ad45c06fd6e38c6ad88fcabd3306dbc37ff4b105edd5c91bb0b6ca7efb074f85cc695e6fdca6fe08228c29b59e6b2b6b50f8108864932e948da8c99bba75"
 }
