@@ -57,7 +57,7 @@ style, made entirely on your own Windows PC and NVIDIA graphics card.**
 
 ## Price
 
-One plan: **GBP 19 a month + VAT (GBP 22.80 in the UK), unlimited films of any length.** Try it free for 7 days first - **no card and no email needed**.
+One plan: **GBP 18.99 a month, tax included, unlimited films of any length.** Try it free for 7 days first - **no card and no email needed**.
 [Download the free trial](https://local-factories.com/?utm_source=github&utm_campaign=readme)
 
 Questions: support@local-factories.com · YouTube: [@local.factories](https://www.youtube.com/@local.factories)
