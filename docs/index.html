@@ -295,6 +295,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     .hero-copy > *, .hero-stage { animation: none; }
   }
   @media print { .js [data-reveal] { opacity: 1; transform: none; } }
+  .legal-links{margin-top:10px;font-size:13px;color:#9aa4b0}.legal-links a{color:#9aa4b0;text-decoration:underline;text-underline-offset:3px}.legal-links a:hover{color:#e9edf2}
 </style>
 <style>
   /* ---- the Local Factories home ---- */
@@ -420,6 +421,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   }
   @media (prefers-reduced-motion: reduce) { .home-copy > *, .apps { animation: none; } .app, .inset { transition: none; } }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Local Factories","url":"https://local-factories.com/","logo":"https://local-factories.com/icon-192.png","email":"support@local-factories.com","sameAs":["https://www.youtube.com/@local.factories"],"@id":"https://local-factories.com/#org"},{"@type":"WebSite","@id":"https://local-factories.com/#site","url":"https://local-factories.com/","name":"Local Factories","publisher":{"@id":"https://local-factories.com/#org"}}]}</script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -480,7 +482,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     <article class="app" id="app-ef" data-reveal>
       <a class="app-visual" href="/episode-factory" data-goatcounter-click="home-ef-picture" aria-label="Episode Factory">
         <div class="window"><div class="bar"><img src="img/ef-icon.png" alt="" width="16" height="16">Episode Factory<span class="ctl" aria-hidden="true"><svg viewBox="0 0 10 10"><line x1="0" y1="5" x2="10" y2="5"/></svg><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9"/></svg><svg viewBox="0 0 10 10"><line x1="0" y1="0" x2="10" y2="10"/><line x1="10" y1="0" x2="0" y2="10"/></svg></span></div><img class="shot-img" src="img/run.webp" alt="Episode Factory — the program's own window" width="2000" height="1162"></div>
-        <span class="inset inset-film"><img src="img/still-3.webp" alt="" width="640" height="360" loading="lazy"><span class="tag"><svg class="ico"><use href="#i-film"/></svg>4K film</span></span>
+        <span class="inset inset-film"><img src="img/still-3.webp" alt="A frame from a 4K film made with Episode Factory" width="640" height="360" loading="lazy"><span class="tag"><svg class="ico"><use href="#i-film"/></svg>4K film</span></span>
       </a>
       <div class="app-body">
         <p class="app-kicker">For faceless YouTube channels</p>
@@ -491,7 +493,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
         <p class="app-price"><b>£19</b> a month + VAT, unlimited <span class="free">7 days free, no card</span></p>
         <div class="actions">
           <a class="btn btn-primary" href="/episode-factory" data-goatcounter-click="home-ef-see">See Episode Factory<svg class="ico"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn-ghost" href="https://episode-factory-keys.usage-worker.workers.dev/download" data-app="EpisodeFactory" data-goatcounter-click="home-ef-trial"><svg class="ico"><use href="#i-download"/></svg>Try it free</a>
+          <a class="btn btn-ghost" href="https://local-factories.com/episode-factory/download" data-app="EpisodeFactory" data-goatcounter-click="home-ef-trial"><svg class="ico"><use href="#i-download"/></svg>Try it free</a>
         </div>
       </div>
     </article>
@@ -509,7 +511,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
         <p class="app-price"><b>£9</b> a month + VAT, unlimited <span class="free">7 days free, no card</span></p>
         <div class="actions">
           <a class="btn btn-primary" href="/voice-factory" data-goatcounter-click="home-vf-see">See Voice Factory<svg class="ico"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn-ghost" href="https://voice-factory-keys.usage-worker.workers.dev/download" data-app="VoiceFactory" data-goatcounter-click="home-vf-trial"><svg class="ico"><use href="#i-download"/></svg>Try it free</a>
+          <a class="btn btn-ghost" href="https://local-factories.com/voice-factory/download" data-app="VoiceFactory" data-goatcounter-click="home-vf-trial"><svg class="ico"><use href="#i-download"/></svg>Try it free</a>
         </div>
       </div>
     </article>
@@ -597,7 +599,8 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
       <p>Films made with Episode Factory: <a href="https://www.youtube.com/@local.factories">YouTube — Local Factories</a></p>
     </div>
   </div>
-  <div class="wrap"><p class="legal">Use only your own voice or a voice you have permission to use. Pexels and Pixabay are independent services with their own terms; Local Factories is not affiliated with them. NVIDIA is a trademark of NVIDIA Corporation.</p></div>
+  <div class="wrap"><p class="legal">Use only your own voice or a voice you have permission to use. Pexels and Pixabay are independent services with their own terms; Local Factories is not affiliated with them. NVIDIA is a trademark of NVIDIA Corporation.</p>
+  <p class="legal-links"><a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms and refunds</a></p></div>
 </footer>
 <script>
   // sections arrive as they are reached; with no script, or where the reader asks for less motion, everything is simply there
