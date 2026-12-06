@@ -17,7 +17,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
 <meta property="og:url" content="https://local-factories.com/episode-factory">
 <meta property="og:title" content="Episode Factory — Local Factories">
 <meta property="og:description" content="A written script in, a narrated long-form 4K film out — on your own graphics card. £19 a month + VAT, unlimited, 7-day free trial.">
-<meta property="og:image" content="https://local-factories.com/demo-thumbnail.jpg">
+<meta property="og:image" content="https://local-factories.com/img/ef-demo-thumbnail.jpg">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
@@ -351,9 +351,9 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     <div class="wrap hero-stage">
       <figure>
         <div class="frame">
-          <a class="player" id="demo" href="https://youtu.be/CytSaWRcsCs" data-goatcounter-click="demo-thumbnail" onclick="playDemo(); return false;" aria-label="Play the demo"><img src="demo-thumbnail.jpg" alt="Episode Factory demo — a written script becomes a narrated 4K film" width="1280" height="720" fetchpriority="high"><span class="play"><svg class="ico solid"><use href="#i-play"/></svg></span></a>
+          <a class="player" id="demo" href="https://youtu.be/G_CHzytT53M" data-goatcounter-click="demo-thumbnail" onclick="playDemo(); return false;" aria-label="Play the demo"><img src="img/ef-demo-thumbnail.jpg" alt="Episode Factory demo — a written script becomes a narrated 4K film" width="1280" height="720" fetchpriority="high"><span class="play"><svg class="ico solid"><use href="#i-play"/></svg></span></a>
         </div>
-        <figcaption>The demo, under 3 minutes: one real run from the pasted script to the finished film, with the measured time.</figcaption>
+        <figcaption>The demo, under a minute: paste a script, press Run, and get a narrated 4K film.</figcaption>
       </figure>
         <div class="needs">
           <svg class="ico"><use href="#i-monitor"/></svg>
@@ -557,7 +557,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     var p = document.getElementById("demo");
     if (!p || p.querySelector("iframe")) return;
     var f = document.createElement("iframe");
-    f.src = "https://www.youtube-nocookie.com/embed/CytSaWRcsCs?autoplay=1&rel=0&playsinline=1";
+    f.src = "https://www.youtube-nocookie.com/embed/G_CHzytT53M?autoplay=1&rel=0&playsinline=1";
     f.title = "Episode Factory demo";
     f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
     f.allowFullscreen = true;
