@@ -515,11 +515,11 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
       <div class="plan" data-reveal>
         <div>
           <h3>Voice Factory — unlimited</h3>
-          <div class="price">£8.99<small>a month, tax included</small></div>
+          <div class="price">£8.99<small>a month, tax included</small></div><!--the year's price (subscribe_button.py)--><p class="sb-year-note">or <b>£69</b> a year, tax included – equal to £5.75 a month</p><!--/the year's price-->
           <p class="note">Try it free for 7 days first – no card needed. Subscribe when you want to keep going.</p>
           <div class="actions">
             <a class="btn btn-primary" href="https://local-factories.com/voice-factory/download" data-app="VoiceFactory" data-goatcounter-click="vf-trial-price"><svg class="ico"><use href="#i-download"/></svg><span class="dl-label">Download free – 7 days, no card</span></a>
-            <a class="btn btn-ghost" id="subscribe-here" hidden href="https://buy.stripe.com/dRm6oHbOf7PSc5qaqScwg02" data-goatcounter-click="vf-subscribe-price">Subscribe – £8.99 a month, tax included</a>
+            <a class="btn btn-ghost" id="subscribe-here" hidden href="https://buy.stripe.com/dRm6oHbOf7PSc5qaqScwg02" data-subscribe="vf" data-price="£8.99" data-consent="/account-api/voice-factory/v1/consent/start" data-price-year="£69" data-pay-year="https://buy.stripe.com/eVq8wPf0r2vy3yU8iKcwg07" data-goatcounter-click="vf-subscribe-price">Subscribe – £8.99 a month, tax included</a>
           </div>
           <p class="reassure" id="subscribe-note">Already using it? Subscribe from inside the studio – Setup, "Your plan". Your projects and settings are kept.</p>
         </div>
@@ -533,7 +533,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
           <li><svg class="ico"><use href="#i-check"/></svg><span>One machine at a time · support by email</span></li>
         </ul>
       </div>
-      <p class="fine">Prices in GBP, VAT added at checkout where it applies. Checkout and billing are handled by Stripe, our merchant of record. Nothing is typed to activate the program. Cancel any time at local-factories.com/manage. Voice Factory is a separate subscription from Episode Factory.</p>
+      <p class="fine">Prices in GBP, tax included. Checkout and billing are handled by Stripe, our merchant of record. Nothing is typed to activate the program. Cancel any time at local-factories.com/manage. Voice Factory is a separate subscription from Episode Factory.</p>
     </div>
   </section>
 
@@ -679,36 +679,14 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   .dl-next button { position: absolute; top: 8px; right: 10px; background: none; border: 0; color: #9aa4b0;
                     font-size: 22px; line-height: 1; cursor: pointer; padding: 4px; }
   .dl-next[hidden] { display: none; }
-  /* the one click before a download: the terms' short points, the full terms a press away, one button */
-  .dl-terms { position: fixed; inset: 0; z-index: 300; display: flex; align-items: center; justify-content: center;
-              padding: 22px; background: rgba(5,6,9,.78); backdrop-filter: blur(6px); }
-  .dl-terms[hidden] { display: none; }
-  .dl-terms-box { width: min(600px, 100%); max-height: 92vh; overflow: auto; padding: 26px 26px 22px; border-radius: 20px;
-                  background: #14181e; border: 1px solid rgba(233,182,90,.35); box-shadow: 0 24px 70px rgba(0,0,0,.6);
-                  color: #e9edf2; text-align: left; }
-  .dl-terms-box h3 { margin: 0 0 14px; font-size: 21px; color: #fff; }
-  .dl-terms-box ul { margin: 0 0 16px; padding: 0; list-style: none; display: grid; gap: 11px; font-size: 15px; line-height: 1.55; }
-  .dl-terms-box li { position: relative; padding-left: 22px; color: #d5dae1; }
-  .dl-terms-box li::before { content: ""; position: absolute; left: 4px; top: .62em; width: 7px; height: 7px;
-                             border-radius: 50%; background: #e9b65a; }
-  .dl-terms-box a { color: #f1cf8a; text-decoration: underline; text-underline-offset: 3px; font-size: 15px; }
-  .dl-terms-foot { display: flex; gap: 12px; align-items: center; margin-top: 20px; flex-wrap: wrap; }
-  .dl-terms-foot span { flex: 1; min-width: 180px; color: #8f99a6; font-size: 12.5px; line-height: 1.45; }
-  .dl-terms-foot button { font: inherit; cursor: pointer; border-radius: 12px; padding: 12px 20px; font-weight: 700; }
-  .dl-terms-no { background: none; border: 1px solid rgba(255,255,255,.16); color: #c9d0d9; }
-  .dl-terms-yes { border: 0; color: #1c1405; background: linear-gradient(180deg, #f6dc9c, #e2b257);
-                  box-shadow: 0 10px 26px rgba(226,178,87,.3); }
 </style>
-<div class="dl-next" id="dl-next" role="status" hidden><button type="button" aria-label="Close">×</button><b>Downloading.</b> When it has finished, right-click the zip and choose <b>Extract All…</b> – into somewhere short such as <code data-folder>D:\EpisodeFactory</code> – then double-click <b>INSTALL.bat</b> in that folder. It needs Windows 10 or 11 and an NVIDIA graphics card with 8 GB or more. The 7 free days start by themselves – nothing to type, no payment card.</div>
-<div class="dl-terms" id="dl-terms" role="dialog" aria-modal="true" aria-labelledby="dl-terms-h" hidden><div class="dl-terms-box"><h3 id="dl-terms-h">Before you start</h3><ul><li>Try it free for 7 days. No payment card is needed.</li><li>A plan is paid monthly. Cancel any time – it then runs to the end of the time you have paid for.</li><li>No refunds for a change of mind or for time you did not use: the free week is there so you can be sure first. If the app is faulty or not as described, we put it right or refund you, as the law says.</li><li>Use only voices and material that are yours or that you have permission to use. What you make and publish is your responsibility.</li><li>The full terms set out what we are responsible for. Nothing in them takes away rights the law gives you.</li></ul><a href="/terms" target="_blank" rel="noopener">Read the full terms</a><div class="dl-terms-foot"><span>By pressing “I agree” you accept the Local Factories terms of 7 December 2026.</span><button type="button" class="dl-terms-no">Not now</button><button type="button" class="dl-terms-yes">I agree – download</button></div></div></div>
+<div class="dl-next" id="dl-next" role="status" hidden><button type="button" aria-label="Close">×</button><b>Downloading.</b> When it has finished, right-click the zip and choose <b>Extract All…</b> – into somewhere short such as <code data-folder>D:\EpisodeFactory</code> – then double-click <b>INSTALL.bat</b> in that folder. It needs Windows 10 or 11 and an NVIDIA graphics card with 8 GB or more. The 7 free days start when you press “I agree – start” the first time it opens – nothing to type, no payment card.</div>
 <script>/* THE FREE DOWNLOAD, NO EMAIL (download_button.py): a computer downloads at once. A phone cannot run the
    program, so its button sends this page to the visitor's own PC - the phone's share menu (WhatsApp, an email to
    themselves ...), else the link copied (1 Dec 2026: no store in between - Lemon Squeezy is gone) */
 (function () {
   var phone = /Android|iPhone|iPad|iPod|Mobile|Windows Phone/i.test(navigator.userAgent);
   var note = document.getElementById("dl-next");
-  var sheet = phone ? null : document.getElementById("dl-terms"), waiting = null;
-  var TERMS_VERSION = "2026-12-07";
   document.querySelectorAll("a[data-app]").forEach(function (a) {
     if (phone) {
       var l = a.querySelector(".dl-label");
@@ -729,38 +707,145 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
       });
       return;
     }
-    /* (7 Dec 2026) ONE CLICK FIRST: the terms' short points and "I agree - download". A browser that has agreed to
-       these terms (their version) downloads at once the next time. */
-    a.addEventListener("click", function (e) {
-      if (sheet && !agreed()) { e.preventDefault(); waiting = a; sheet.hidden = false; sheet.querySelector(".dl-terms-yes").focus(); return; }
-      next(a);
+    a.addEventListener("click", function () {
+      if (!note) return;
+      var f = note.querySelector("[data-folder]");
+      if (f) f.textContent = "D:\\" + (a.getAttribute("data-app") || "EpisodeFactory");
+      note.hidden = false;
     });
   });
-  function next(a) {
-    if (!note) return;
-    var f = note.querySelector("[data-folder]");
-    if (f) f.textContent = "D:\\" + (a.getAttribute("data-app") || "EpisodeFactory");
-    note.hidden = false;
-  }
-  function agreed() {
-    try { return JSON.parse(localStorage.getItem("lf.terms") || "{}").version === TERMS_VERSION; } catch (e) { return false; }
-  }
-  if (sheet) {
-    sheet.querySelector(".dl-terms-yes").addEventListener("click", function () {
-      try { localStorage.setItem("lf.terms", JSON.stringify({ version: TERMS_VERSION, at: new Date().toISOString() })); } catch (e) {}
-      sheet.hidden = true;
-      if (waiting) { next(waiting); location.href = waiting.href; }
-      waiting = null;
-    });
-    var close = function () { sheet.hidden = true; waiting = null; };
-    sheet.querySelector(".dl-terms-no").addEventListener("click", close);
-    sheet.addEventListener("click", function (e) { if (e.target === sheet) close(); });
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !sheet.hidden) close(); });
-  }
   if (note) note.querySelector("button").addEventListener("click", function () { note.hidden = true; });
   if (phone) document.querySelectorAll("[data-phone-note]").forEach(function (p) { p.textContent = p.getAttribute("data-phone-note"); });
 })();
 </script>
+<style>/* THE PLAN SHEET (subscribe_button.py) */
+  .sb-plan { position: fixed; inset: 0; z-index: 310; display: flex; align-items: center; justify-content: center;
+             padding: 22px; background: rgba(5,6,9,.78); backdrop-filter: blur(6px); }
+  .sb-plan[hidden] { display: none; }
+  .sb-plan-box { width: min(600px, 100%); max-height: 92vh; overflow: auto; padding: 26px 26px 22px; border-radius: 20px;
+                 background: #14181e; border: 1px solid rgba(233,182,90,.35); box-shadow: 0 24px 70px rgba(0,0,0,.6);
+                 color: #e9edf2; text-align: left; }
+  .sb-plan-box h3 { margin: 0 0 14px; font-size: 21px; color: #fff; }
+  .sb-plan-pick { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 16px; }
+  .sb-plan-pick[hidden] { display: none; }
+  .sb-plan-pick button { font: inherit; cursor: pointer; padding: 12px 14px; border-radius: 12px; text-align: left;
+                         color: #c9d0d9; background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.16); }
+  .sb-plan-pick button b { color: #e9edf2; }
+  .sb-plan-pick button[aria-checked="true"] { color: #fff; background: rgba(233,182,90,.10); border-color: #e9b65a;
+                                             box-shadow: 0 0 0 1px #e9b65a inset; }
+  .sb-plan-box ul { margin: 0 0 4px; padding: 0; list-style: none; display: grid; gap: 11px; font-size: 15px; line-height: 1.55; }
+  .sb-plan-box li { position: relative; padding-left: 22px; color: #d5dae1; }
+  .sb-plan-box li[hidden] { display: none; }
+  .sb-plan-box li::before { content: ""; position: absolute; left: 4px; top: .62em; width: 7px; height: 7px;
+                            border-radius: 50%; background: #e9b65a; }
+  .sb-plan-box li b { color: #fff; }
+  .sb-plan-foot { display: flex; gap: 12px; align-items: center; margin-top: 20px; flex-wrap: wrap; }
+  .sb-plan-foot button { font: inherit; cursor: pointer; border-radius: 12px; padding: 12px 20px; font-weight: 700; }
+  .sb-plan-yes { flex: 1; min-width: 200px; border: 0; color: #1c1405; background: linear-gradient(180deg, #f6dc9c, #e2b257);
+                 box-shadow: 0 10px 26px rgba(226,178,87,.3); }
+  .sb-plan-no { background: none; border: 1px solid rgba(255,255,255,.16); color: #c9d0d9; }
+  .sb-plan-small { margin: 14px 0 0; color: #8f99a6; font-size: 12.5px; line-height: 1.5; }
+  .sb-plan-small a { color: #f1cf8a; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+  /* the year's price beside the monthly one in a page's pricing section (only where a yearly plan can be bought) */
+  .sb-year-note { margin: -6px 0 14px; color: #c9cdd3; font-size: 15.5px; }
+  .sb-year-note b { color: #fff; }
+</style>
+<div class="sb-plan" id="sb-plan" role="dialog" aria-modal="true" aria-labelledby="sb-plan-h" hidden><div class="sb-plan-box"><h3 id="sb-plan-h">Your plan</h3><div class="sb-plan-pick" role="radiogroup" aria-labelledby="sb-plan-h" hidden><button type="button" role="radio" data-pick="month" aria-checked="true">Monthly – <b class="sb-price-month"></b></button><button type="button" role="radio" data-pick="year" aria-checked="false">Yearly – <b class="sb-price-year"></b></button></div><ul><li data-plan="month"><b class="sb-price"></b> every month, tax included, taken on the same day each month until you cancel. The least you will pay is <span class="sb-price"></span>.</li><li data-plan="year"><b class="sb-price"></b> every year – equal to <span class="sb-month"></span> a month – tax included, taken on the same day each year until you cancel. The least you will pay is <span class="sb-price"></span>.</li><li>Cancel any time at local-factories.com/manage – no notice needed. Your plan then runs to the end of the time you have paid for.</li><li data-plan="month">We email you about every six months to remind you that your plan is running, and when it ends.</li><li data-plan="year">We email you twice before each yearly renewal, and when your plan ends.</li><li>You have 14 days to cancel something bought online. Your plan starts at once, so that right ends when it starts.</li><li data-plan="year">After each yearly renewal you have a new 14 days to cancel and be refunded for the time you did not use.</li><li>No refunds for a change of mind or for time you did not use. A faulty app is put right or refunded.</li></ul><div class="sb-plan-foot"><button type="button" class="sb-plan-yes">Start my plan now</button><button type="button" class="sb-plan-no">Not now</button></div><p class="sb-plan-small">By pressing it you ask for your plan to start at once, accept that the 14-day right to cancel then ends, and agree to the terms. <a href="https://local-factories.com/terms" target="_blank" rel="noopener">Read the full terms</a></p></div></div>
+<script>/* THE PLAN SHEET (subscribe_button.py): a Subscribe link opens the sheet, never the payment page. The
+   payment link is taken out of the link itself once the page has loaded (so no other way of opening a link reaches
+   the payment page past the sheet) and kept here for "Start my plan now". */
+(function () {
+  var sheet = document.getElementById("sb-plan"), waiting = null, plan = "month";
+  if (!sheet) return;
+  var TERMS_VERSION = "2026-12-07";
+  var links = document.querySelectorAll("a[data-subscribe]");
+  var pick = sheet.querySelector(".sb-plan-pick");
+  function keep() {
+    links.forEach(function (a) { if (!a.sbPay) { a.sbPay = a.href; a.setAttribute("href", "#" + (a.id || "")); } });
+  }
+  function all(q, fn) { Array.prototype.forEach.call(sheet.querySelectorAll(q), fn); }
+  /* the payment link of a plan: the link's own for a month, its yearly one ("" = this app sells no year yet) */
+  function pay(a, which) { return which === "year" ? a.getAttribute("data-pay-year") || "" : a.sbPay || a.href; }
+  function draw() {
+    var a = waiting, year = a.getAttribute("data-price-year") || "", price = plan === "year" ? year : a.getAttribute("data-price") || "";
+    var m = /^(\D*)(\d+(?:\.\d+)?)(\D*)$/.exec(year);
+    all("[data-plan]", function (li) { li.hidden = li.getAttribute("data-plan") !== plan; });
+    all(".sb-price", function (s) { s.textContent = price; });
+    all(".sb-month", function (s) { s.textContent = m ? m[1] + (Math.round(parseFloat(m[2]) * 100 / 12) / 100).toFixed(2) + m[3] : ""; });
+    all("[data-pick]", function (b) { b.setAttribute("aria-checked", String(b.getAttribute("data-pick") === plan)); });
+  }
+  function show(a) {
+    waiting = a;
+    plan = "month";                                            /* monthly is chosen first, every time it opens */
+    pick.hidden = !(pay(a, "year") && a.getAttribute("data-price-year"));
+    all(".sb-price-month", function (s) { s.textContent = a.getAttribute("data-price") || ""; });
+    all(".sb-price-year", function (s) { s.textContent = a.getAttribute("data-price-year") || ""; });
+    draw();
+    sheet.hidden = false;
+    sheet.querySelector(".sb-plan-box").scrollTop = 0;       /* read from its first fact, on a small window too */
+    sheet.querySelector(".sb-plan-yes").focus({ preventScroll: true });
+  }
+  function close() { sheet.hidden = true; waiting = null; }
+  links.forEach(function (a) {
+    a.addEventListener("click", function (e) { e.preventDefault(); show(a); });
+    a.addEventListener("auxclick", function (e) { if (e.button === 1) { e.preventDefault(); show(a); } });
+  });
+  all("[data-pick]", function (b) {
+    b.addEventListener("click", function () { if (waiting && !pick.hidden) { plan = b.getAttribute("data-pick"); draw(); } });
+  });
+  /* THE REFERENCE the payment link carries as client_reference_id. An app's own Subscribe button opens this page with
+     its reference in the address (?ref=<64 hex>): that one - the page's own script has written it into the monthly
+     link already, and the yearly link gets the same here. A page opened without one: a reference is made here. */
+  function reference(u) {
+    var ref = u.searchParams.get("client_reference_id");
+    if (!ref) {
+      var sent = /[?&]ref=([0-9a-f]{64})(?:&|$)/.exec(location.search);
+      if (sent) ref = sent[1];
+      else {
+        var bytes = new Uint8Array(12), hex = "";
+        crypto.getRandomValues(bytes);
+        for (var i = 0; i < bytes.length; i++) hex += ("0" + bytes[i].toString(16)).slice(-2);
+        ref = "site-" + hex;
+      }
+      u.searchParams.set("client_reference_id", ref);
+    }
+    return ref;
+  }
+  /* the app's key service is told what was asked and when. Never waited for: it gives up after 4 seconds, and an
+     error or a refusal changes nothing */
+  function tell(to, said) {
+    if (!to || !window.fetch) return;
+    try {
+      var stop = window.AbortController ? new AbortController() : null;
+      if (stop) setTimeout(function () { stop.abort(); }, 4000);
+      fetch(to, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(said),
+                  keepalive: true, signal: stop ? stop.signal : undefined }).catch(function () {});
+    } catch (e) {}
+  }
+  sheet.querySelector(".sb-plan-yes").addEventListener("click", function () {
+    var a = waiting, which = plan;
+    close();
+    if (!a || !pay(a, which)) return;
+    var u = new URL(pay(a, which), location.href);
+    var said = { ref: reference(u), terms: TERMS_VERSION, at: new Date().toISOString(), plan: which };
+    try { localStorage.setItem("lf.consent", JSON.stringify(said)); } catch (e) {}
+    tell(a.getAttribute("data-consent"), said);
+    location.href = u.toString();
+  });
+  sheet.querySelector(".sb-plan-no").addEventListener("click", close);
+  sheet.addEventListener("click", function (e) { if (e.target === sheet) close(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !sheet.hidden) close(); });
+  /* Once every script of the page has run (the page's own script may still write the app's reference into the link):
+     the payment link is kept here. And (the owner, 8 Dec 2026: the clicks at the minimum) a page that an app's own
+     Subscribe button opened - its reference is in the address - has had its Subscribe press already: the sheet
+     opens BY ITSELF. Any other visitor sees the page as usual and opens the sheet with the page's Subscribe button. */
+  function arrive() {
+    keep();
+    if (links.length && /[?&]ref=[0-9a-f]{64}(?:&|$)/.test(location.search)) show(links[0]);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", arrive); else arrive();
+})();
+/* THE PLAN SHEET - its end */</script>
 <!-- the page's counter -->
 <script data-goatcounter="https://localfactories.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
