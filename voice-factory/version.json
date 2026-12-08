@@ -1,18 +1,18 @@
 {
   "product": "VoiceFactory",
-  "version": "1.6.0",
-  "date": "2026-12-06",
+  "version": "1.6.1",
+  "date": "2026-12-08",
   "applies_from": "",
-  "file": "VoiceFactory_update_1.6.0_2026-12-06.7z",
+  "file": "VoiceFactory_update_1.6.1_2026-12-08.7z",
   "format": "7z",
-  "zip": "VoiceFactory_1.6.0_2026-12-06.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.6.0_2026-12-06.7z",
-  "size": 12318547,
-  "sha256": "8b0d2983312e6522817e5e459b7da707cb42999c929682607d4fded8b696973c",
-  "notes": "The working steps of every project folder are compiled and check the plan themselves.",
+  "zip": "VoiceFactory_1.6.1_2026-12-08.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.6.1_2026-12-08.7z",
+  "size": 12506483,
+  "sha256": "9ed0e10b1ef690eac4c0ea542f207c1772952e289536c12e94a9dc229033fd6d",
+  "notes": "The update shows at the top of every page. Dubbing follows the speaker's timing more closely, and its page is simpler: play a line, say it again or edit it. One click to agree to the terms before your free week starts. Monthly or yearly plan.",
   "python": [
     "3.12",
     "3.14"
   ],
-  "signature": "4bd91b689cdf6a2007eed5fb2a30c4ed7919e25fa2b2367805d524911869eacf8cf0e8b798fe0da632e9ef8b970dfa5fc5d6573472e7e4d5aa299e58136f92bf15e7eea492e6d61f0fecf347e6f6658e0807e3ab819cffdad3b77833eb41624125ef3bab368f79c0e6d429c957f3714817015952d743bb269081984e3482d1295fec0ca4765459ddbc01de5e3a657f0e4085b013dcb37acbdfc1971815e922231e604644aaba49ad7ba4c0eea49a9c43bfbfcf598d6488009cf73293a40026970043ec80958732d8b1a3a9a97dce6c39fadec4bd75c1a5ef76520d41fcbed8ba37f4b93d11f09505e6d8e0eab4a898781f4d193ea13b2c3e894434356808d32a"
+  "signature": "111fa16d9607a18c1970640fc51e4bdd4da96f5691d61f5fc8f553acc0f0b1bac193e1d59b3dc3dc91885baffaf08fe24fe3823e580c71c5d94860062d733b83d2c48fe50371be5581327b34d3f90a1288ca4c4a8593cc8823ca97bc9f36d82a82d095588c3655c779ebb57dbf7eb39fc8271aaf6bac6ffaf80396b060603a61319ca90cf2455b138920f0a198b16afc2e51b506512c5d9d108c5cec2ce2de304996e054cb12f857bc1a715b91653920231c01c60681f2ca5f49c42926ad337c70863c5812737a299d5c5e7117d958d77b1b2e656e0aa2d14c525036ae7d22ba7849b747e510367fb39ba111b2cbd544fc4d7e63d711745a91c3e61142c1b7e8"
 }
