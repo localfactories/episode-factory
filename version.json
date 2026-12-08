@@ -1,18 +1,18 @@
 {
   "product": "EpisodeFactory",
-  "version": "3.8.0",
-  "date": "2026-12-06",
+  "version": "3.8.1",
+  "date": "2026-12-08",
   "applies_from": "",
-  "file": "EpisodeFactory_update_3.8.0_2026-12-06.7z",
+  "file": "EpisodeFactory_update_3.8.1_2026-12-08.7z",
   "format": "7z",
-  "zip": "EpisodeFactory_3.8.0_2026-12-06.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.8.0_2026-12-06.7z",
-  "size": 17729411,
-  "sha256": "23921044364d4261f9428290d78c5502c5a4cdd89e42a178c675fe71d3e37160",
-  "notes": "The working steps of every episode folder are compiled and check the plan themselves.",
+  "zip": "EpisodeFactory_3.8.1_2026-12-08.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.8.1_2026-12-08.7z",
+  "size": 18036323,
+  "sha256": "29dd7869ec01c4b8346e111f37b92d22dafdf7186583c74e01ecf37387b38f34",
+  "notes": "The update shows at the top of every page. One click to agree to the terms before your free week starts. Monthly or yearly plan.",
   "python": [
     "3.12",
     "3.14"
   ],
-  "signature": "1543ab8cd803684f073b51ec5a89370990fb76b9f22f999de496fd8db4de15bbf5fbce4fb8d3f9113a7b42f7b2d4ce6a225080943681b1759a7405bff03f666e579672fe6bd8cfd0f72bd03161b3bb73630adef3ea1eb02fd456e8909a147676f0cd6083c5ca9b983454a4b5aea8dc19fa99347ff906ea9ca10ba4b89e3e88092d2677e9adf634f3b3fb7fae3b400b7a28d10ccf7e0e92003080c1dba91a63cea99c35598a5adf976d4477cc9b6cdac53ca30f64d50c0dae10e80aa92434878791ea30354c093b2fe99622ae35b4e8d30df0d27988db1a5f8abe8b81f6399ccabdd69ca052b627e8ebb7aeaac2e0835c7d1c4fe8f383bed340393a62ab439091"
+  "signature": "3e9cfd2e3de3a429517291c3050292ffb3af485729a8003fc863a9869f4e7f576c6b9eb5b71197c0e43eb4c62c765bd731a1e6b1cb6555c11e4823972338bb1cb2d626ea93d299fdf766112aeb2b9055c02ca6ee2ce9675e3e90115c98f777101a27d2ba04adcdc96f18444ab833fc695eb1e70113fded007d234c055c9a834d15d1cfe540112a439314eb9d4ee2b2832cc9259a436f39314c8e5c887534c7d86ef60205862e0a27d9a2196e4605447dc1d3975e47cb4b9295333ffa74f45164d8e315151b65bd47118045298dd59add0054a71dad1b4b54296aeb76a94a187e9d819f1ea164144faa0f28c7a2dca16c8d1df8f6cbbe0628d11da6bda250732a"
 }
