@@ -1,18 +1,18 @@
 {
   "product": "VoiceFactory",
-  "version": "1.6.6",
+  "version": "1.6.7",
   "date": "2026-12-09",
   "applies_from": "",
-  "file": "VoiceFactory_update_1.6.6_2026-12-09.7z",
+  "file": "VoiceFactory_update_1.6.7_2026-12-09.7z",
   "format": "7z",
-  "zip": "VoiceFactory_1.6.6_2026-12-09.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.6.6_2026-12-09.7z",
-  "size": 13711763,
-  "sha256": "f0d263d58d89d0b2ad864425f31b9fe5c96632b33c29e71437da7d9c52977602",
-  "notes": "A cleaner install: everything is downloaded and checked during the install, and the app opens ready to use.",
+  "zip": "VoiceFactory_1.6.7_2026-12-09.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.6.7_2026-12-09.7z",
+  "size": 13720387,
+  "sha256": "adada9bc55446c2ffd2b1c07e46d96dbba9e5a6bc2ee404b86d91249d348bc1c",
+  "notes": "A cleaner install: everything is downloaded and checked during the install, and the app opens ready to use. The install shows how much space it needs before it starts.",
   "python": [
     "3.12",
     "3.14"
   ],
-  "signature": "23046c95f6739bb462804d31cdb41f18cce3c0b210e57238b825c14316014dfb8c4df097cc0720afd9fea0eabbfef8b8e1886eeed9d8a45ceff020b34c7a3796501a1963a49dcbc444941955a78d3872c3d4349ed4208ee40fff6993a122a916ddf24518469d20850680ef50d4e24a11c985eb82963cee39cd03d900a383a416b76a34904bcdfdc16ebbd16fa9a74fd925500084b5295a4e2b8119cf41d58549d39540faf83605426de1a007d194b4fb3b0f242a8f440334b5b632a1169eb3bbcba3ceed07a7873bccb8e9c2e4bb23ccff5a31f13d2507f5f2755f3bcc238fac6e7f534fd81c12d739da37aa0c430aca41344a1798130e684348636190a592b5"
+  "signature": "553259b4d91132a4a0b6c5fd5b0fd9c73e06cd70acb077f53803f750d9facb39c2f5ad76d5fa733bbc770e1bc74a0d4edb3d59aeeda1f599606cceeb98066d423293d4f6f265f9a6667f5143c3d0970a58e358156a261a8313a2ad714d6a09f02fddfdcc66e029e991f395475f199ea5d19b0207b9c0c2a9d530ca97471b0d6491b16f4f01cbb06f22ea5842690391de751878aaee411af057f214fc2400be8b0734bf8893f7be5444bceb0542c7c739d2870ce78b6b25f62a8976a2469c8a5729c61c7bfba146aa4a4aa8c35abf93fccf026665957256629085ae682f48b7b636a10677fd2c6e6052938165c1c591868de27fb10d1c4ccecfacb8dacee3d0b4"
 }
