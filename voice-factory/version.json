@@ -1,18 +1,18 @@
 {
   "product": "VoiceFactory",
-  "version": "1.6.5",
+  "version": "1.6.6",
   "date": "2026-12-09",
   "applies_from": "",
-  "file": "VoiceFactory_update_1.6.5_2026-12-09.7z",
+  "file": "VoiceFactory_update_1.6.6_2026-12-09.7z",
   "format": "7z",
-  "zip": "VoiceFactory_1.6.5_2026-12-09.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.6.5_2026-12-09.7z",
-  "size": 13703011,
-  "sha256": "f7eccc826067e587f0ceaa652ec07999d22da986da2c2293ef87773937514d6f",
-  "notes": "Voice moods set from your voice clip. Dubbing lines now end with the speaker's mouth, and dubbing and narration work from 4 GB cards. Who says each line is found from the faces and the voices, for you to confirm. No more noise or pops between sentences. 'Say it again' now reaches the finished file. Faster, safer downloads.",
+  "zip": "VoiceFactory_1.6.6_2026-12-09.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.6.6_2026-12-09.7z",
+  "size": 13711763,
+  "sha256": "f0d263d58d89d0b2ad864425f31b9fe5c96632b33c29e71437da7d9c52977602",
+  "notes": "A cleaner install: everything is downloaded and checked during the install, and the app opens ready to use.",
   "python": [
     "3.12",
     "3.14"
   ],
-  "signature": "2ea6f51c5bab7ef4936cf4ffcb316852e64e4086b7157a92412c77365d534109c5c759df74bbed47281e14a137dc0ae69eef966cb49f68fc255f1993c9c49c31bfe6beb2bf00c9ce8b81c9519460bda2d9402298d0e50470ada8d176d5bfef8a192df56a997ba6faf922e7fe20c2961385b04d21fa7fa83af645a67e3e94e54d717c5a3607cf7de1efce788b5c786d40b21567dd7d07e39c650d62de481ce3bfd46517fcc893bc01bfb513ecee857abd9064bd6b6007947cbc70e34c4f88c7a5b9f4a1f79396c826ee6bc99177cae7f2f4059f8480911630383d71695da4f118f43d1d69900f260ae6be0410965557cae34992589b6e302ae5e2f6f267d5a0ee"
+  "signature": "23046c95f6739bb462804d31cdb41f18cce3c0b210e57238b825c14316014dfb8c4df097cc0720afd9fea0eabbfef8b8e1886eeed9d8a45ceff020b34c7a3796501a1963a49dcbc444941955a78d3872c3d4349ed4208ee40fff6993a122a916ddf24518469d20850680ef50d4e24a11c985eb82963cee39cd03d900a383a416b76a34904bcdfdc16ebbd16fa9a74fd925500084b5295a4e2b8119cf41d58549d39540faf83605426de1a007d194b4fb3b0f242a8f440334b5b632a1169eb3bbcba3ceed07a7873bccb8e9c2e4bb23ccff5a31f13d2507f5f2755f3bcc238fac6e7f534fd81c12d739da37aa0c430aca41344a1798130e684348636190a592b5"
 }
