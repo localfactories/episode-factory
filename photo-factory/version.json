@@ -1,0 +1,17 @@
+{
+  "applies_from": "",
+  "date": "2026-12-09",
+  "file": "",
+  "format": "",
+  "notes": "The first version on sale. Story characters stay the same in every scene. Works on graphics cards from 4 GB.",
+  "product": "PhotoFactory",
+  "python": [
+    "3.12",
+    "3.14"
+  ],
+  "sha256": "",
+  "size": 0,
+  "url": "",
+  "version": "1.0.0",
+  "zip": "PhotoFactory_1.0.0_2026-12-09.zip"
+}
