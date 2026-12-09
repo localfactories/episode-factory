@@ -3,7 +3,7 @@
   "date": "2026-12-09",
   "file": "",
   "format": "",
-  "notes": "The first version on sale. Story characters stay the same in every scene. Removing a part of a picture is faster. Works on graphics cards from 4 GB.",
+  "notes": "A cleaner install: every picture model is downloaded and checked during the install, so Photo Factory opens ready to use. Remove is about 2.5 times faster.",
   "product": "PhotoFactory",
   "python": [
     "3.12",
@@ -12,6 +12,6 @@
   "sha256": "",
   "size": 0,
   "url": "",
-  "version": "1.0.1",
-  "zip": "PhotoFactory_1.0.1_2026-12-09.zip"
+  "version": "1.0.2",
+  "zip": "PhotoFactory_1.0.2_2026-12-09.zip"
 }
