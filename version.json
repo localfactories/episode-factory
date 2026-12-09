@@ -1,18 +1,18 @@
 {
   "product": "EpisodeFactory",
-  "version": "3.8.3",
+  "version": "3.8.4",
   "date": "2026-12-09",
   "applies_from": "",
-  "file": "EpisodeFactory_update_3.8.3_2026-12-09.7z",
+  "file": "EpisodeFactory_update_3.8.4_2026-12-09.7z",
   "format": "7z",
-  "zip": "EpisodeFactory_3.8.3_2026-12-09.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.8.3_2026-12-09.7z",
-  "size": 18298275,
-  "sha256": "516a671b7fc231156b12b9eb17f24c316a43179d9cbf299056890858a29f05a4",
-  "notes": "Speaks Spanish, Chinese and Japanese too (Arabic and English as before), footage found from the meaning. A choice of voice moods, each set from your own voice clip. Now runs on graphics cards from 4 GB. No more noise or pops between sentences. Subtitles never lose a line. Faster, safer downloads. Whole sentences on 8 GB cards.",
+  "zip": "EpisodeFactory_3.8.4_2026-12-09.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.8.4_2026-12-09.7z",
+  "size": 18314387,
+  "sha256": "401301618094f04ffc1c7b7b7f6ed202323d6cb1ddd98c504b1d30664d0b0683",
+  "notes": "A cleaner install: everything is downloaded and checked during the install, and the app opens ready to use. The install shows how much space it needs before it starts.",
   "python": [
     "3.12",
     "3.14"
   ],
-  "signature": "6bf83be8d0b989f5ab860923d67f39a047a82fac2fd06ee91f706c0006f61afff02fb3cbd663451a640e8bc27d944439a31bd0e9b0fde903987d84a75f48a6de13c51b893ef9754140812b865ee57faac0d245789260fa74cfcd6b6c173e695d74d35ab020ca3d8ac9811e9d4451ee64ee4fa3acd9de9284e8ab54c0af092b80c8dbceb9bd5b71a015c9e8af0dde039eef655fe537d330cf5901450db1ab629917aa79b3406590f20b9fc174eba81e36d9dca93b9e308ca2a515bee28380185ed3dfc7e012ccb887e46d12074e7325999ef8a76f9d32335629b31e14e05a1e7c390f8e0531d971f12ea5f440f52ef7131d0629713d0ba21ea8642f0790c96c07"
+  "signature": "5fd2e744c0c0711d63fb27c617ac8d241b1176466f35be3148a3af576f4c7dc36e4c5a99f5a63d03ed410c67206bf1ed4e0354bd1c558efad0e62f2cc195ea737717d1d6017760cb74c8b19780d6869d2fd00c8b9d15e499ead6266c11149a959cc09d17f5496278edbb6336af3eeb91374e2f8f89b75eb1ba789ae3147a70ebbffa34957086248cedee6964b91d5bf0235cab3557a5dde8dc339c47ee3fbdb5cb1fad4231da0dc688949a5e0d09a7c519c488b8a20a1eacac30085853b1d10017916971463b06ee3734d20a7f39a0352206a86df861959051ae211dc172a764442b961a1c218940884cb7ced13552f69bfe624fab944254b9712295138886d5"
 }
