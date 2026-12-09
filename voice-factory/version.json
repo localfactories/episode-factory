@@ -1,18 +1,18 @@
 {
   "product": "VoiceFactory",
-  "version": "1.6.1",
-  "date": "2026-12-08",
+  "version": "1.6.5",
+  "date": "2026-12-09",
   "applies_from": "",
-  "file": "VoiceFactory_update_1.6.1_2026-12-08.7z",
+  "file": "VoiceFactory_update_1.6.5_2026-12-09.7z",
   "format": "7z",
-  "zip": "VoiceFactory_1.6.1_2026-12-08.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.6.1_2026-12-08.7z",
-  "size": 12506483,
-  "sha256": "9ed0e10b1ef690eac4c0ea542f207c1772952e289536c12e94a9dc229033fd6d",
-  "notes": "The update shows at the top of every page. Dubbing follows the speaker's timing more closely, and its page is simpler: play a line, say it again or edit it. One click to agree to the terms before your free week starts. Monthly or yearly plan.",
+  "zip": "VoiceFactory_1.6.5_2026-12-09.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.6.5_2026-12-09.7z",
+  "size": 13703011,
+  "sha256": "f7eccc826067e587f0ceaa652ec07999d22da986da2c2293ef87773937514d6f",
+  "notes": "Voice moods set from your voice clip. Dubbing lines now end with the speaker's mouth, and dubbing and narration work from 4 GB cards. Who says each line is found from the faces and the voices, for you to confirm. No more noise or pops between sentences. 'Say it again' now reaches the finished file. Faster, safer downloads.",
   "python": [
     "3.12",
     "3.14"
   ],
-  "signature": "111fa16d9607a18c1970640fc51e4bdd4da96f5691d61f5fc8f553acc0f0b1bac193e1d59b3dc3dc91885baffaf08fe24fe3823e580c71c5d94860062d733b83d2c48fe50371be5581327b34d3f90a1288ca4c4a8593cc8823ca97bc9f36d82a82d095588c3655c779ebb57dbf7eb39fc8271aaf6bac6ffaf80396b060603a61319ca90cf2455b138920f0a198b16afc2e51b506512c5d9d108c5cec2ce2de304996e054cb12f857bc1a715b91653920231c01c60681f2ca5f49c42926ad337c70863c5812737a299d5c5e7117d958d77b1b2e656e0aa2d14c525036ae7d22ba7849b747e510367fb39ba111b2cbd544fc4d7e63d711745a91c3e61142c1b7e8"
+  "signature": "2ea6f51c5bab7ef4936cf4ffcb316852e64e4086b7157a92412c77365d534109c5c759df74bbed47281e14a137dc0ae69eef966cb49f68fc255f1993c9c49c31bfe6beb2bf00c9ce8b81c9519460bda2d9402298d0e50470ada8d176d5bfef8a192df56a997ba6faf922e7fe20c2961385b04d21fa7fa83af645a67e3e94e54d717c5a3607cf7de1efce788b5c786d40b21567dd7d07e39c650d62de481ce3bfd46517fcc893bc01bfb513ecee857abd9064bd6b6007947cbc70e34c4f88c7a5b9f4a1f79396c826ee6bc99177cae7f2f4059f8480911630383d71695da4f118f43d1d69900f260ae6be0410965557cae34992589b6e302ae5e2f6f267d5a0ee"
 }
