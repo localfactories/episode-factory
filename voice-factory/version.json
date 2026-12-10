@@ -1,18 +1,18 @@
 {
   "product": "VoiceFactory",
-  "version": "1.6.7",
-  "date": "2026-12-09",
+  "version": "1.6.8",
+  "date": "2026-12-10",
   "applies_from": "",
-  "file": "VoiceFactory_update_1.6.7_2026-12-09.7z",
+  "file": "VoiceFactory_update_1.6.8_2026-12-10.7z",
   "format": "7z",
-  "zip": "VoiceFactory_1.6.7_2026-12-09.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.6.7_2026-12-09.7z",
-  "size": 13720387,
-  "sha256": "adada9bc55446c2ffd2b1c07e46d96dbba9e5a6bc2ee404b86d91249d348bc1c",
-  "notes": "A cleaner install: everything is downloaded and checked during the install, and the app opens ready to use. The install shows how much space it needs before it starts.",
+  "zip": "VoiceFactory_1.6.8_2026-12-10.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.6.8_2026-12-10.7z",
+  "size": 13728515,
+  "sha256": "1ff23509d9868fd4e833c1745911084c6e8c89d7c7f4a734dcde6314fd984460",
+  "notes": "You agree to the terms once, at the start of the install. Stop or cancel the install at any time.",
   "python": [
     "3.12",
     "3.14"
   ],
-  "signature": "553259b4d91132a4a0b6c5fd5b0fd9c73e06cd70acb077f53803f750d9facb39c2f5ad76d5fa733bbc770e1bc74a0d4edb3d59aeeda1f599606cceeb98066d423293d4f6f265f9a6667f5143c3d0970a58e358156a261a8313a2ad714d6a09f02fddfdcc66e029e991f395475f199ea5d19b0207b9c0c2a9d530ca97471b0d6491b16f4f01cbb06f22ea5842690391de751878aaee411af057f214fc2400be8b0734bf8893f7be5444bceb0542c7c739d2870ce78b6b25f62a8976a2469c8a5729c61c7bfba146aa4a4aa8c35abf93fccf026665957256629085ae682f48b7b636a10677fd2c6e6052938165c1c591868de27fb10d1c4ccecfacb8dacee3d0b4"
+  "signature": "98202e795bb79d0a119df170ec7dc7007ec2f167fc634d7226c6462998c3b98fd529391487fb535f936f88fdadd72057b45e15dc19158bdc8065ea091fcbb78de13a1accc14bb246fe8554c4311186118a5413d77d55690e74c13cf919592d91a14e09f49c123745792ad3846745eae804eb79796c220ec983982e23f6a17688156f8ebd6f0e6dc71ffd98a88f097ce93e29324739bd75ec5e541b145f98718d409f6d07243594cee00b48a197dca1b3dc2e2d7a2b66da99eceaff3c4ce74b028bee662eb6aa986ba3d2a7a8f0370a6025c62596d8d47eb88a4201e0f020db029d3570408f9682cad2e0c262dfe14927d5645b89b5e69fd29f9af4cfa8af6822"
 }
