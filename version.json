@@ -1,18 +1,18 @@
 {
   "product": "EpisodeFactory",
-  "version": "3.8.4",
-  "date": "2026-12-09",
+  "version": "3.8.5",
+  "date": "2026-12-10",
   "applies_from": "",
-  "file": "EpisodeFactory_update_3.8.4_2026-12-09.7z",
+  "file": "EpisodeFactory_update_3.8.5_2026-12-10.7z",
   "format": "7z",
-  "zip": "EpisodeFactory_3.8.4_2026-12-09.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.8.4_2026-12-09.7z",
-  "size": 18314387,
-  "sha256": "401301618094f04ffc1c7b7b7f6ed202323d6cb1ddd98c504b1d30664d0b0683",
-  "notes": "A cleaner install: everything is downloaded and checked during the install, and the app opens ready to use. The install shows how much space it needs before it starts.",
+  "zip": "EpisodeFactory_3.8.5_2026-12-10.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.8.5_2026-12-10.7z",
+  "size": 18329091,
+  "sha256": "a717ea254d1b7132b60d85bffb7de29294cd4f52b1439c293a0f69148537795d",
+  "notes": "You agree to the terms once, at the start of the install. Stop or cancel the install at any time. Footage keys are added in the app; one is enough.",
   "python": [
     "3.12",
     "3.14"
   ],
-  "signature": "5fd2e744c0c0711d63fb27c617ac8d241b1176466f35be3148a3af576f4c7dc36e4c5a99f5a63d03ed410c67206bf1ed4e0354bd1c558efad0e62f2cc195ea737717d1d6017760cb74c8b19780d6869d2fd00c8b9d15e499ead6266c11149a959cc09d17f5496278edbb6336af3eeb91374e2f8f89b75eb1ba789ae3147a70ebbffa34957086248cedee6964b91d5bf0235cab3557a5dde8dc339c47ee3fbdb5cb1fad4231da0dc688949a5e0d09a7c519c488b8a20a1eacac30085853b1d10017916971463b06ee3734d20a7f39a0352206a86df861959051ae211dc172a764442b961a1c218940884cb7ced13552f69bfe624fab944254b9712295138886d5"
+  "signature": "25da6eb3f30d9cb0e835de32d24b3777767a38f5890e57787c492a92a8d9f6787fb45d19c08570eb3a4e936e73f8b4506da1a67b48173ce7de8f9dc0e3af8ee294f95a1be7838b4d44d021eb65121548b4107ae44abd10ade9a65853970fc60b31d40c499a97497abbcf7a198c603d14c96f38c349a5a0d6da81f9bf7d343aae52b44b21f81f8c3cc712f4b2e22a83c5d568f27772ddd9bbbf8a305bffeb398f0076c9a0b4e962f9a219264fa0d138de886ab050a002feb2fbbfbf490b7884ff2db8c07bb5ecd546dad08e10aa0b377ce804f41eeed6c64f2ac648131812750da9c519bf3627a8e043c088e5a75d9b50ccad888980e8b950a3d15aff511a17a8"
 }
