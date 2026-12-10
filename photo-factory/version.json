@@ -1,9 +1,9 @@
 {
   "applies_from": "",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "file": "",
   "format": "",
-  "notes": "A cleaner install: every picture model is downloaded and checked during the install, so Photo Factory opens ready to use. The install shows how much space it needs before it starts. Remove is about 2.5 times faster.",
+  "notes": "You agree to the terms once, at the start of the install. Stop or cancel the install at any time.",
   "product": "PhotoFactory",
   "python": [
     "3.12",
@@ -12,6 +12,6 @@
   "sha256": "",
   "size": 0,
   "url": "",
-  "version": "1.0.3",
-  "zip": "PhotoFactory_1.0.3_2026-12-09.zip"
+  "version": "1.0.4",
+  "zip": "PhotoFactory_1.0.4_2026-12-10.zip"
 }
