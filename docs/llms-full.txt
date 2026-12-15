@@ -32,7 +32,7 @@ Which app for which job →
 The Windows apps do not run on a Mac. To see your card's memory: Task Manager → Performance → GPU → “Dedicated GPU memory”.
 
 #### What the free week includes
-Episode Factory, Voice Factory and Photo Factory: the whole app, unlimited, for 7 days – no email, no payment card. The days start the first time the app opens. When they end, subscribe from inside the app (Photo Factory: once buying opens – the app tells you the day), or simply stop: nothing is ever charged.
+Episode Factory, Voice Factory and Photo Factory: the whole app, unlimited, for 7 days – no email, no payment card. The days start the first time the app opens. When they end, subscribe from inside the app, or simply stop: nothing is ever charged.
 Making ads in Promo Factory is free, and Pro can be tried free for 7 days with no payment card.
 Prices and plans →
 For faceless YouTube channels
@@ -82,14 +82,14 @@ Photo Factory turns a few words, a story or an attached file into pictures with 
 - Product photos in six scenes
 - Animate: a photo comes alive
 Windows PC · NVIDIA RTX card, 4 GB or more
-£4.99 a month £29.99 a year 7 days free, no card. Tax included. Buying opens soon.
+£4.99 a month £29.99 a year 7 days free, no card. Tax included, unlimited.
 Questions
 
 ### Before you choose
 Anything else: support@local-factories.com · Help and install
 
 #### Is it one plan for every app?
-No – each app is its own plan. Episode Factory is £18.99 a month or £149 a year; Voice Factory is £8.99 a month or £69 a year; Promo Factory is free to make ads, and its Pro plan is £4.99 a month or £29.99 a year after a free week; Photo Factory is free to try now, and can be bought soon. Every price includes tax, and each plan can be cancelled at any time. Every plan side by side.
+No – each app is its own plan. Episode Factory is £18.99 a month or £149 a year; Voice Factory is £8.99 a month or £69 a year; Promo Factory is free to make ads, and its Pro plan is £4.99 a month or £29.99 a year after a free week; Photo Factory is £4.99 a month or £29.99 a year. Every price includes tax, and each plan can be cancelled at any time. Every plan side by side.
 
 #### What goes online?
 Episode Factory, Voice Factory and Photo Factory go online to install, to fetch their updates and to check your plan. Episode Factory also searches the footage libraries with a few words from your script (never the script) and downloads the clips. Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer. Captions are written on your device too. It fetches only the music you choose, the part that writes captions (downloaded once, the first time you add them) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether this device's free Pro week was used, with a scrambled code of the device – never your photos, voice or ads. Privacy says what we keep, and for how long.
@@ -239,7 +239,7 @@ For shops, creators and families
 
 #### Photo Factory
 A few words in. Every picture out – and a photo brought to life.
-£4.99 a month £29.99 a year 7 days free, no card. Tax included. Buying opens soon.
+£4.99 a month £29.99 a year 7 days free, no card. Tax included, unlimited.
 
 ### See it on your own script.
 Free for 7 days, no card. Then £18.99 a month or £149 a year, tax included, unlimited.
@@ -400,7 +400,7 @@ For shops, creators and families
 
 #### Photo Factory
 A few words in. Every picture out – and a photo brought to life.
-£4.99 a month £29.99 a year 7 days free, no card. Tax included. Buying opens soon.
+£4.99 a month £29.99 a year 7 days free, no card. Tax included, unlimited.
 
 ### Hear it read your own text.
 Free for 7 days, no card. Then £8.99 a month or £69 a year, tax included, unlimited.
@@ -419,7 +419,7 @@ Photo Factory turns a few words, a story or an attached file into pictures with 
 - Attach a file: pictures in bulk
 - Photos that come alive
 - No credits, no queue, no limit
-It downloads straight away – no email, no payment card. Buying opens soon: £4.99 a month or £29.99 a year, tax included.
+It downloads straight away – no email, no payment card. After the 7 days it is £4.99 a month or £29.99 a year, tax included, unlimited.
 The demo: every tool in under three minutes – every picture in it made with Photo Factory.
 Needs: a Windows PC with an NVIDIA RTX card (20 series or newer), 4 GB or more – details below. It does not run on a Mac. Not sure? Open Task Manager → Performance → GPU and read “Dedicated GPU memory”.
 1 press a whole story, one picture for every paragraph
@@ -529,28 +529,34 @@ One plan
 One plan with everything in it.
 
 #### Photo Factory — unlimited
-£4.99 a month £29.99 a year
-Buying opens soon. Until then Photo Factory is free to try for 7 days, and nothing is ever charged. News of every app comes first on our YouTube channel – no email needed.
-Already using it? The app tells you the day buying opens – your pictures and settings are kept.
+Monthly £4.99 a month, tax included
+Yearly £29.99 a year, tax included – equal to £2.50 a month
+Already using it? Subscribe from inside the app – Settings, “Your plan”. Your pictures and settings are kept.
 - Unlimited pictures, every tool included
 - Animate: photos that come alive
 - Every update included
 - One machine at a time
 - Support by email
-Prices in GBP, tax included. Photo Factory will be a separate subscription from our other apps. Every app's plans side by side.
+Prices in GBP. Checkout and billing are handled by Stripe, our merchant of record. Nothing is typed to activate the program. Photo Factory is a separate subscription from our other apps. Every app's plans side by side.
 Good to know
 
 ### Questions
 Something else? Write to support@local-factories.com.
 
 #### How does the free trial work?
-Download it free on your Windows PC and install it as What you need shows. You agree to the terms once, on the install's first screen, and the 7 days start the first time Photo Factory opens – the whole app, unlimited.
+Download it free on your Windows PC and install it as What you need shows. You agree to the terms once, on the install's first screen, and the 7 days start the first time Photo Factory opens – the whole app, unlimited. When they end, the app shows a Subscribe button; after paying it unlocks by itself.
 
 #### Can I use the pictures in my videos and products?
 Yes. The pictures are yours to use under the picture model's licence, which Photo Factory shows you before it is downloaded – it allows commercial use while your business earns under US$5 million a year. Where the law asks, say that a picture was made with AI.
 
-#### Which languages does the app speak?
-English, Arabic, Spanish, French, Portuguese, Chinese and Hindi.
+#### Can I cancel?
+Any time, at local-factories.com/manage or from the link in your receipt. Your pictures stay on your PC.
+
+#### Is there a refund?
+Not for a change of mind or for time you did not use – that is what the free week is for. After each yearly renewal you have a new 14 days to cancel and be refunded for the time you did not use. If the app is faulty or not as described, write to us: we put it right or refund you.
+
+#### Can I move it to a new computer?
+Yes. Open Photo Factory on the new computer and choose “Move your plan here”: type the email you paid with, then the 6-digit code that arrives.
 Also from Local Factories
 
 ### The other factories
@@ -572,6 +578,7 @@ Your photos or your website in. A video ad out.
 £4.99 a month £29.99 a year Making ads is free. Pro: 7 days free, no card. Tax included.
 
 ### Make your whole story tonight.
+Free for 7 days, no card. Then £4.99 a month or £29.99 a year, tax included, unlimited.
 
 ---
 
@@ -653,7 +660,7 @@ Pricing
 
 ## One plan for each app.
 Nothing metered.
-Every price includes tax. Try each app free first, then subscribe from inside the app when you want to keep going (Photo Factory: once buying opens – the app tells you the day).
+Every price includes tax. Try each app free first, then subscribe from inside the app when you want to keep going.
 
 ### Episode Factory
 A written script in. A narrated 4K film out.
@@ -680,7 +687,6 @@ Pro, yearly £29.99 a year, tax included – equal to £2.50 a month
 A few words in. Every picture out – and a photo brought to life.
 Monthly £4.99 a month, tax included
 Yearly £29.99 a year, tax included – equal to £2.50 a month
-- Buying opens soon – these will be its prices. Nothing can be bought yet.
 - Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more.
 
 #### Free first, then unlimited
@@ -732,7 +738,7 @@ How much graphics-card memory each step of Episode Factory, Voice Factory and Ph
 Every update is included. Updates arrive inside the app: open it and it offers the newer version. Your work and your settings are kept.
 
 ### Your plan
-- Subscribe from inside the app when the free days end (Photo Factory: once buying opens – the app tells you the day) – it unlocks by itself after paying.
+- Subscribe from inside the app when the free days end – it unlocks by itself after paying.
 - See your plan and the computer it runs on at My plan, with a code sent to the email you paid with.
 - Move to a new computer: open the app there and choose “Move your plan here”.
 - Change your card or cancel at local-factories.com/manage.
@@ -934,28 +940,29 @@ Address: https://local-factories.com/terms
 Company
 
 ## Terms and refunds
-Last updated 7 December 2026
-The short version: try every app free first, pay monthly if you keep it, and cancel any time. We do
-not refund a change of mind or time you did not use – the free trial is there so you know before you pay. If
-something is faulty, we put it right or refund you.
+Last updated 15 December 2026
+The short version: try every app free first, pay monthly or yearly if you keep it, and cancel any
+time. We do not refund a change of mind or time you did not use – the free trial is there so you know before
+you pay. If something is faulty, we put it right or refund you.
 
 ### Agreeing to these terms
 Every app shows these points before you start and asks you to agree. If the terms change in a way that matters, the
-app asks again. These are the terms of 7 December 2026.
+app asks again. These are the terms of 7 December 2026. Photo Factory and the yearly plans were added on 15 December 2026.
 
 ### The free trial
-- Episode Factory and Voice Factory: 7 days free, with no payment card and no email. The days
+- Episode Factory, Voice Factory and Photo Factory: 7 days free, with no payment card and no email. The days
 start by themselves the first time you open the program on your PC. When they end, the program tells you, and you
 can subscribe from inside it.
 - Promo Factory: making ads is free. Pro can be tried free for 7 days, once per device and per person, with no payment card. To keep Pro after the 7 days, add a card from the email you get when they start; without one, Pro simply stops and nothing is charged.
 
 ### Prices and billing
-- Episode Factory: £18.99 a month or £149 a year. Voice Factory: £8.99 a month or £69 a year. Promo Factory Pro: £4.99 a month or £29.99 a year, or £1.99 a month or £11.99 a year in countries the World Bank does not class as high income. Every price is what you pay: any VAT or sales tax is already included.
-- Each plan is unlimited: nothing is counted per film, per minute or per character.
+- Episode Factory: £18.99 a month or £149 a year. Voice Factory: £8.99 a month or £69 a year. Promo Factory Pro: £4.99 a month or £29.99 a year, or £1.99 a month or £11.99 a year in countries the World Bank does not class as high income. Photo Factory: £4.99 a month or £29.99 a year. Every price is what you pay: any VAT or sales tax is already included.
+- Each plan is unlimited: nothing is counted per film, per minute, per word or per picture.
 - Payments are taken by Stripe, our merchant of record. Stripe runs the checkout, sends the
 receipt and handles the tax.
-- A plan renews every month until you cancel it. A price never changes during a period you have paid for; we
-tell you at least 30 days before a renewal at which a new price would start.
+- A monthly plan renews every month, and a yearly plan every year, until you cancel it. A price never changes during a period you have paid for; we tell you at least 30 days before a
+renewal at which a new price would start.
+- Before each yearly renewal we email you twice. After each yearly renewal you have 14 days to cancel and be refunded for the time you did not use.
 
 ### Starting straight away
 You normally have 14 days to cancel something bought online. A paid plan starts the moment you subscribe, at
@@ -965,8 +972,7 @@ the days you had.
 
 ### Cancelling
 Cancel any time at local-factories.com/manage – no notice, no reason needed. Nothing
-more is charged. The plan runs to the end of the period you have already paid for, then it ends. Your films,
-narrations, ads and settings stay yours.
+more is charged. The plan runs to the end of the period you have already paid for, then it ends. Your films, narrations, pictures, ads and settings stay yours.
 
 ### Refunds
 No refunds for a change of mind. Because you can try each app free first, once a paid period
@@ -982,15 +988,15 @@ country where you live – we refund you as that law requires.
 Write to support@local-factories.com and we answer directly.
 
 ### One device at a time
-Each subscription runs on one computer (Episode Factory, Voice Factory) or one device (Promo Factory Pro) at a time.
+Each subscription runs on one computer (Episode Factory, Voice Factory, Photo Factory) or one device (Promo Factory Pro) at a time.
 Setting a program up again on the same computer needs nothing – it carries on by itself. To move to a different
 computer or device, open the app there and choose Move your plan here: type the email you paid with,
 then the 6-digit code that arrives (it works for 15 minutes). A plan can move three times a month; for anything more,
 write to support@local-factories.com.
 
 ### What you need
-- Episode Factory and Voice Factory: Windows 10 or 11 and an NVIDIA graphics card with 8 GB of
-memory or more. They do not run on a Mac.
+- Episode Factory and Voice Factory: Windows 10 or 11 and an NVIDIA graphics card with 8 GB of memory or more. They do not run on a Mac.
+- Photo Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more. It does not run on a Mac.
 - Promo Factory: Chrome or Edge on an Android phone or on any computer.
 
 ### Using the apps fairly
@@ -1003,7 +1009,7 @@ publish for money – they are the vendors' terms, not ours. Local Factories is 
 - Use your plan yourself. Please do not share, resell or tamper with it or with the free trial.
 
 ### What you make
-The films, narrations and ads you make are yours. You decide what to make and where to publish it; we do not see
+The films, narrations, pictures and ads you make are yours. You decide what to make and where to publish it; we do not see
 or check it. You are responsible for making sure it follows the law and the rules of the place you publish it. If
 someone claims against us because of something you made or published against these terms, you agree to cover the
 reasonable loss that caused us.
