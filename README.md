@@ -39,7 +39,7 @@ Episode Factory turns a written script into a finished, narrated long-form 4K fi
 ## Built for real machines
 
 - It reads your card and sets itself up to fit it. How much of the card each step used, as we measured it: [Measured on real hardware](https://local-factories.com/measured#ef).
-- The download is a zip. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway.
+- The download is a zip of about 20 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway.
 - Updates arrive inside the app, and your films and settings are kept.
 - **Nothing is metered.** There are no per-minute voice bills and no credits; everything runs on your own PC.
 - Example: a 1 h 54 min film took 3 h 07 min – one film, first run, press to finished 4K file – 30 Sep 2026, version 3.4.0, on our own laptop with a 24 GB NVIDIA card ([watch the video of that run](https://youtu.be/Owo2AyJs0G4)). One run, not a promise of speed. Short films work just as well, because it takes any length.
