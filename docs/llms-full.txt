@@ -518,7 +518,7 @@ The download is a zip of about 8 MB. Right-click the zip, choose Extract All, th
 Internet
 For the install and to check your plan.
 Latest version
-Photo Factory 1.0.5, 15 December 2026. Updates arrive inside the app; your work and settings are kept.
+Photo Factory 1.0.6, 15 December 2026. Updates arrive inside the app; your work and settings are kept.
 One plan
 
 ### Price
@@ -713,7 +713,7 @@ Open Task Manager → Performance → GPU and read “Dedicated GPU memory”. T
 App · System · Graphics card · Download · Room on the drive · Latest version
 Episode Factory · Windows 10 or 11 · NVIDIA, 8 GB or more · A zip of about 20 MB · About 25 GB, plus about 55 GB free while a film renders · 3.8.6 · 15 December 2026
 Voice Factory · Windows 10 or 11 · NVIDIA, 8 GB or more · A zip of about 16 MB · About 18 GB · 1.6.9 · 14 December 2026
-Photo Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 4 GB or more · A zip of about 8 MB · About 45 to 55 GB · 1.0.5 · 15 December 2026
+Photo Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 4 GB or more · A zip of about 8 MB · About 45 to 55 GB · 1.0.6 · 15 December 2026
 Promo Factory · Chrome or Edge on an Android phone or on any computer. Nothing to install.
 The Windows apps do not run on a Mac. Voice Factory: making music needs a PC with 16 GB of memory (RAM) or more.
 
@@ -791,7 +791,7 @@ Not measured yet on these card sizes:
 - One whole dub from start to finish with the settings for 8 GB and larger cards
 
 ### Photo Factory
-Photo Factory needs an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more, so the table starts there.
+Photo Factory needs an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.0.6).
 Step · Card sizes · Card memory used, at most · Measured
 Animate: one short clip · 4 GB · 2,304 MiB, our card held to 3,400 MiB – below the 3,400 MiB a 4 GB card leaves · 15 Dec 2026
 Animate: one short clip · 6 GB · 3,855 MiB, our card held to 5,400 MiB – below the 5,400 MiB a 6 GB card leaves · 14 Dec 2026
