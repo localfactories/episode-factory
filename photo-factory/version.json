@@ -1,18 +1,17 @@
 {
   "applies_from": "",
   "date": "2026-12-15",
-  "file": "PhotoFactory_update_1.0.6_2026-12-15.7z",
-  "format": "7z",
-  "notes": "Expand now continues your photo cleanly. Nothing in the photo is painted a second time around it, and the new part is as sharp as the photo.",
+  "file": "",
+  "format": "",
+  "notes": "Cards with 8 GB now write descriptions with the smaller writer: a smaller download, it fits the card whole, and it also works in PCs with 16 GB of memory.",
   "product": "PhotoFactory",
   "python": [
     "3.12",
     "3.14"
   ],
-  "sha256": "377a7c213774ddc9512300f2d89cf563b3af8a68233fe37e68db5c259806e1a8",
-  "signature": "d211784214702e7e828c75e35c1e7aa1f4a66e56341246b160fb6646b4c7aad25b9739b9d90e1ed98e6b8a797cd6a7ef09d1ec850435786444c42b2562859f3822d3788c1b44162fddef3433c44459947088e598ffdf4ffc57c0f81ee0a7fa397e0695b1a8b96be8be4416761449f3f1b27e31d22a6307446dadc4ccf8fc1468d120472f8ddd31b2ad255d7797dac9a571e0cbad3184c5612e4f5e7f440b925bfa530864e33decffdc2a31ba380ae45a642dd5ff3c8e292f44b764aa28169c5c8e7ac1cdd360deabe0803076e0b94daa41bbd9bb0ff95c4135bf3e8f66ff49c8f5cc3070a1da396ebc7c44251147c75bd6b7ee668a801c9d7cb1b020708e614",
-  "size": 8382019,
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/photo-factory/releases/PhotoFactory_update_1.0.6_2026-12-15.7z",
-  "version": "1.0.6",
-  "zip": "PhotoFactory_1.0.6_2026-12-15.zip"
+  "sha256": "",
+  "size": 0,
+  "url": "",
+  "version": "1.0.7",
+  "zip": "PhotoFactory_1.0.7_2026-12-15.zip"
 }
