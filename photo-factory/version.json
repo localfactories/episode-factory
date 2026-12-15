@@ -1,17 +1,18 @@
 {
   "applies_from": "",
   "date": "2026-12-15",
-  "file": "",
-  "format": "",
+  "file": "PhotoFactory_update_1.0.7_2026-12-15.7z",
+  "format": "7z",
   "notes": "Cards with 8 GB now write descriptions with the smaller writer: a smaller download, it fits the card whole, and it also works in PCs with 16 GB of memory.",
   "product": "PhotoFactory",
   "python": [
     "3.12",
     "3.14"
   ],
-  "sha256": "",
-  "size": 0,
-  "url": "",
+  "sha256": "21e1fb0edd1c8e47a4cc1221ac1f6b774b2490ae0ed12eb0f27126e0c46301cd",
+  "signature": "5792a713ce4fe9517448c2618f0d39deadb1289d41e14b4060554e1efeb58abda0d799ce57983022ea17a0347350d5746e19bfbdeb86897203983cf890c8e4ba3060323f68050a9ea1ddb6d9190103503afbd68dd9121374ff5df80639b934e4434d95a43ef50e64082970e8e0427e32d0fe868d68ad7915c6a2c9473204b9186caf4b5e6a56aa767f1be63877aaddcf170424acdb17e1d88acc0be383838e84eccaf35f260384d7921837f52eb368ce62da0b80bd7b57405ed27546b9c44061deb31a70f3f2269d9845919801fc46274775399bfe55891dbab7c84a6d0bec7c3b7e675499f4839e8dc5f876b15788016692988984d6a469e4967d0df5b8817e",
+  "size": 8382899,
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/photo-factory/releases/PhotoFactory_update_1.0.7_2026-12-15.7z",
   "version": "1.0.7",
   "zip": "PhotoFactory_1.0.7_2026-12-15.zip"
 }
