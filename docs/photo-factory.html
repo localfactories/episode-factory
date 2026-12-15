@@ -530,7 +530,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     <div class="wrap hero-stage">
       <figure>
         <div class="frame">
-          <a class="player" id="demo" href="/img/pf-demo.mp4" data-goatcounter-click="pf-demo-thumbnail" onclick="playDemo(); return false;" aria-label="Play the demo"><img src="/img/pf-poster.jpg" alt="Photo Factory: a set of pictures from one file, a story with the same girl in each, an old family photo restored and a product in its scenes" width="1280" height="720" fetchpriority="high"><span class="play" style="left:72.5%;top:43.5%"><svg class="ico solid"><use href="#i-play"/></svg></span></a>
+          <a class="player" id="demo" href="https://youtu.be/riI8A9sNUuw" data-goatcounter-click="pf-demo-thumbnail" onclick="playDemo(); return false;" aria-label="Play the demo"><img src="/img/pf-poster.jpg" alt="Photo Factory: a set of pictures from one file, a story with the same girl in each, an old family photo restored and a product in its scenes" width="1280" height="720" fetchpriority="high"><span class="play" style="left:72.5%;top:43.5%"><svg class="ico solid"><use href="#i-play"/></svg></span></a>
         </div>
         <figcaption>The demo: every tool in under three minutes &ndash; every picture in it made with Photo Factory.</figcaption>
       </figure>
@@ -755,15 +755,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     p.removeAttribute("href"); p.onclick = null; p.style.cursor = "default";
     document.addEventListener("visibilitychange", function () { if (document.hidden) v.pause(); });
   }
-  // the demo plays here, on the page: the picture is swapped for the demo itself only when pressed
-  function playDemo() {
-    var p = document.getElementById("demo");
-    if (!p || p.querySelector("video")) return;
-    var v = document.createElement("video");
-    v.src = "/img/pf-demo.mp4"; v.controls = true; v.autoplay = true; v.playsInline = true;
-    v.setAttribute("poster", "/img/pf-poster.jpg");
-    p.replaceChildren(v); p.removeAttribute("href"); p.onclick = null; p.style.cursor = "default";
-  }
+  function playDemo() { playIn(document.getElementById("demo"), "riI8A9sNUuw", "Photo Factory demo"); }
   // the bar: the Apps panel opens on a press too (a touch screen has no hover); below 1180 px the Menu sheet
   (function () {
     var bar = document.getElementById("top-bar");
@@ -819,7 +811,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
                     font-size: 22px; line-height: 1; cursor: pointer; padding: 4px; }
   .dl-next[hidden] { display: none; }
 </style>
-<div class="dl-next" id="dl-next" role="status" hidden><button type="button" aria-label="Close">×</button><b>Downloading.</b> When it has finished, right-click the zip and choose <b>Extract All…</b> – into somewhere short such as <code data-folder>D:\EpisodeFactory</code> – then double-click <b>INSTALL.bat</b> in that folder. It needs Windows 10 or 11 and <span data-card>an NVIDIA graphics card with 8 GB of memory or more</span>. You agree to the terms once, on the install’s first screen; the 7 free days start the first time the app opens – nothing to type, no payment card. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway.</div>
+<div class="dl-next" id="dl-next" role="status" hidden><button type="button" aria-label="Close">×</button><b>Downloading.</b> When it has finished, right-click the zip and choose <b>Extract All…</b> – into somewhere short such as <code data-folder>D:\PhotoFactory</code> – then double-click <b>INSTALL.bat</b> in that folder. It needs Windows 10 or 11 and <span data-card>an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more</span>. You agree to the terms once, on the install’s first screen; the 7 free days start the first time the app opens – nothing to type, no payment card. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway.</div>
 <script>/* THE FREE DOWNLOAD, NO EMAIL (download_button.py): a computer downloads at once. A phone cannot run the
    program, so its button sends this page to the visitor's own PC - the phone's share menu, else the link copied */
 (function () {
@@ -850,7 +842,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
       var f = note.querySelector("[data-folder]");
       if (f) f.textContent = "D:\\" + (a.getAttribute("data-app") || "EpisodeFactory");
       var g = note.querySelector("[data-card]");
-      if (g) g.textContent = a.getAttribute("data-card") || "an NVIDIA graphics card with 8 GB of memory or more";
+      if (g) g.textContent = a.getAttribute("data-card") || "the graphics card named on the app’s own page";
       note.hidden = false;
     });
   });
