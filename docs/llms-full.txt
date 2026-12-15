@@ -531,7 +531,7 @@ One plan with everything in it.
 #### Photo Factory — unlimited
 Monthly £4.99 a month, tax included
 Yearly £29.99 a year, tax included – equal to £2.50 a month
-Already using it? Subscribe from inside the app – Settings, “Your plan”. Your pictures and settings are kept.
+Already using it? Subscribe from inside the app – the button with your free days, at the top of the window. Your pictures and settings are kept.
 - Unlimited pictures, every tool included
 - Animate: photos that come alive
 - Every update included
