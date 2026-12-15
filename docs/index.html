@@ -282,14 +282,13 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   .app-line { margin: 0 0 18px; font: 600 1.14rem/1.4 var(--display); letter-spacing: -.01em; color: var(--text); }
   .app-line em { font-style: normal; color: var(--amber-hi); }
   .app-desc { margin: 0 0 18px; color: #c9cdd3; font-size: 16px; line-height: 1.6; }
-  .app-card .points { margin: 0 0 22px; font-size: 15px; gap: 8px 18px; }
+  .app-card .points { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0 0 22px; font-size: 14.5px; line-height: 1.35; gap: 9px 14px; }
+  .app-card .points li { display: grid; grid-template-columns: 17px minmax(0, 1fr); align-items: start; }
+  .app-card .points .ico { margin-top: 1px; }
   .app-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; margin: auto 0 18px; padding-top: 18px; border-top: 1px solid var(--line); }
   .app-price .terms { flex-basis: 100%; color: var(--muted); font-size: 13.5px; line-height: 1.5; }
   .app-price .terms b { color: var(--amber-hi); font-weight: 600; }
-  .app-price .free-word { color: var(--text); font: 700 1.55rem/1.1 var(--display); letter-spacing: -.02em; }
-  .app-price .free-word + .terms { flex-basis: auto; flex: 1 1 220px; }
   /* (14 Dec 2026) a free app: the big word, a few words beside it, one smaller line below */
-  .app-price .free-note { margin-left: -10px; color: var(--amber-hi); font: 600 15px/1.3 var(--font); }
   .app-card .actions { flex-wrap: nowrap; }
   .app-card .actions .btn { flex: 1 1 0; padding-left: 12px; padding-right: 12px; }
   .app-card.compact .app-poster { padding: 16px 16px 0; }
@@ -409,6 +408,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     .app-poster { padding: 14px 14px 0; }
     .app-body { padding: 20px 20px 22px; }
     .app-name { font-size: 1.5rem; }
+    .app-card .points { grid-template-columns: 1fr; }
     .app-card .actions { flex-wrap: wrap; }
     .app-card .actions .btn { flex: 1 1 100%; }
     .app-chips { justify-content: flex-start; }
@@ -558,7 +558,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
         <p class="app-kicker">For faceless YouTube channels</p>
         <h3 class="app-name"><img src="/img/ef-icon.png" alt="" width="34" height="34"><a href="/episode-factory" data-goatcounter-click="home-ef-name">Episode Factory</a></h3>
         <p class="app-desc">Episode Factory turns a written script into a finished, narrated long-form 4K film for your YouTube channel, with footage matched to the words, on your own Windows PC.</p>
-        <ul class="points"><li><svg class="ico"><use href="#i-check"/></svg>No per-minute voice bills</li><li><svg class="ico"><use href="#i-check"/></svg>No editing timeline</li><li><svg class="ico"><use href="#i-check"/></svg>Any length</li></ul>
+        <ul class="points"><li><svg class="ico"><use href="#i-check"/></svg>Your own voice, checked</li><li><svg class="ico"><use href="#i-check"/></svg>Footage that fits the words</li><li><svg class="ico"><use href="#i-check"/></svg>Subtitles and chapters</li><li><svg class="ico"><use href="#i-check"/></svg>Title, description and tags</li><li><svg class="ico"><use href="#i-check"/></svg>No editing timeline</li><li><svg class="ico"><use href="#i-check"/></svg>Any length, no limit</li></ul>
         <p class="app-price"><span class="amt"><b>£18.99</b> <small>a month</small></span> <span class="amt"><b>£149</b> <small>a year</small></span> <span class="terms"><b>7 days free, no card.</b> Tax included, unlimited.</span></p>
         <div class="actions"><a class="btn btn-primary" href="/episode-factory" data-goatcounter-click="home-ef-see">See Episode Factory</a><a class="btn btn-ghost" href="https://local-factories.com/episode-factory/download" data-app="EpisodeFactory" data-card="an NVIDIA graphics card with 8 GB of memory or more" data-page="/episode-factory" data-goatcounter-click="home-ef-trial"><svg class="ico"><use href="#i-download"/></svg><span class="dl-label">Download free</span></a></div>
       </div>
@@ -569,30 +569,30 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
         <p class="app-kicker">For narrators, audiobooks and dubbing</p>
         <h3 class="app-name"><img src="/img/vf-icon.png" alt="" width="34" height="34"><a href="/voice-factory" data-goatcounter-click="home-vf-name">Voice Factory</a></h3>
         <p class="app-desc">Voice Factory turns any text into a checked narration with subtitles, and dubs videos into another language in the speakers' own voices, on your own Windows PC.</p>
-        <ul class="points"><li><svg class="ico"><use href="#i-check"/></svg>Every sentence listened to</li><li><svg class="ico"><use href="#i-check"/></svg>A voice changer and speech to text</li><li><svg class="ico"><use href="#i-check"/></svg>Songs from your words</li></ul>
+        <ul class="points"><li><svg class="ico"><use href="#i-check"/></svg>Every sentence listened to</li><li><svg class="ico"><use href="#i-check"/></svg>Videos dubbed, same voices</li><li><svg class="ico"><use href="#i-check"/></svg>Speech to text, with who said it</li><li><svg class="ico"><use href="#i-check"/></svg>A voice changer</li><li><svg class="ico"><use href="#i-check"/></svg>The voice without the noise</li><li><svg class="ico"><use href="#i-check"/></svg>Songs from your words</li></ul>
         <p class="app-price"><span class="amt"><b>£8.99</b> <small>a month</small></span> <span class="amt"><b>£69</b> <small>a year</small></span> <span class="terms"><b>7 days free, no card.</b> Tax included, unlimited.</span></p>
         <div class="actions"><a class="btn btn-primary" href="/voice-factory" data-goatcounter-click="home-vf-see">See Voice Factory</a><a class="btn btn-ghost" href="https://local-factories.com/voice-factory/download" data-app="VoiceFactory" data-card="an NVIDIA graphics card with 8 GB of memory or more" data-page="/voice-factory" data-goatcounter-click="home-vf-trial"><svg class="ico"><use href="#i-download"/></svg><span class="dl-label">Download free</span></a></div>
       </div>
     </article>
     <article class="app-card" id="app-af" data-reveal>
-      <a class="app-poster" href="/promo-factory/" data-goatcounter-click="home-af-picture" aria-label="Promo Factory"><span class="player"><img src="/img/af-poster.jpg" alt="Promo Factory: your photos become a video ad, on a phone or a computer" width="1280" height="720" loading="lazy"></span></a>
+      <a class="app-poster" href="/promo-factory/" data-goatcounter-click="home-af-demo" onclick="playOwn(this, '/img/af-ad.mp4', 'an ad made with Promo Factory'); return false;" aria-label="Play an ad made with Promo Factory"><span class="player"><img src="/img/af-poster.jpg" alt="Promo Factory: your photos become a video ad, wide for a website or tall for a phone" width="1280" height="720" loading="lazy"><span class="play" style="left:80.5%;top:41%"><svg class="ico solid"><use href="#i-play"/></svg></span></span></a>
       <div class="app-body">
         <p class="app-kicker">For small shops</p>
         <h3 class="app-name"><img src="/img/af-icon.png" alt="" width="34" height="34"><a href="/promo-factory/" data-goatcounter-click="home-af-name">Promo Factory</a></h3>
-        <p class="app-desc">Promo Factory turns your shop's photos or website into a video ad, made in the browser on your phone or computer.</p>
-        <ul class="points"><li><svg class="ico"><use href="#i-check"/></svg>Nothing to install</li><li><svg class="ico"><use href="#i-check"/></svg>Seven languages</li><li><svg class="ico"><use href="#i-check"/></svg>Your photos stay on your device</li></ul>
-        <p class="app-price"><span class="free-word">Free</span> <span class="free-note">to make ads.</span> <span class="terms"><b>Pro: £4.99 a month or £29.99 a year</b>, tax included &ndash; 7 days free.</span></p>
-        <div class="actions"><a class="btn btn-primary" href="/promo-factory/" data-goatcounter-click="home-af-open">Open Promo Factory</a><a class="btn btn-ghost" href="/pricing#plan-af" data-goatcounter-click="home-af-plans">Plans</a></div>
+        <p class="app-desc">Promo Factory turns your shop's photos, video clips or website into a finished video ad with music, made in the browser on your phone or computer.</p>
+        <ul class="points"><li><svg class="ico"><use href="#i-check"/></svg>Photos, clips or your website</li><li><svg class="ico"><use href="#i-check"/></svg>Music that fits the look</li><li><svg class="ico"><use href="#i-check"/></svg>Story, square and wide</li><li><svg class="ico"><use href="#i-check"/></svg>Seven languages</li><li><svg class="ico"><use href="#i-check"/></svg>Pro: your offer and QR code</li><li><svg class="ico"><use href="#i-check"/></svg>Pro: your voice, with captions</li></ul>
+        <p class="app-price"><span class="amt"><b>£4.99</b> <small>a month</small></span> <span class="amt"><b>£29.99</b> <small>a year</small></span> <span class="terms"><b>Making ads is free.</b> Pro: 7 days free, no card. Tax included.</span></p>
+        <div class="actions"><a class="btn btn-primary" href="/promo-factory/" data-goatcounter-click="home-af-open">Open Promo Factory</a><a class="btn btn-ghost" href="/pricing#plan-af" data-goatcounter-click="home-af-plans"><svg class="ico"><use href="#i-card"/></svg>See the plans</a></div>
       </div>
     </article>
     <article class="app-card" id="app-pf" data-reveal>
-      <a class="app-poster" href="/photo-factory#demo" data-goatcounter-click="home-pf-demo" aria-label="Watch the Photo Factory demo"><span class="player"><img src="/img/pf-poster.jpg" alt="Photo Factory: a few words become every picture of a story, with the same girl in each" width="1280" height="720" loading="lazy"><span class="play" style="left:59%;top:52%"><svg class="ico solid"><use href="#i-play"/></svg></span></span></a>
+      <a class="app-poster" href="/photo-factory" data-goatcounter-click="home-pf-demo" onclick="playOwn(this, '/img/pf-demo.mp4', 'the Photo Factory demo'); return false;" aria-label="Play the Photo Factory demo"><span class="player"><img src="/img/pf-poster.jpg" alt="Photo Factory: a set of pictures from one file, a story with the same girl in each, an old family photo restored and a product in its scenes" width="1280" height="720" loading="lazy"><span class="play" style="left:72.5%;top:43.5%"><svg class="ico solid"><use href="#i-play"/></svg></span></span></a>
       <div class="app-body">
         <p class="app-kicker">For shops, creators and families</p>
         <h3 class="app-name"><img src="/img/pf-icon.png" alt="" width="34" height="34"><a href="/photo-factory" data-goatcounter-click="home-pf-name">Photo Factory</a></h3>
-        <p class="app-desc">Photo Factory makes pictures from a few words or a whole story with the same characters in every picture, plus product photos and edits to your own photos, on your own Windows PC.</p>
-        <ul class="points"><li><svg class="ico"><use href="#i-check"/></svg>The same places, scene after scene</li><li><svg class="ico"><use href="#i-check"/></svg>Animate: a photo comes alive</li><li><svg class="ico"><use href="#i-check"/></svg>Old family photos restored</li></ul>
-        <p class="app-price"><span class="free-word">Free to try</span> <span class="free-note">&ndash; 7 days, no card.</span> <span class="terms">Buying opens soon: £4.99 a month or £29.99 a year, tax included.</span></p>
+        <p class="app-desc">Photo Factory turns a few words, a story or an attached file into pictures with the same characters, edits your own photos and brings them to life, on your own Windows PC.</p>
+        <ul class="points"><li><svg class="ico"><use href="#i-check"/></svg>Attach a file: pictures in bulk</li><li><svg class="ico"><use href="#i-check"/></svg>A whole story, the same faces</li><li><svg class="ico"><use href="#i-check"/></svg>Edit: remove, replace, expand</li><li><svg class="ico"><use href="#i-check"/></svg>Old family photos restored</li><li><svg class="ico"><use href="#i-check"/></svg>Product photos in six scenes</li><li><svg class="ico"><use href="#i-check"/></svg>Animate: a photo comes alive</li></ul>
+        <p class="app-price"><span class="amt"><b>£4.99</b> <small>a month</small></span> <span class="amt"><b>£29.99</b> <small>a year</small></span> <span class="terms"><b>7 days free, no card.</b> Tax included. Buying opens soon.</span></p>
         <div class="actions"><a class="btn btn-primary" href="/photo-factory" data-goatcounter-click="home-pf-see">See Photo Factory</a><a class="btn btn-ghost" href="https://local-factories.com/photo-factory/download" data-app="PhotoFactory" data-card="an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more" data-page="/photo-factory" data-goatcounter-click="home-pf-trial"><svg class="ico"><use href="#i-download"/></svg><span class="dl-label">Download free</span></a></div>
       </div>
     </article>
@@ -669,6 +669,17 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     p.removeAttribute("href");
     p.onclick = null;
     p.style.cursor = "default";
+  }
+  // ... or a film of our own: nothing is fetched before the press; one plays at a time, and a hidden page is silent
+  function playOwn(p, src, title) {
+    if (!p || p.querySelector("video")) return;
+    document.querySelectorAll(".player video").forEach(function (o) { if (o.controls) o.pause(); });
+    var v = document.createElement("video"), box = p.querySelector(".player") || p;
+    v.src = src; v.controls = true; v.autoplay = true; v.playsInline = true;
+    v.setAttribute("aria-label", title);
+    box.replaceChildren(v);
+    p.removeAttribute("href"); p.onclick = null; p.style.cursor = "default";
+    document.addEventListener("visibilitychange", function () { if (document.hidden) v.pause(); });
   }
   // the bar: the Apps panel opens on a press too (a touch screen has no hover); below 1180 px the Menu sheet
   (function () {

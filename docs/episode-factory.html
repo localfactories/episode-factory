@@ -271,14 +271,13 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   .app-line { margin: 0 0 18px; font: 600 1.14rem/1.4 var(--display); letter-spacing: -.01em; color: var(--text); }
   .app-line em { font-style: normal; color: var(--amber-hi); }
   .app-desc { margin: 0 0 18px; color: #c9cdd3; font-size: 16px; line-height: 1.6; }
-  .app-card .points { margin: 0 0 22px; font-size: 15px; gap: 8px 18px; }
+  .app-card .points { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0 0 22px; font-size: 14.5px; line-height: 1.35; gap: 9px 14px; }
+  .app-card .points li { display: grid; grid-template-columns: 17px minmax(0, 1fr); align-items: start; }
+  .app-card .points .ico { margin-top: 1px; }
   .app-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; margin: auto 0 18px; padding-top: 18px; border-top: 1px solid var(--line); }
   .app-price .terms { flex-basis: 100%; color: var(--muted); font-size: 13.5px; line-height: 1.5; }
   .app-price .terms b { color: var(--amber-hi); font-weight: 600; }
-  .app-price .free-word { color: var(--text); font: 700 1.55rem/1.1 var(--display); letter-spacing: -.02em; }
-  .app-price .free-word + .terms { flex-basis: auto; flex: 1 1 220px; }
   /* (14 Dec 2026) a free app: the big word, a few words beside it, one smaller line below */
-  .app-price .free-note { margin-left: -10px; color: var(--amber-hi); font: 600 15px/1.3 var(--font); }
   .app-card .actions { flex-wrap: nowrap; }
   .app-card .actions .btn { flex: 1 1 0; padding-left: 12px; padding-right: 12px; }
   .app-card.compact .app-poster { padding: 16px 16px 0; }
@@ -398,6 +397,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     .app-poster { padding: 14px 14px 0; }
     .app-body { padding: 20px 20px 22px; }
     .app-name { font-size: 1.5rem; }
+    .app-card .points { grid-template-columns: 1fr; }
     .app-card .actions { flex-wrap: wrap; }
     .app-card .actions .btn { flex: 1 1 100%; }
     .app-chips { justify-content: flex-start; }
@@ -435,7 +435,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   .episode-film figcaption { max-width: 760px; margin: 20px auto 0; text-align: center; color: var(--muted); font-size: 15.5px; line-height: 1.6; }
   .episode-film figcaption b { color: var(--amber); }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://local-factories.com/episode-factory#app","name":"Episode Factory","url":"https://local-factories.com/episode-factory","description":"Episode Factory turns a written script into a finished, narrated long-form 4K film for your YouTube channel, with footage matched to the words, on your own Windows PC.","applicationCategory":"MultimediaApplication","image":"https://local-factories.com/img/ef-demo-thumbnail.jpg","operatingSystem":"Windows 10, Windows 11","softwareRequirements":"Windows 10 or 11 and an NVIDIA graphics card with 8 GB of memory or more","downloadUrl":"https://local-factories.com/episode-factory/download","storageRequirements":"About 25 GB on the drive for the install, plus about 55 GB free while a film renders","fileSize":"20 MB","softwareVersion":"3.8.6","featureList":["No per-minute voice bills","No editing timeline","Any length","Free to try for 7 days, with no email and no payment card; the days start the first time the app opens."],"offers":[{"@type":"Offer","name":"Episode Factory, monthly","url":"https://local-factories.com/episode-factory#pricing","price":"18.99","priceCurrency":"GBP","availability":"https://schema.org/InStock","priceSpecification":[{"@type":"UnitPriceSpecification","name":"Free trial","price":"0","priceCurrency":"GBP","billingDuration":7,"unitCode":"DAY"},{"@type":"UnitPriceSpecification","price":"18.99","priceCurrency":"GBP","unitCode":"MON","valueAddedTaxIncluded":true}]},{"@type":"Offer","name":"Episode Factory, yearly","url":"https://local-factories.com/episode-factory#pricing","price":"149","priceCurrency":"GBP","availability":"https://schema.org/InStock","priceSpecification":[{"@type":"UnitPriceSpecification","name":"Free trial","price":"0","priceCurrency":"GBP","billingDuration":7,"unitCode":"DAY"},{"@type":"UnitPriceSpecification","price":"149","priceCurrency":"GBP","unitCode":"ANN","valueAddedTaxIncluded":true}]}],"publisher":{"@type":"Organization","name":"Local Factories","url":"https://local-factories.com/","logo":"https://local-factories.com/icon-192.png","email":"support@local-factories.com","sameAs":["https://www.youtube.com/@local.factories"],"@id":"https://local-factories.com/#org"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://local-factories.com/episode-factory#app","name":"Episode Factory","url":"https://local-factories.com/episode-factory","description":"Episode Factory turns a written script into a finished, narrated long-form 4K film for your YouTube channel, with footage matched to the words, on your own Windows PC.","applicationCategory":"MultimediaApplication","image":"https://local-factories.com/img/ef-demo-thumbnail.jpg","operatingSystem":"Windows 10, Windows 11","softwareRequirements":"Windows 10 or 11 and an NVIDIA graphics card with 8 GB of memory or more","downloadUrl":"https://local-factories.com/episode-factory/download","storageRequirements":"About 25 GB on the drive for the install, plus about 55 GB free while a film renders","fileSize":"20 MB","softwareVersion":"3.8.6","featureList":["Your own voice, checked","Footage that fits the words","Subtitles and chapters","Title, description and tags","No editing timeline","Any length, no limit","Free to try for 7 days, with no email and no payment card; the days start the first time the app opens."],"offers":[{"@type":"Offer","name":"Episode Factory, monthly","url":"https://local-factories.com/episode-factory#pricing","price":"18.99","priceCurrency":"GBP","availability":"https://schema.org/InStock","priceSpecification":[{"@type":"UnitPriceSpecification","name":"Free trial","price":"0","priceCurrency":"GBP","billingDuration":7,"unitCode":"DAY"},{"@type":"UnitPriceSpecification","price":"18.99","priceCurrency":"GBP","unitCode":"MON","valueAddedTaxIncluded":true}]},{"@type":"Offer","name":"Episode Factory, yearly","url":"https://local-factories.com/episode-factory#pricing","price":"149","priceCurrency":"GBP","availability":"https://schema.org/InStock","priceSpecification":[{"@type":"UnitPriceSpecification","name":"Free trial","price":"0","priceCurrency":"GBP","billingDuration":7,"unitCode":"DAY"},{"@type":"UnitPriceSpecification","price":"149","priceCurrency":"GBP","unitCode":"ANN","valueAddedTaxIncluded":true}]}],"publisher":{"@type":"Organization","name":"Local Factories","url":"https://local-factories.com/","logo":"https://local-factories.com/icon-192.png","email":"support@local-factories.com","sameAs":["https://www.youtube.com/@local.factories"],"@id":"https://local-factories.com/#org"}}</script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -658,24 +658,24 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
       </div>
     </article>
     <article class="app-card compact" id="also-af" data-reveal>
-      <a class="app-poster" href="/promo-factory/" data-goatcounter-click="ef-af-picture" aria-label="Promo Factory"><span class="player"><img src="/img/af-poster.jpg" alt="Promo Factory: your photos become a video ad, on a phone or a computer" width="1280" height="720" loading="lazy"></span></a>
+      <a class="app-poster" href="/promo-factory/" data-goatcounter-click="ef-af-demo" onclick="playOwn(this, '/img/af-ad.mp4', 'an ad made with Promo Factory'); return false;" aria-label="Play an ad made with Promo Factory"><span class="player"><img src="/img/af-poster.jpg" alt="Promo Factory: your photos become a video ad, wide for a website or tall for a phone" width="1280" height="720" loading="lazy"><span class="play" style="left:80.5%;top:41%"><svg class="ico solid"><use href="#i-play"/></svg></span></span></a>
       <div class="app-body">
         <p class="app-kicker">For small shops</p>
         <h3 class="app-name"><img src="/img/af-icon.png" alt="" width="34" height="34"><a href="/promo-factory/" data-goatcounter-click="ef-af-name">Promo Factory</a></h3>
         <p class="app-line">Your photos or your website in. <em>A video ad out.</em></p>
         
-        <p class="app-price"><span class="free-word">Free</span> <span class="free-note">to make ads.</span> <span class="terms"><b>Pro: £4.99 a month or £29.99 a year</b>, tax included &ndash; 7 days free.</span></p>
-        <div class="actions"><a class="btn btn-primary" href="/promo-factory/" data-goatcounter-click="ef-af-open">Open it</a><a class="btn btn-ghost" href="/pricing#plan-af" data-goatcounter-click="ef-af-plans">Plans</a></div>
+        <p class="app-price"><span class="amt"><b>£4.99</b> <small>a month</small></span> <span class="amt"><b>£29.99</b> <small>a year</small></span> <span class="terms"><b>Making ads is free.</b> Pro: 7 days free, no card. Tax included.</span></p>
+        <div class="actions"><a class="btn btn-primary" href="/promo-factory/" data-goatcounter-click="ef-af-open">Open it</a><a class="btn btn-ghost" href="/pricing#plan-af" data-goatcounter-click="ef-af-plans"><svg class="ico"><use href="#i-card"/></svg>See the plans</a></div>
       </div>
     </article>
     <article class="app-card compact" id="also-pf" data-reveal>
-      <a class="app-poster" href="/photo-factory#demo" data-goatcounter-click="ef-pf-demo" aria-label="Watch the Photo Factory demo"><span class="player"><img src="/img/pf-poster.jpg" alt="Photo Factory: a few words become every picture of a story, with the same girl in each" width="1280" height="720" loading="lazy"><span class="play" style="left:59%;top:52%"><svg class="ico solid"><use href="#i-play"/></svg></span></span></a>
+      <a class="app-poster" href="/photo-factory" data-goatcounter-click="ef-pf-demo" onclick="playOwn(this, '/img/pf-demo.mp4', 'the Photo Factory demo'); return false;" aria-label="Play the Photo Factory demo"><span class="player"><img src="/img/pf-poster.jpg" alt="Photo Factory: a set of pictures from one file, a story with the same girl in each, an old family photo restored and a product in its scenes" width="1280" height="720" loading="lazy"><span class="play" style="left:72.5%;top:43.5%"><svg class="ico solid"><use href="#i-play"/></svg></span></span></a>
       <div class="app-body">
         <p class="app-kicker">For shops, creators and families</p>
         <h3 class="app-name"><img src="/img/pf-icon.png" alt="" width="34" height="34"><a href="/photo-factory" data-goatcounter-click="ef-pf-name">Photo Factory</a></h3>
         <p class="app-line">A few words in. <em>Every picture out – and a photo brought to life.</em></p>
         
-        <p class="app-price"><span class="free-word">Free to try</span> <span class="free-note">&ndash; 7 days, no card.</span> <span class="terms">Buying opens soon: £4.99 a month or £29.99 a year, tax included.</span></p>
+        <p class="app-price"><span class="amt"><b>£4.99</b> <small>a month</small></span> <span class="amt"><b>£29.99</b> <small>a year</small></span> <span class="terms"><b>7 days free, no card.</b> Tax included. Buying opens soon.</span></p>
         <div class="actions"><a class="btn btn-primary" href="/photo-factory" data-goatcounter-click="ef-pf-see">See it</a><a class="btn btn-ghost" href="https://local-factories.com/photo-factory/download" data-app="PhotoFactory" data-card="an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more" data-page="/photo-factory" data-goatcounter-click="ef-pf-trial"><svg class="ico"><use href="#i-download"/></svg><span class="dl-label">Download free</span></a></div>
       </div>
     </article>
@@ -746,6 +746,17 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     p.removeAttribute("href");
     p.onclick = null;
     p.style.cursor = "default";
+  }
+  // ... or a film of our own: nothing is fetched before the press; one plays at a time, and a hidden page is silent
+  function playOwn(p, src, title) {
+    if (!p || p.querySelector("video")) return;
+    document.querySelectorAll(".player video").forEach(function (o) { if (o.controls) o.pause(); });
+    var v = document.createElement("video"), box = p.querySelector(".player") || p;
+    v.src = src; v.controls = true; v.autoplay = true; v.playsInline = true;
+    v.setAttribute("aria-label", title);
+    box.replaceChildren(v);
+    p.removeAttribute("href"); p.onclick = null; p.style.cursor = "default";
+    document.addEventListener("visibilitychange", function () { if (document.hidden) v.pause(); });
   }
   function playDemo() { playIn(document.getElementById("demo"), "G_CHzytT53M", "Episode Factory demo"); }
   // the film behind the headline: on a wide screen, when the reader has not asked for less motion or less data

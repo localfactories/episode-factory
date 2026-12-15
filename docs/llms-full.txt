@@ -39,34 +39,46 @@ For faceless YouTube channels
 
 #### Episode Factory
 Episode Factory turns a written script into a finished, narrated long-form 4K film for your YouTube channel, with footage matched to the words, on your own Windows PC.
-- No per-minute voice bills
+- Your own voice, checked
+- Footage that fits the words
+- Subtitles and chapters
+- Title, description and tags
 - No editing timeline
-- Any length
+- Any length, no limit
 £18.99 a month £149 a year 7 days free, no card. Tax included, unlimited.
 For narrators, audiobooks and dubbing
 
 #### Voice Factory
 Voice Factory turns any text into a checked narration with subtitles, and dubs videos into another language in the speakers' own voices, on your own Windows PC.
 - Every sentence listened to
-- A voice changer and speech to text
+- Videos dubbed, same voices
+- Speech to text, with who said it
+- A voice changer
+- The voice without the noise
 - Songs from your words
 £8.99 a month £69 a year 7 days free, no card. Tax included, unlimited.
 For small shops
 
 #### Promo Factory
-Promo Factory turns your shop's photos or website into a video ad, made in the browser on your phone or computer.
-- Nothing to install
+Promo Factory turns your shop's photos, video clips or website into a finished video ad with music, made in the browser on your phone or computer.
+- Photos, clips or your website
+- Music that fits the look
+- Story, square and wide
 - Seven languages
-- Your photos stay on your device
-Free to make ads. Pro: £4.99 a month or £29.99 a year, tax included – 7 days free.
+- Pro: your offer and QR code
+- Pro: your voice, with captions
+£4.99 a month £29.99 a year Making ads is free. Pro: 7 days free, no card. Tax included.
 For shops, creators and families
 
 #### Photo Factory
-Photo Factory makes pictures from a few words or a whole story with the same characters in every picture, plus product photos and edits to your own photos, on your own Windows PC.
-- The same places, scene after scene
-- Animate: a photo comes alive
+Photo Factory turns a few words, a story or an attached file into pictures with the same characters, edits your own photos and brings them to life, on your own Windows PC.
+- Attach a file: pictures in bulk
+- A whole story, the same faces
+- Edit: remove, replace, expand
 - Old family photos restored
-Free to try – 7 days, no card. Buying opens soon: £4.99 a month or £29.99 a year, tax included.
+- Product photos in six scenes
+- Animate: a photo comes alive
+£4.99 a month £29.99 a year 7 days free, no card. Tax included. Buying opens soon.
 Questions
 
 ### Before you choose
@@ -218,12 +230,12 @@ For small shops
 
 #### Promo Factory
 Your photos or your website in. A video ad out.
-Free to make ads. Pro: £4.99 a month or £29.99 a year, tax included – 7 days free.
+£4.99 a month £29.99 a year Making ads is free. Pro: 7 days free, no card. Tax included.
 For shops, creators and families
 
 #### Photo Factory
 A few words in. Every picture out – and a photo brought to life.
-Free to try – 7 days, no card. Buying opens soon: £4.99 a month or £29.99 a year, tax included.
+£4.99 a month £29.99 a year 7 days free, no card. Tax included. Buying opens soon.
 
 ### See it on your own script.
 Free for 7 days, no card. Then £18.99 a month or £149 a year, tax included, unlimited.
@@ -379,12 +391,12 @@ For small shops
 
 #### Promo Factory
 Your photos or your website in. A video ad out.
-Free to make ads. Pro: £4.99 a month or £29.99 a year, tax included – 7 days free.
+£4.99 a month £29.99 a year Making ads is free. Pro: 7 days free, no card. Tax included.
 For shops, creators and families
 
 #### Photo Factory
 A few words in. Every picture out – and a photo brought to life.
-Free to try – 7 days, no card. Buying opens soon: £4.99 a month or £29.99 a year, tax included.
+£4.99 a month £29.99 a year 7 days free, no card. Tax included. Buying opens soon.
 
 ### Hear it read your own text.
 Free for 7 days, no card. Then £8.99 a month or £69 a year, tax included, unlimited.
@@ -399,12 +411,12 @@ For shops, creators and families
 
 ## Same characters. Same places.
 Every picture.
-Photo Factory makes pictures from a few words or a whole story with the same characters in every picture, plus product photos and edits to your own photos, on your own Windows PC.
-- No new face in every picture
+Photo Factory turns a few words, a story or an attached file into pictures with the same characters, edits your own photos and brings them to life, on your own Windows PC.
+- Attach a file: pictures in bulk
 - Photos that come alive
 - No credits, no queue, no limit
 It downloads straight away – no email, no payment card. Buying opens soon: £4.99 a month or £29.99 a year, tax included.
-The demo: every picture tool in two and a half minutes – every picture in it made with Photo Factory.
+The demo: every tool in under three minutes – every picture in it made with Photo Factory.
 Needs: a Windows PC with an NVIDIA RTX card (20 series or newer), 4 GB or more – details below. It does not run on a Mac. Not sure? Open Task Manager → Performance → GPU and read “Dedicated GPU memory”.
 1 press a whole story, one picture for every paragraph
 6 scenes from one photo of a product
@@ -443,10 +455,10 @@ Paste a story: the same Mila, the same grandfather, the same harbour from the fi
 - Same characters
 - Words on pictures
 
-#### Your character, anywhere
-Make a character once – from words, or from a photo you have the right to use – then just write the name. A prompts file makes a whole set in one go, every place locked.
+#### Attach a file, get the whole set
+One idea on each line of a plain file, and the whole set is made in one go, every place locked. Make a character once – from words, or from a photo you have the right to use – then just write the name.
+- Text, CSV or JSON file
 - Characters
-- Prompts file
 - Background lock
 
 #### Animate – your photo comes alive New
@@ -482,7 +494,7 @@ One window. Every step runs on your machine.
 01 · WORDS
 
 #### A few words or a story
-Type an idea, paste a whole story, or drop in a prompts file – fifty lines, fifty pictures.
+Type an idea, paste a whole story, or attach a file – fifty lines, fifty pictures.
 02 · LOOK
 
 #### Choose a look
@@ -553,7 +565,7 @@ For small shops
 
 #### Promo Factory
 Your photos or your website in. A video ad out.
-Free to make ads. Pro: £4.99 a month or £29.99 a year, tax included – 7 days free.
+£4.99 a month £29.99 a year Making ads is free. Pro: 7 days free, no card. Tax included.
 
 ### Make your whole story tonight.
 
@@ -575,10 +587,12 @@ An interview or a podcast written out · Voice Factory · The recording · The t
 A voice without the music and the noise · Voice Factory · A recording or a video · The voice alone, and the background
 A song from your words · Voice Factory · Your words and a few sentences about the music · Takes to choose from
 Pictures for a story, with the same characters · Photo Factory · A few words or the whole story · One picture for every paragraph, the same faces and places in each
+Many pictures in one go · Photo Factory · A plain file, one idea on each line · A picture for every line, in one set
+A photo changed: something removed, replaced, expanded or cut out · Photo Factory · The photo · The same photo with only that changed
 Product photos without a studio · Photo Factory · One photo of the product · Six scenes, the product kept as it is
 An old family photo restored · Photo Factory · The photo · The same photo restored – your original never changes
 A photo that comes alive · Photo Factory · A photo · A short, seamless loop, as a video or a GIF
-A video ad for your shop · Promo Factory · Your shop's photos, or its web address · A video ad, made in your browser
+A video ad for your shop · Promo Factory · Your shop's photos or video clips, or its web address · A video ad, made in your browser
 
 ### A finished film, or only its narration?
 Episode Factory makes the whole film: narration, footage and render. Voice Factory makes the narration on its own – for a film you edit yourself, a podcast, a book or a course – plus dubbing, speech to text and music. They are separate plans.
@@ -796,7 +810,7 @@ Address: https://local-factories.com/about
 Company
 
 ## About Local Factories
-Local Factories makes apps that do a studio's work on your own device. Episode Factory turns a written script into a finished, narrated long-form 4K film for your YouTube channel, with footage matched to the words, on your own Windows PC. Voice Factory turns any text into a checked narration with subtitles, and dubs videos into another language in the speakers' own voices, on your own Windows PC. Promo Factory turns your shop's photos or website into a video ad, made in the browser on your phone or computer. Photo Factory makes pictures from a few words or a whole story with the same characters in every picture, plus product photos and edits to your own photos, on your own Windows PC.
+Local Factories makes apps that do a studio's work on your own device. Episode Factory turns a written script into a finished, narrated long-form 4K film for your YouTube channel, with footage matched to the words, on your own Windows PC. Voice Factory turns any text into a checked narration with subtitles, and dubs videos into another language in the speakers' own voices, on your own Windows PC. Promo Factory turns your shop's photos, video clips or website into a finished video ad with music, made in the browser on your phone or computer. Photo Factory turns a few words, a story or an attached file into pictures with the same characters, edits your own photos and brings them to life, on your own Windows PC.
 
 ### Who we are
 Local Factories is an independent software maker in the United Kingdom. Every app is designed, built and tested
@@ -1048,4 +1062,4 @@ Address: https://local-factories.com/promo-factory/
 
 (Its page is the app itself, in the browser.)
 
-Promo Factory turns your shop's photos or website into a video ad, made in the browser on your phone or computer. Runs in Chrome or Edge on an Android phone or on any computer. Nothing to install. Making ads is free; Promo Factory Pro is £4.99 a month or £29.99 a year, tax included, and can be tried free for 7 days with no payment card (£1.99 a month or £11.99 a year in countries the World Bank does not class as high income). Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer. Captions are written on your device too. It fetches only the music you choose, the part that writes captions (downloaded once, the first time you add them) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether this device's free Pro week was used, with a scrambled code of the device – never your photos, voice or ads.
+Promo Factory turns your shop's photos, video clips or website into a finished video ad with music, made in the browser on your phone or computer. Runs in Chrome or Edge on an Android phone or on any computer. Nothing to install. Making ads is free; Promo Factory Pro is £4.99 a month or £29.99 a year, tax included, and can be tried free for 7 days with no payment card (£1.99 a month or £11.99 a year in countries the World Bank does not class as high income). Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer. Captions are written on your device too. It fetches only the music you choose, the part that writes captions (downloaded once, the first time you add them) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether this device's free Pro week was used, with a scrambled code of the device – never your photos, voice or ads.

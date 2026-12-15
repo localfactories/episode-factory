@@ -6,7 +6,7 @@
 <script>/* the padlock for everyone: a visitor who arrives on the plain address is moved to the secure one, with the same campaign tags */
 if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location.hostname)) location.replace("https://local-factories.com" + location.pathname + location.search + location.hash);</script>
 <title>Photo Factory — the same characters in every picture, and photos that come alive</title>
-<meta name="description" content="Photo Factory makes pictures from a few words or a whole story with the same characters in every picture, plus product photos and edits to your own photos, on your own Windows PC. Animate brings a photo to life as a short, seamless loop. Free for 7 days.">
+<meta name="description" content="Photo Factory turns a few words, a story or an attached file into pictures with the same characters, edits your own photos and brings them to life, on your own Windows PC. Free for 7 days.">
 <meta name="theme-color" content="#0a0c0f">
 <link rel="canonical" href="https://local-factories.com/photo-factory">
 <link rel="icon" href="/img/pf-favicon.ico" sizes="any">
@@ -16,7 +16,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
 <meta property="og:site_name" content="Local Factories">
 <meta property="og:url" content="https://local-factories.com/photo-factory">
 <meta property="og:title" content="Photo Factory — the same characters in every picture, and photos that come alive">
-<meta property="og:description" content="Photo Factory makes pictures from a few words or a whole story with the same characters in every picture, plus product photos and edits to your own photos, on your own Windows PC. Animate brings a photo to life as a short, seamless loop. Free for 7 days.">
+<meta property="og:description" content="Photo Factory turns a few words, a story or an attached file into pictures with the same characters, edits your own photos and brings them to life, on your own Windows PC. Free for 7 days.">
 <meta property="og:image" content="https://local-factories.com/img/pf-poster.jpg">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
@@ -271,14 +271,13 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   .app-line { margin: 0 0 18px; font: 600 1.14rem/1.4 var(--display); letter-spacing: -.01em; color: var(--text); }
   .app-line em { font-style: normal; color: var(--amber-hi); }
   .app-desc { margin: 0 0 18px; color: #c9cdd3; font-size: 16px; line-height: 1.6; }
-  .app-card .points { margin: 0 0 22px; font-size: 15px; gap: 8px 18px; }
+  .app-card .points { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0 0 22px; font-size: 14.5px; line-height: 1.35; gap: 9px 14px; }
+  .app-card .points li { display: grid; grid-template-columns: 17px minmax(0, 1fr); align-items: start; }
+  .app-card .points .ico { margin-top: 1px; }
   .app-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; margin: auto 0 18px; padding-top: 18px; border-top: 1px solid var(--line); }
   .app-price .terms { flex-basis: 100%; color: var(--muted); font-size: 13.5px; line-height: 1.5; }
   .app-price .terms b { color: var(--amber-hi); font-weight: 600; }
-  .app-price .free-word { color: var(--text); font: 700 1.55rem/1.1 var(--display); letter-spacing: -.02em; }
-  .app-price .free-word + .terms { flex-basis: auto; flex: 1 1 220px; }
   /* (14 Dec 2026) a free app: the big word, a few words beside it, one smaller line below */
-  .app-price .free-note { margin-left: -10px; color: var(--amber-hi); font: 600 15px/1.3 var(--font); }
   .app-card .actions { flex-wrap: nowrap; }
   .app-card .actions .btn { flex: 1 1 0; padding-left: 12px; padding-right: 12px; }
   .app-card.compact .app-poster { padding: 16px 16px 0; }
@@ -398,6 +397,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     .app-poster { padding: 14px 14px 0; }
     .app-body { padding: 20px 20px 22px; }
     .app-name { font-size: 1.5rem; }
+    .app-card .points { grid-template-columns: 1fr; }
     .app-card .actions { flex-wrap: wrap; }
     .app-card .actions .btn { flex: 1 1 100%; }
     .app-chips { justify-content: flex-start; }
@@ -435,7 +435,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   .episode-film figcaption { max-width: 760px; margin: 20px auto 0; text-align: center; color: var(--muted); font-size: 15.5px; line-height: 1.6; }
   .episode-film figcaption b { color: var(--amber); }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://local-factories.com/photo-factory#app","name":"Photo Factory","url":"https://local-factories.com/photo-factory","description":"Photo Factory makes pictures from a few words or a whole story with the same characters in every picture, plus product photos and edits to your own photos, on your own Windows PC.","applicationCategory":"DesignApplication","image":"https://local-factories.com/img/pf-poster.jpg","operatingSystem":"Windows 10, Windows 11","softwareRequirements":"Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more","downloadUrl":"https://local-factories.com/photo-factory/download","storageRequirements":"About 45 to 55 GB on the drive for the install","fileSize":"8 MB","softwareVersion":"1.0.5","featureList":["The same places, scene after scene","Animate: a photo comes alive","Old family photos restored","Free to try for 7 days, with no email and no payment card. Buying opens soon."],"publisher":{"@type":"Organization","name":"Local Factories","url":"https://local-factories.com/","logo":"https://local-factories.com/icon-192.png","email":"support@local-factories.com","sameAs":["https://www.youtube.com/@local.factories"],"@id":"https://local-factories.com/#org"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://local-factories.com/photo-factory#app","name":"Photo Factory","url":"https://local-factories.com/photo-factory","description":"Photo Factory turns a few words, a story or an attached file into pictures with the same characters, edits your own photos and brings them to life, on your own Windows PC.","applicationCategory":"DesignApplication","image":"https://local-factories.com/img/pf-poster.jpg","operatingSystem":"Windows 10, Windows 11","softwareRequirements":"Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more","downloadUrl":"https://local-factories.com/photo-factory/download","storageRequirements":"About 45 to 55 GB on the drive for the install","fileSize":"8 MB","softwareVersion":"1.0.5","featureList":["Attach a file: pictures in bulk","A whole story, the same faces","Edit: remove, replace, expand","Old family photos restored","Product photos in six scenes","Animate: a photo comes alive","Free to try for 7 days, with no email and no payment card. Buying opens soon."],"publisher":{"@type":"Organization","name":"Local Factories","url":"https://local-factories.com/","logo":"https://local-factories.com/icon-192.png","email":"support@local-factories.com","sameAs":["https://www.youtube.com/@local.factories"],"@id":"https://local-factories.com/#org"}}</script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -519,8 +519,8 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     <div class="wrap hero-copy">
       <p class="chip"><i></i>For shops, creators and families</p>
       <h1>Same characters. Same places.<br><em>Every picture.</em></h1>
-      <p class="lead">Photo Factory makes pictures from a few words or a whole story with the same characters in every picture, plus product photos and edits to your own photos, on your own Windows PC.</p>
-      <ul class="points"><li><svg class="ico"><use href="#i-check"/></svg>No new face in every picture</li><li><svg class="ico"><use href="#i-check"/></svg>Photos that come alive</li><li><svg class="ico"><use href="#i-check"/></svg>No credits, no queue, no limit</li></ul>
+      <p class="lead">Photo Factory turns a few words, a story or an attached file into pictures with the same characters, edits your own photos and brings them to life, on your own Windows PC.</p>
+      <ul class="points"><li><svg class="ico"><use href="#i-check"/></svg>Attach a file: pictures in bulk</li><li><svg class="ico"><use href="#i-check"/></svg>Photos that come alive</li><li><svg class="ico"><use href="#i-check"/></svg>No credits, no queue, no limit</li></ul>
       <div class="actions">
         <a class="btn btn-primary" href="https://local-factories.com/photo-factory/download" data-app="PhotoFactory" data-card="an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more" data-goatcounter-click="pf-trial-hero"><svg class="ico"><use href="#i-download"/></svg><span class="dl-label">Download free<span class="dl-more"> &ndash; 7 days, no card</span></span></a>
         <a class="btn btn-ghost" href="#demo" data-goatcounter-click="pf-demo-button" onclick="playDemo(); return false;"><svg class="ico solid"><use href="#i-play"/></svg>Watch the demo</a>
@@ -530,9 +530,9 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     <div class="wrap hero-stage">
       <figure>
         <div class="frame">
-          <a class="player" id="demo" href="/img/pf-demo.mp4" data-goatcounter-click="pf-demo-thumbnail" onclick="playDemo(); return false;" aria-label="Play the demo"><img src="/img/pf-poster.jpg" alt="Photo Factory: a few words become every picture of a story, with the same girl in each" width="1280" height="720" fetchpriority="high"><span class="play" style="left:59%;top:52%"><svg class="ico solid"><use href="#i-play"/></svg></span></a>
+          <a class="player" id="demo" href="/img/pf-demo.mp4" data-goatcounter-click="pf-demo-thumbnail" onclick="playDemo(); return false;" aria-label="Play the demo"><img src="/img/pf-poster.jpg" alt="Photo Factory: a set of pictures from one file, a story with the same girl in each, an old family photo restored and a product in its scenes" width="1280" height="720" fetchpriority="high"><span class="play" style="left:72.5%;top:43.5%"><svg class="ico solid"><use href="#i-play"/></svg></span></a>
         </div>
-        <figcaption>The demo: every picture tool in two and a half minutes &ndash; every picture in it made with Photo Factory.</figcaption>
+        <figcaption>The demo: every tool in under three minutes &ndash; every picture in it made with Photo Factory.</figcaption>
       </figure>
       
       <div class="needs"><svg class="ico"><use href="#i-monitor"/></svg><div><b>Needs:</b> a Windows PC with an NVIDIA RTX card (20 series or newer), 4 GB or more &ndash; <a href="#need">details below</a>. It does not run on a Mac. <span>Not sure? Open Task Manager &rarr; Performance &rarr; GPU and read &ldquo;Dedicated GPU memory&rdquo;.</span></div></div>
@@ -565,7 +565,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
           <figure class="feature-shot"><img src="/img/pf-story.webp" alt="A story made by Photo Factory: Mila and her grandfather in every picture with the same faces and clothes, the same harbour and lighthouse" width="1440" height="830" loading="lazy" decoding="async"></figure>
         </div>
         <div class="feature" data-reveal>
-          <div><h3>Your character, anywhere</h3><p>Make a character once &ndash; from words, or from a photo you have the right to use &ndash; then just write the name. A prompts file makes a whole set in one go, every place locked.</p><ul class="chips"><li>Characters</li><li>Prompts file</li><li>Background lock</li></ul></div>
+          <div><h3>Attach a file, get the whole set</h3><p>One idea on each line of a plain file, and the whole set is made in one go, every place locked. Make a character once &ndash; from words, or from a photo you have the right to use &ndash; then just write the name.</p><ul class="chips"><li>Text, CSV or JSON file</li><li>Characters</li><li>Background lock</li></ul></div>
           <figure class="feature-shot"><img src="/img/pf-places.webp" alt="A set made by Photo Factory from a prompts file: the same woman in a riad, in the desert and in a blue city" width="1440" height="830" loading="lazy" decoding="async"></figure>
         </div>
         <div class="feature" data-reveal id="animate">
@@ -590,7 +590,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
         <h2>How it works</h2>
         <p class="sub">One window. Every step runs on your machine.</p>
       </div>
-      <div class="steps"><div class="card step" data-reveal><p class="no">01 · WORDS</p><svg class="ico"><use href="#i-text"/></svg><h3>A few words or a story</h3><p>Type an idea, paste a whole story, or drop in a prompts file &ndash; fifty lines, fifty pictures.</p></div><div class="card step" data-reveal><p class="no">02 · LOOK</p><svg class="ico"><use href="#i-image"/></svg><h3>Choose a look</h3><p>Photo, cinematic, 3D, anime, watercolour, portrait, oil or storybook.</p></div><div class="card step" data-reveal><p class="no">03 · MAKE</p><svg class="ico"><use href="#i-users"/></svg><h3>Press Make</h3><p>The characters come first, then every scene, each place kept the same.</p></div><div class="card step" data-reveal><p class="no">04 · PICTURES</p><svg class="ico"><use href="#i-pen"/></svg><h3>Keep, change or edit</h3><p>Change any picture with a few words, edit it or bring it to life.</p></div></div>
+      <div class="steps"><div class="card step" data-reveal><p class="no">01 · WORDS</p><svg class="ico"><use href="#i-text"/></svg><h3>A few words or a story</h3><p>Type an idea, paste a whole story, or attach a file &ndash; fifty lines, fifty pictures.</p></div><div class="card step" data-reveal><p class="no">02 · LOOK</p><svg class="ico"><use href="#i-image"/></svg><h3>Choose a look</h3><p>Photo, cinematic, 3D, anime, watercolour, portrait, oil or storybook.</p></div><div class="card step" data-reveal><p class="no">03 · MAKE</p><svg class="ico"><use href="#i-users"/></svg><h3>Press Make</h3><p>The characters come first, then every scene, each place kept the same.</p></div><div class="card step" data-reveal><p class="no">04 · PICTURES</p><svg class="ico"><use href="#i-pen"/></svg><h3>Keep, change or edit</h3><p>Change any picture with a few words, edit it or bring it to life.</p></div></div>
     </div>
   </section>
   <section id="need">
@@ -666,14 +666,14 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
       </div>
     </article>
     <article class="app-card compact" id="also-af" data-reveal>
-      <a class="app-poster" href="/promo-factory/" data-goatcounter-click="pf-af-picture" aria-label="Promo Factory"><span class="player"><img src="/img/af-poster.jpg" alt="Promo Factory: your photos become a video ad, on a phone or a computer" width="1280" height="720" loading="lazy"></span></a>
+      <a class="app-poster" href="/promo-factory/" data-goatcounter-click="pf-af-demo" onclick="playOwn(this, '/img/af-ad.mp4', 'an ad made with Promo Factory'); return false;" aria-label="Play an ad made with Promo Factory"><span class="player"><img src="/img/af-poster.jpg" alt="Promo Factory: your photos become a video ad, wide for a website or tall for a phone" width="1280" height="720" loading="lazy"><span class="play" style="left:80.5%;top:41%"><svg class="ico solid"><use href="#i-play"/></svg></span></span></a>
       <div class="app-body">
         <p class="app-kicker">For small shops</p>
         <h3 class="app-name"><img src="/img/af-icon.png" alt="" width="34" height="34"><a href="/promo-factory/" data-goatcounter-click="pf-af-name">Promo Factory</a></h3>
         <p class="app-line">Your photos or your website in. <em>A video ad out.</em></p>
         
-        <p class="app-price"><span class="free-word">Free</span> <span class="free-note">to make ads.</span> <span class="terms"><b>Pro: £4.99 a month or £29.99 a year</b>, tax included &ndash; 7 days free.</span></p>
-        <div class="actions"><a class="btn btn-primary" href="/promo-factory/" data-goatcounter-click="pf-af-open">Open it</a><a class="btn btn-ghost" href="/pricing#plan-af" data-goatcounter-click="pf-af-plans">Plans</a></div>
+        <p class="app-price"><span class="amt"><b>£4.99</b> <small>a month</small></span> <span class="amt"><b>£29.99</b> <small>a year</small></span> <span class="terms"><b>Making ads is free.</b> Pro: 7 days free, no card. Tax included.</span></p>
+        <div class="actions"><a class="btn btn-primary" href="/promo-factory/" data-goatcounter-click="pf-af-open">Open it</a><a class="btn btn-ghost" href="/pricing#plan-af" data-goatcounter-click="pf-af-plans"><svg class="ico"><use href="#i-card"/></svg>See the plans</a></div>
       </div>
     </article>
       </div>
@@ -743,6 +743,17 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     p.removeAttribute("href");
     p.onclick = null;
     p.style.cursor = "default";
+  }
+  // ... or a film of our own: nothing is fetched before the press; one plays at a time, and a hidden page is silent
+  function playOwn(p, src, title) {
+    if (!p || p.querySelector("video")) return;
+    document.querySelectorAll(".player video").forEach(function (o) { if (o.controls) o.pause(); });
+    var v = document.createElement("video"), box = p.querySelector(".player") || p;
+    v.src = src; v.controls = true; v.autoplay = true; v.playsInline = true;
+    v.setAttribute("aria-label", title);
+    box.replaceChildren(v);
+    p.removeAttribute("href"); p.onclick = null; p.style.cursor = "default";
+    document.addEventListener("visibilitychange", function () { if (document.hidden) v.pause(); });
   }
   // the demo plays here, on the page: the picture is swapped for the demo itself only when pressed
   function playDemo() {
