@@ -275,6 +275,10 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   .app-card .points li { display: grid; grid-template-columns: 17px minmax(0, 1fr); align-items: start; }
   .app-card .points .ico { margin-top: 1px; }
   .app-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; margin: auto 0 18px; padding-top: 18px; border-top: 1px solid var(--line); }
+  /* (15 Dec 2026) what it runs on, on every card, just above its price */
+  .app-needs { display: flex; align-items: center; gap: 9px; margin: auto 0 14px; color: var(--muted); font-size: 14px; line-height: 1.4; }
+  .app-needs .ico { color: var(--amber); flex: none; }
+  .app-needs + .app-price { margin-top: 0; }
   .app-price .terms { flex-basis: 100%; color: var(--muted); font-size: 13.5px; line-height: 1.5; }
   .app-price .terms b { color: var(--amber-hi); font-weight: 600; }
   /* (14 Dec 2026) a free app: the big word, a few words beside it, one smaller line below */
@@ -447,12 +451,14 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   .need-table thead th { color: var(--dim); font: 650 12px/1.3 var(--font); letter-spacing: .12em; text-transform: uppercase; }
   .jobs-table tbody th { white-space: normal; width: 30%; }
   .jobs-table td:nth-child(2) { white-space: nowrap; }
+  .mine-table tbody th { white-space: normal; width: 44%; }
   .need-table [data-label]::before { display: none; }
   /* (14 Dec 2026, the check: on a phone the stacked cells lost their column names, and a job was squeezed into 30%)
      each stacked cell says what it is; the row's heading takes the whole width */
   @media (max-width: 640px) { .need-table thead { display: none; } .need-table tr { display: block; padding: 10px 0; border-bottom: 1px solid var(--line); } .need-table th, .need-table td { display: block; border: 0; padding: 3px 0; }
     .need-table tbody th, .jobs-table tbody th { width: auto; white-space: normal; }
     .jobs-table td:nth-child(2) { white-space: normal; }
+    .mine-table tbody th { width: auto; }
     .need-table [data-label]::before { display: inline; content: attr(data-label) ": "; color: var(--dim); } }
   .measured-table { font-size: 14.5px; table-layout: fixed; }
   .measured-table th, .measured-table thead th { white-space: normal; }
@@ -556,8 +562,12 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   <h2 id="film-or-narration">A finished film, or only its narration?</h2>
   <p>Episode Factory makes the whole film: narration, footage and render. Voice Factory makes the narration on its own &ndash; for a film you edit yourself, a podcast, a book or a course &ndash; plus dubbing, speech to text and music. They are separate plans.</p>
 
-  <h2 id="needs">What each one needs</h2>
-  <p>Episode Factory and Voice Factory: Windows 10 or 11 and an NVIDIA graphics card with 8 GB of memory or more. Photo Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more. In Voice Factory, making music needs a PC with 16 GB of memory (RAM) or more. Promo Factory runs in Chrome or Edge on an Android phone or on any computer. <a href="/help#will-it-run">What each app needs, in full</a>.</p>
+  <h2 id="needs">Which apps run on my PC?</h2>
+  <table class="need-table mine-table">
+    <thead><tr><th>What you have</th><th>What runs on it</th></tr></thead>
+    <tbody><tr><th>An NVIDIA card, 8 GB or more</th><td data-label="Runs">Episode Factory, Voice Factory, Photo Factory (RTX cards), Promo Factory</td></tr><tr><th>An NVIDIA RTX card, 4 to 7 GB</th><td data-label="Runs">Photo Factory, Promo Factory</td></tr><tr><th>No NVIDIA card, a Mac, or an Android phone</th><td data-label="Runs">Promo Factory</td></tr></tbody>
+  </table>
+  <p>Episode Factory and Voice Factory: Windows 10 or 11 and an NVIDIA graphics card with 8 GB of memory or more. Photo Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more. In Voice Factory, making music needs a PC with 16 GB of memory (RAM) or more. Promo Factory runs in Chrome or Edge on an Android phone or on any computer. <a href="/help#will-it-run">What each app needs, in full</a>. What was measured on which card: <a href="/measured">Measured performance</a>.</p>
 
   <h2 id="unsure">Not sure?</h2>
   <p>Write to <a href="mailto:support@local-factories.com">support@local-factories.com</a>: tell us what you want to make, and we tell you which app does it &ndash; or that none of them does.</p>

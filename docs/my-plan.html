@@ -276,6 +276,10 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   .app-card .points li { display: grid; grid-template-columns: 17px minmax(0, 1fr); align-items: start; }
   .app-card .points .ico { margin-top: 1px; }
   .app-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; margin: auto 0 18px; padding-top: 18px; border-top: 1px solid var(--line); }
+  /* (15 Dec 2026) what it runs on, on every card, just above its price */
+  .app-needs { display: flex; align-items: center; gap: 9px; margin: auto 0 14px; color: var(--muted); font-size: 14px; line-height: 1.4; }
+  .app-needs .ico { color: var(--amber); flex: none; }
+  .app-needs + .app-price { margin-top: 0; }
   .app-price .terms { flex-basis: 100%; color: var(--muted); font-size: 13.5px; line-height: 1.5; }
   .app-price .terms b { color: var(--amber-hi); font-weight: 600; }
   /* (14 Dec 2026) a free app: the big word, a few words beside it, one smaller line below */

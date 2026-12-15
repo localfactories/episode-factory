@@ -275,6 +275,10 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   .app-card .points li { display: grid; grid-template-columns: 17px minmax(0, 1fr); align-items: start; }
   .app-card .points .ico { margin-top: 1px; }
   .app-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; margin: auto 0 18px; padding-top: 18px; border-top: 1px solid var(--line); }
+  /* (15 Dec 2026) what it runs on, on every card, just above its price */
+  .app-needs { display: flex; align-items: center; gap: 9px; margin: auto 0 14px; color: var(--muted); font-size: 14px; line-height: 1.4; }
+  .app-needs .ico { color: var(--amber); flex: none; }
+  .app-needs + .app-price { margin-top: 0; }
   .app-price .terms { flex-basis: 100%; color: var(--muted); font-size: 13.5px; line-height: 1.5; }
   .app-price .terms b { color: var(--amber-hi); font-weight: 600; }
   /* (14 Dec 2026) a free app: the big word, a few words beside it, one smaller line below */
@@ -447,12 +451,14 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   .need-table thead th { color: var(--dim); font: 650 12px/1.3 var(--font); letter-spacing: .12em; text-transform: uppercase; }
   .jobs-table tbody th { white-space: normal; width: 30%; }
   .jobs-table td:nth-child(2) { white-space: nowrap; }
+  .mine-table tbody th { white-space: normal; width: 44%; }
   .need-table [data-label]::before { display: none; }
   /* (14 Dec 2026, the check: on a phone the stacked cells lost their column names, and a job was squeezed into 30%)
      each stacked cell says what it is; the row's heading takes the whole width */
   @media (max-width: 640px) { .need-table thead { display: none; } .need-table tr { display: block; padding: 10px 0; border-bottom: 1px solid var(--line); } .need-table th, .need-table td { display: block; border: 0; padding: 3px 0; }
     .need-table tbody th, .jobs-table tbody th { width: auto; white-space: normal; }
     .jobs-table td:nth-child(2) { white-space: normal; }
+    .mine-table tbody th { width: auto; }
     .need-table [data-label]::before { display: inline; content: attr(data-label) ": "; color: var(--dim); } }
   .measured-table { font-size: 14.5px; table-layout: fixed; }
   .measured-table th, .measured-table thead th { white-space: normal; }

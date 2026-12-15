@@ -286,6 +286,10 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   .app-card .points li { display: grid; grid-template-columns: 17px minmax(0, 1fr); align-items: start; }
   .app-card .points .ico { margin-top: 1px; }
   .app-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; margin: auto 0 18px; padding-top: 18px; border-top: 1px solid var(--line); }
+  /* (15 Dec 2026) what it runs on, on every card, just above its price */
+  .app-needs { display: flex; align-items: center; gap: 9px; margin: auto 0 14px; color: var(--muted); font-size: 14px; line-height: 1.4; }
+  .app-needs .ico { color: var(--amber); flex: none; }
+  .app-needs + .app-price { margin-top: 0; }
   .app-price .terms { flex-basis: 100%; color: var(--muted); font-size: 13.5px; line-height: 1.5; }
   .app-price .terms b { color: var(--amber-hi); font-weight: 600; }
   /* (14 Dec 2026) a free app: the big word, a few words beside it, one smaller line below */
@@ -446,7 +450,11 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   .rows-list b, .rows-list a b { color: var(--text); font-weight: 650; }
   .answers .fine { margin: 12px 0 0; font-size: 13.5px; }
   #apps { padding-top: 56px; }
-  @media (max-width: 1000px) { .answers { grid-template-columns: 1fr; max-width: 660px; margin: 0 auto; } }
+  @media (max-width: 1000px) { .answers { grid-template-columns: 1fr; max-width: 660px; margin: 0 auto; }
+    /* (15 Dec 2026, Gemini's review) one column: the four answers pushed the apps almost three screens down a phone -
+       there the apps come first, then the answers, then the questions */
+    main { display: flex; flex-direction: column; }
+    main > .hero { order: 0; } #apps { order: 1; padding-top: 12px; } #answers { order: 2; padding-top: 48px; } #questions { order: 3; } }
   @media (max-width: 640px) { .answers .card { padding: 22px 20px; } }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Local Factories","url":"https://local-factories.com/","logo":"https://local-factories.com/icon-192.png","email":"support@local-factories.com","sameAs":["https://www.youtube.com/@local.factories"],"@id":"https://local-factories.com/#org","description":"Local Factories is an independent software maker in the United Kingdom: its apps turn your words and photos into finished films, narrations, pictures and video ads, on your own computer or phone."},{"@type":"WebSite","@id":"https://local-factories.com/#site","url":"https://local-factories.com/","name":"Local Factories","description":"Local Factories is an independent software maker in the United Kingdom: its apps turn your words and photos into finished films, narrations, pictures and video ads, on your own computer or phone.","inLanguage":"en-GB","publisher":{"@id":"https://local-factories.com/#org"}}]}</script>
@@ -558,6 +566,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
         <h3 class="app-name"><img src="/img/ef-icon.png" alt="" width="34" height="34"><a href="/episode-factory" data-goatcounter-click="home-ef-name">Episode Factory</a></h3>
         <p class="app-desc">Episode Factory turns a written script into a finished, narrated long-form 4K film for your YouTube channel, with footage matched to the words, on your own Windows PC.</p>
         <ul class="points"><li><svg class="ico"><use href="#i-check"/></svg>Your own voice, checked</li><li><svg class="ico"><use href="#i-check"/></svg>Footage that fits the words</li><li><svg class="ico"><use href="#i-check"/></svg>Subtitles and chapters</li><li><svg class="ico"><use href="#i-check"/></svg>Title, description and tags</li><li><svg class="ico"><use href="#i-check"/></svg>No editing timeline</li><li><svg class="ico"><use href="#i-check"/></svg>Any length, no limit</li></ul>
+        <p class="app-needs"><svg class="ico"><use href="#i-monitor"/></svg>Windows PC · NVIDIA card, 8 GB or more</p>
         <p class="app-price"><span class="amt"><b>£18.99</b> <small>a month</small></span> <span class="amt"><b>£149</b> <small>a year</small></span> <span class="terms"><b>7 days free, no card.</b> Tax included, unlimited.</span></p>
         <div class="actions"><a class="btn btn-primary" href="/episode-factory" data-goatcounter-click="home-ef-see">See Episode Factory</a><a class="btn btn-ghost" href="https://local-factories.com/episode-factory/download" data-app="EpisodeFactory" data-card="an NVIDIA graphics card with 8 GB of memory or more" data-page="/episode-factory" data-goatcounter-click="home-ef-trial"><svg class="ico"><use href="#i-download"/></svg><span class="dl-label">Download free</span></a></div>
       </div>
@@ -569,6 +578,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
         <h3 class="app-name"><img src="/img/vf-icon.png" alt="" width="34" height="34"><a href="/voice-factory" data-goatcounter-click="home-vf-name">Voice Factory</a></h3>
         <p class="app-desc">Voice Factory turns any text into a checked narration with subtitles, and dubs videos into another language in the speakers' own voices, on your own Windows PC.</p>
         <ul class="points"><li><svg class="ico"><use href="#i-check"/></svg>Every sentence listened to</li><li><svg class="ico"><use href="#i-check"/></svg>Videos dubbed, same voices</li><li><svg class="ico"><use href="#i-check"/></svg>Speech to text, with who said it</li><li><svg class="ico"><use href="#i-check"/></svg>A voice changer</li><li><svg class="ico"><use href="#i-check"/></svg>The voice without the noise</li><li><svg class="ico"><use href="#i-check"/></svg>Songs from your words</li></ul>
+        <p class="app-needs"><svg class="ico"><use href="#i-monitor"/></svg>Windows PC · NVIDIA card, 8 GB or more</p>
         <p class="app-price"><span class="amt"><b>£8.99</b> <small>a month</small></span> <span class="amt"><b>£69</b> <small>a year</small></span> <span class="terms"><b>7 days free, no card.</b> Tax included, unlimited.</span></p>
         <div class="actions"><a class="btn btn-primary" href="/voice-factory" data-goatcounter-click="home-vf-see">See Voice Factory</a><a class="btn btn-ghost" href="https://local-factories.com/voice-factory/download" data-app="VoiceFactory" data-card="an NVIDIA graphics card with 8 GB of memory or more" data-page="/voice-factory" data-goatcounter-click="home-vf-trial"><svg class="ico"><use href="#i-download"/></svg><span class="dl-label">Download free</span></a></div>
       </div>
@@ -580,6 +590,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
         <h3 class="app-name"><img src="/img/af-icon.png" alt="" width="34" height="34"><a href="/promo-factory/" data-goatcounter-click="home-af-name">Promo Factory</a></h3>
         <p class="app-desc">Promo Factory turns your shop's photos, video clips or website into a finished video ad with music, made in the browser on your phone or computer.</p>
         <ul class="points"><li><svg class="ico"><use href="#i-check"/></svg>Photos, clips or your website</li><li><svg class="ico"><use href="#i-check"/></svg>Music that fits the look</li><li><svg class="ico"><use href="#i-check"/></svg>Story, square and wide</li><li><svg class="ico"><use href="#i-check"/></svg>Seven languages</li><li><svg class="ico"><use href="#i-check"/></svg>Pro: your offer and QR code</li><li><svg class="ico"><use href="#i-check"/></svg>Pro: your voice, with captions</li></ul>
+        <p class="app-needs"><svg class="ico"><use href="#i-globe"/></svg>Any computer or Android phone · Chrome or Edge</p>
         <p class="app-price"><span class="amt"><b>£4.99</b> <small>a month</small></span> <span class="amt"><b>£29.99</b> <small>a year</small></span> <span class="terms"><b>Making ads is free.</b> Pro: 7 days free, no card. Tax included.</span></p>
         <div class="actions"><a class="btn btn-primary" href="/promo-factory/" data-goatcounter-click="home-af-open">Open Promo Factory</a><a class="btn btn-ghost" href="/pricing#plan-af" data-goatcounter-click="home-af-plans"><svg class="ico"><use href="#i-card"/></svg>See the plans</a></div>
       </div>
@@ -591,6 +602,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
         <h3 class="app-name"><img src="/img/pf-icon.png" alt="" width="34" height="34"><a href="/photo-factory" data-goatcounter-click="home-pf-name">Photo Factory</a></h3>
         <p class="app-desc">Photo Factory turns a few words, a story or an attached file into pictures with the same characters, edits your own photos and brings them to life, on your own Windows PC.</p>
         <ul class="points"><li><svg class="ico"><use href="#i-check"/></svg>Attach a file: pictures in bulk</li><li><svg class="ico"><use href="#i-check"/></svg>A whole story, the same faces</li><li><svg class="ico"><use href="#i-check"/></svg>Edit: remove, replace, expand</li><li><svg class="ico"><use href="#i-check"/></svg>Old family photos restored</li><li><svg class="ico"><use href="#i-check"/></svg>Product photos in six scenes</li><li><svg class="ico"><use href="#i-check"/></svg>Animate: a photo comes alive</li></ul>
+        <p class="app-needs"><svg class="ico"><use href="#i-monitor"/></svg>Windows PC · NVIDIA RTX card, 4 GB or more</p>
         <p class="app-price"><span class="amt"><b>£4.99</b> <small>a month</small></span> <span class="amt"><b>£29.99</b> <small>a year</small></span> <span class="terms"><b>7 days free, no card.</b> Tax included. Buying opens soon.</span></p>
         <div class="actions"><a class="btn btn-primary" href="/photo-factory" data-goatcounter-click="home-pf-see">See Photo Factory</a><a class="btn btn-ghost" href="https://local-factories.com/photo-factory/download" data-app="PhotoFactory" data-card="an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more" data-page="/photo-factory" data-goatcounter-click="home-pf-trial"><svg class="ico"><use href="#i-download"/></svg><span class="dl-label">Download free</span></a></div>
       </div>

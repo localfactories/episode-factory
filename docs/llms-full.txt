@@ -45,6 +45,7 @@ Episode Factory turns a written script into a finished, narrated long-form 4K fi
 - Title, description and tags
 - No editing timeline
 - Any length, no limit
+Windows PC · NVIDIA card, 8 GB or more
 £18.99 a month £149 a year 7 days free, no card. Tax included, unlimited.
 For narrators, audiobooks and dubbing
 
@@ -56,6 +57,7 @@ Voice Factory turns any text into a checked narration with subtitles, and dubs v
 - A voice changer
 - The voice without the noise
 - Songs from your words
+Windows PC · NVIDIA card, 8 GB or more
 £8.99 a month £69 a year 7 days free, no card. Tax included, unlimited.
 For small shops
 
@@ -67,6 +69,7 @@ Promo Factory turns your shop's photos, video clips or website into a finished v
 - Seven languages
 - Pro: your offer and QR code
 - Pro: your voice, with captions
+Any computer or Android phone · Chrome or Edge
 £4.99 a month £29.99 a year Making ads is free. Pro: 7 days free, no card. Tax included.
 For shops, creators and families
 
@@ -78,6 +81,7 @@ Photo Factory turns a few words, a story or an attached file into pictures with 
 - Old family photos restored
 - Product photos in six scenes
 - Animate: a photo comes alive
+Windows PC · NVIDIA RTX card, 4 GB or more
 £4.99 a month £29.99 a year 7 days free, no card. Tax included. Buying opens soon.
 Questions
 
@@ -597,8 +601,12 @@ A video ad for your shop · Promo Factory · Your shop's photos or video clips, 
 ### A finished film, or only its narration?
 Episode Factory makes the whole film: narration, footage and render. Voice Factory makes the narration on its own – for a film you edit yourself, a podcast, a book or a course – plus dubbing, speech to text and music. They are separate plans.
 
-### What each one needs
-Episode Factory and Voice Factory: Windows 10 or 11 and an NVIDIA graphics card with 8 GB of memory or more. Photo Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more. In Voice Factory, making music needs a PC with 16 GB of memory (RAM) or more. Promo Factory runs in Chrome or Edge on an Android phone or on any computer. What each app needs, in full.
+### Which apps run on my PC?
+What you have · What runs on it
+An NVIDIA card, 8 GB or more · Episode Factory, Voice Factory, Photo Factory (RTX cards), Promo Factory
+An NVIDIA RTX card, 4 to 7 GB · Photo Factory, Promo Factory
+No NVIDIA card, a Mac, or an Android phone · Promo Factory
+Episode Factory and Voice Factory: Windows 10 or 11 and an NVIDIA graphics card with 8 GB of memory or more. Photo Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more. In Voice Factory, making music needs a PC with 16 GB of memory (RAM) or more. Promo Factory runs in Chrome or Edge on an Android phone or on any computer. What each app needs, in full. What was measured on which card: Measured performance.
 
 ### Not sure?
 Write to support@local-factories.com: tell us what you want to make, and we tell you which app does it – or that none of them does.
