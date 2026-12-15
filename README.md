@@ -47,7 +47,7 @@ Episode Factory turns a written script into a finished, narrated long-form 4K fi
 ## What you need
 
 - Windows 10 or 11.
-- An NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more, in a PC with 16 GB of RAM. It does not run on a Mac.
+- An NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM. It does not run on a Mac.
 - About 25 GB on the drive, plus about 55 GB free while a film renders.
 - One free footage key, from Pexels or Pixabay. Either one is enough.
 - 10-15 seconds of clean speech in a voice you have the rights to.
