@@ -1,17 +1,18 @@
 {
   "applies_from": "",
-  "date": "2026-12-10",
-  "file": "",
-  "format": "",
-  "notes": "You agree to the terms once, at the start of the install. Stop or cancel the install at any time.",
+  "date": "2026-12-15",
+  "file": "PhotoFactory_update_1.0.5_2026-12-15.7z",
+  "format": "7z",
+  "notes": "New: Animate - a photo comes alive. Pick an Idea or say what should move, and get a 2-second clip (4 seconds on bigger cards) that ends just as it starts. Every new picture and clip is checked and carries a hidden note that it was made with AI. About now has Report misuse. Closing the window frees the graphics card at once, and the first Remove is faster.",
   "product": "PhotoFactory",
   "python": [
     "3.12",
     "3.14"
   ],
-  "sha256": "",
-  "size": 0,
-  "url": "",
-  "version": "1.0.4",
-  "zip": "PhotoFactory_1.0.4_2026-12-10.zip"
+  "sha256": "323aa3bd8e6b6c829e9e5b6cecf88a6c3294631d99221f63c13719225b343250",
+  "signature": "5f3f127a7f5bfecf86e52270173d5b2139a16c6790e9eae6e1a7c74f39472bb636b1ee4a970cd99bbd6c0cd55c35f8591126808a798e8f807f39508973d7a965cdf8c0056662f1bdc41c1a14474fda141e1d804f938c53d104842a524d6d2691f91fb45ce704dfd68d9811d360f8fc5d124bf5939b5f15186f31be2f06146d3fc29c71052786e3148f80f55eae9b9d2e4ddc50f156df33d9758b8c58d22a907d54301cd427eef7837be348b8fedf580ded33532f98c5d354e6deec031bb9e8f1518d8ad6520881a9da9fd82d6697ffc1b512435351c684ca7b259bc9fd08c90fd79ef609bb31693ba31313c1225771c980187b6325028569f16158d7e237db61",
+  "size": 8215987,
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/photo-factory/releases/PhotoFactory_update_1.0.5_2026-12-15.7z",
+  "version": "1.0.5",
+  "zip": "PhotoFactory_1.0.5_2026-12-15.zip"
 }
