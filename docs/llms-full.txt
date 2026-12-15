@@ -28,7 +28,7 @@ Which app for which job →
 - Episode Factory: Windows 10 or 11 and an NVIDIA graphics card with 8 GB of memory or more; about 25 GB on the drive, plus about 55 GB free while a film renders.
 - Voice Factory: Windows 10 or 11 and an NVIDIA graphics card with 8 GB of memory or more; about 18 GB on the drive; making music needs a PC with 16 GB of memory (RAM) or more.
 - Promo Factory: Chrome or Edge on an Android phone or on any computer.
-- Photo Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more; about 30 to 40 GB on the drive.
+- Photo Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more; about 45 to 55 GB on the drive.
 The Windows apps do not run on a Mac. To see your card's memory: Task Manager → Performance → GPU → “Dedicated GPU memory”.
 
 #### What the free week includes
@@ -64,7 +64,7 @@ For shops, creators and families
 #### Photo Factory
 Photo Factory makes pictures from a few words or a whole story with the same characters in every picture, plus product photos and edits to your own photos, on your own Windows PC.
 - The same places, scene after scene
-- Words on pictures, spelled right
+- Animate: a photo comes alive
 - Old family photos restored
 Free to try – 7 days, no card. Buying opens soon: £4.99 a month or £29.99 a year, tax included.
 Questions
@@ -79,7 +79,7 @@ No – each app is its own plan. Episode Factory is £18.99 a month or £149 a y
 Episode Factory, Voice Factory and Photo Factory go online to install, to fetch their updates and to check your plan. Episode Factory also searches the footage libraries with a few words from your script (never the script) and downloads the clips. Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer. It fetches only the music you choose, the part that writes captions (once, the first time you add captions) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether this device's free Pro week was used, with a scrambled code of the device – never your photos, voice or ads. Privacy says what we keep, and for how long.
 
 #### How do I install a Windows app?
-Press Download free on your Windows PC: Episode Factory is a zip of about 20 MB; Voice Factory is a zip of about 16 MB; Photo Factory is a zip of about 6 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs (the room each app takes is above) and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. Windows shows it for a new app it does not know yet: ours come from a small maker and are not in the Microsoft Store yet. Episode Factory, Voice Factory and Photo Factory are coming to the Microsoft Store: from there each installs with one click, with no zip to unpack and no blue box. The first start still fetches what your card needs. More on Help and install.
+Press Download free on your Windows PC: Episode Factory is a zip of about 20 MB; Voice Factory is a zip of about 16 MB; Photo Factory is a zip of about 8 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs (the room each app takes is above) and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. Windows shows it for a new app it does not know yet: ours come from a small maker and are not in the Microsoft Store yet. Episode Factory, Voice Factory and Photo Factory are coming to the Microsoft Store: from there each installs with one click, with no zip to unpack and no blue box. The first start still fetches what your card needs. More on Help and install.
 
 ---
 
@@ -222,7 +222,7 @@ Free to make ads. Pro: £4.99 a month or £29.99 a year, tax included – 7 days
 For shops, creators and families
 
 #### Photo Factory
-A few words in. Every picture out.
+A few words in. Every picture out – and a photo brought to life.
 Free to try – 7 days, no card. Buying opens soon: £4.99 a month or £29.99 a year, tax included.
 
 ### See it on your own script.
@@ -383,7 +383,7 @@ Free to make ads. Pro: £4.99 a month or £29.99 a year, tax included – 7 days
 For shops, creators and families
 
 #### Photo Factory
-A few words in. Every picture out.
+A few words in. Every picture out – and a photo brought to life.
 Free to try – 7 days, no card. Buying opens soon: £4.99 a month or £29.99 a year, tax included.
 
 ### Hear it read your own text.
@@ -391,7 +391,7 @@ Free for 7 days, no card. Then £8.99 a month or £69 a year, tax included, unli
 
 ---
 
-# Photo Factory — the same characters in every picture
+# Photo Factory — the same characters in every picture, and photos that come alive
 
 Address: https://local-factories.com/photo-factory
 
@@ -401,7 +401,7 @@ For shops, creators and families
 Every picture.
 Photo Factory makes pictures from a few words or a whole story with the same characters in every picture, plus product photos and edits to your own photos, on your own Windows PC.
 - No new face in every picture
-- Products, thumbnails and family photos
+- Photos that come alive
 - No credits, no queue, no limit
 It downloads straight away – no email, no payment card. Buying opens soon: £4.99 a month or £29.99 a year, tax included.
 The demo: every picture tool in two and a half minutes – every picture in it made with Photo Factory.
@@ -424,8 +424,8 @@ Every place in your story is found and painted once. Each scene set there is the
 #### Words spelled right
 The story's words go on the pictures in boxes and speech bubbles – letter for letter, in any language, Arabic too.
 
-#### Old family photos, restored
-Bring back a faded or damaged family photo. Your original never changes.
+#### Animate: photos that come alive
+Your still pictures, moving – ready as a video or a GIF.
 
 #### Unlimited, no credits
 A hundred pictures cost the same as one – there is no daily allowance.
@@ -448,6 +448,19 @@ Make a character once – from words, or from a photo you have the right to use 
 - Characters
 - Prompts file
 - Background lock
+
+#### Animate – your photo comes alive New
+Any photo comes alive as a short, seamless loop – 2 seconds, or 4 seconds on cards of 12 GB or more. The motion is written for you from the photo or from a few words of yours, or picked with one click.
+- Hair and wind
+- Water
+- Sky
+- Smile
+- Fire
+- Snow
+- Camera still or a gentle push
+- Video or GIF
+- From 4 GB cards
+A photo made with Photo Factory
 
 #### Product photos without a studio
 Studio white, at home, outdoors, luxury dark, flat lay, in a hand – the product kept exactly as it is in every scene.
@@ -481,19 +494,19 @@ The characters come first, then every scene, each place kept the same.
 04 · PICTURES
 
 #### Keep, change or edit
-Change any picture with a few words, or edit it.
+Change any picture with a few words, edit it or bring it to life.
 Requirements
 
 ### What you need
 Hardware you own.
 Computer
-Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more; it works best with 16 GB of memory (RAM) or more. It reads your card and sets itself up to fit it – nothing to choose.
+Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more; it works best with 16 GB of memory (RAM) or more. It reads your card and sets itself up to fit it – nothing to choose. How much of the card each step used, as we measured it: Measured on real hardware.
 Download and install
-The download is a zip of about 6 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs – about 30 to 40 GB on the drive – and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. A Microsoft Store version is coming: from there it installs with one click.
+The download is a zip of about 8 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs – about 45 to 55 GB on the drive, Animate included – and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. A Microsoft Store version is coming: from there it installs with one click.
 Internet
 For the install and to check your plan.
 Latest version
-Photo Factory 1.0.4, 10 December 2026. Updates arrive inside the app; your work and settings are kept.
+Photo Factory 1.0.5, 15 December 2026. Updates arrive inside the app; your work and settings are kept.
 One plan
 
 ### Price
@@ -504,6 +517,7 @@ One plan with everything in it.
 Buying opens soon. Until then Photo Factory is free to try for 7 days, and nothing is ever charged. News of every app comes first on our YouTube channel – no email needed.
 Already using it? The app tells you the day buying opens – your pictures and settings are kept.
 - Unlimited pictures, every tool included
+- Animate: photos that come alive
 - Every update included
 - One machine at a time
 - Support by email
@@ -563,6 +577,7 @@ A song from your words · Voice Factory · Your words and a few sentences about 
 Pictures for a story, with the same characters · Photo Factory · A few words or the whole story · One picture for every paragraph, the same faces and places in each
 Product photos without a studio · Photo Factory · One photo of the product · Six scenes, the product kept as it is
 An old family photo restored · Photo Factory · The photo · The same photo restored – your original never changes
+A photo that comes alive · Photo Factory · A photo · A short, seamless loop, as a video or a GIF
 A video ad for your shop · Promo Factory · Your shop's photos, or its web address · A video ad, made in your browser
 
 ### A finished film, or only its narration?
@@ -589,7 +604,7 @@ Our Windows apps do their work on your own computer; many tools of this kind do 
 - One price, no usage meter. You pay for the software, not for AI usage. Many cloud tools charge for use instead – by the minute, the character, the picture or in credits.
 - Your files stay at home. Your scripts, voices, photos and finished work stay on your computer. What does go online – to install, to check your plan, and in Episode Factory to fetch footage – is on our Privacy page.
 - It needs an NVIDIA graphics card. The work runs on your own card: Windows 10 or 11 and an NVIDIA card with 4 GB or 8 GB of memory or more, depending on the app (what each app needs). A cloud tool runs on almost any laptop or phone.
-- The first setup is a big download. Before the first use, the install fetches what the app needs for your card – about 18 to 40 GB on the drive, depending on the app and the card. A cloud tool has nothing to install.
+- The first setup is a big download. Before the first use, the install fetches what the app needs for your card – about 18 to 55 GB on the drive, depending on the app and the card. A cloud tool has nothing to install.
 - How long a job takes depends on your card. A cloud tool's time depends on its servers and its queue; ours on the graphics card you have.
 
 ### When a cloud tool may suit you better
@@ -640,7 +655,7 @@ Pro, yearly £29.99 a year, tax included – equal to £2.50 a month
 - Chrome or Edge on an Android phone or on any computer.
 
 ### Photo Factory
-A few words in. Every picture out.
+A few words in. Every picture out – and a photo brought to life.
 Monthly £4.99 a month, tax included
 Yearly £29.99 a year, tax included – equal to £2.50 a month
 - Buying opens soon – these will be its prices. Nothing can be bought yet.
@@ -684,12 +699,12 @@ Open Task Manager → Performance → GPU and read “Dedicated GPU memory”. T
 App · System · Graphics card · Download · Room on the drive · Latest version
 Episode Factory · Windows 10 or 11 · NVIDIA, 8 GB or more · A zip of about 20 MB · About 25 GB, plus about 55 GB free while a film renders · 3.8.6 · 15 December 2026
 Voice Factory · Windows 10 or 11 · NVIDIA, 8 GB or more · A zip of about 16 MB · About 18 GB · 1.6.9 · 14 December 2026
-Photo Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 4 GB or more · A zip of about 6 MB · About 30 to 40 GB · 1.0.4 · 10 December 2026
+Photo Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 4 GB or more · A zip of about 8 MB · About 45 to 55 GB · 1.0.5 · 15 December 2026
 Promo Factory · Chrome or Edge on an Android phone or on any computer. Nothing to install.
 The Windows apps do not run on a Mac. Voice Factory: making music needs a PC with 16 GB of memory (RAM) or more.
 
 ### Measured on real hardware
-How much graphics-card memory each step of Episode Factory and Voice Factory used, measured on our own 24 GB card against the room a smaller card leaves – and what is not measured yet: Measured on real hardware. Results on other PCs differ.
+How much graphics-card memory each step of Episode Factory, Voice Factory and Photo Factory used, measured on our own 24 GB card against the room a smaller card leaves – and what is not measured yet: Measured on real hardware. Results on other PCs differ.
 
 ### Updates
 Every update is included. Updates arrive inside the app: open it and it offers the newer version. Your work and your settings are kept.
@@ -712,11 +727,12 @@ Address: https://local-factories.com/measured
 Help
 
 ## Measured on real hardware
-How much graphics-card memory each step of Episode Factory and Voice Factory used when we measured it – and what is not measured yet.
+How much graphics-card memory each step of Episode Factory, Voice Factory and Photo Factory used when we measured it – and what is not measured yet.
 
 ### How these were measured
 - Each figure is the most graphics-card memory one step of an app used: its own use of the card, read while it ran on our own laptop's 24 GB NVIDIA graphics card.
 - Beside it is the room a smaller card leaves for an app: 7,400 MiB on an 8 GB card and 11,400 MiB on a 12 GB card. So each figure is measured on our 24 GB card against the room a smaller card leaves – not tested on a real card of that size.
+- Where it says “held”, our card was held down to a smaller card's room while the step ran.
 - Each step was measured on its own: no card size is measured whole yet.
 - Results on other PCs differ: another card, its driver and the programs open beside the app all play a part.
 
@@ -761,7 +777,14 @@ Not measured yet on these card sizes:
 - One whole dub from start to finish with the settings for 8 GB and larger cards
 
 ### Photo Factory
-Nothing to show yet: no step of the Photo Factory you can download has been measured in a way that counts here.
+Photo Factory needs an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more, so the table starts there.
+Step · Card sizes · Card memory used, at most · Measured
+Animate: one short clip · 4 GB · 2,304 MiB, our card held to 3,400 MiB – below the 3,400 MiB a 4 GB card leaves · 15 Dec 2026
+Animate: one short clip · 6 GB · 3,855 MiB, our card held to 5,400 MiB – below the 5,400 MiB a 6 GB card leaves · 14 Dec 2026
+Animate: one short clip · 8 GB · 5,807 MiB, our card held to 7,400 MiB – below the 7,400 MiB an 8 GB card leaves · 14 Dec 2026
+Animate: one short clip · 12 GB · 8,752 MiB, our card held to 11,400 MiB – below the 11,400 MiB a 12 GB card leaves · 14 Dec 2026
+Not measured yet on these card sizes:
+- Animate (16 GB and above)
 Not sure about your own PC? What each app needs, or write to support@local-factories.com.
 
 ---
