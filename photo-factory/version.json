@@ -1,18 +1,18 @@
 {
   "applies_from": "",
   "date": "2026-12-15",
-  "file": "PhotoFactory_update_1.0.5_2026-12-15.7z",
+  "file": "PhotoFactory_update_1.0.6_2026-12-15.7z",
   "format": "7z",
-  "notes": "New: Animate - a photo comes alive. Pick an Idea or say what should move, and get a 2-second clip (4 seconds on bigger cards) that ends just as it starts. Every new picture and clip is checked and carries a hidden note that it was made with AI. About now has Report misuse. Closing the window frees the graphics card at once, and the first Remove is faster.",
+  "notes": "Expand now continues your photo cleanly. Nothing in the photo is painted a second time around it, and the new part is as sharp as the photo.",
   "product": "PhotoFactory",
   "python": [
     "3.12",
     "3.14"
   ],
-  "sha256": "323aa3bd8e6b6c829e9e5b6cecf88a6c3294631d99221f63c13719225b343250",
-  "signature": "5f3f127a7f5bfecf86e52270173d5b2139a16c6790e9eae6e1a7c74f39472bb636b1ee4a970cd99bbd6c0cd55c35f8591126808a798e8f807f39508973d7a965cdf8c0056662f1bdc41c1a14474fda141e1d804f938c53d104842a524d6d2691f91fb45ce704dfd68d9811d360f8fc5d124bf5939b5f15186f31be2f06146d3fc29c71052786e3148f80f55eae9b9d2e4ddc50f156df33d9758b8c58d22a907d54301cd427eef7837be348b8fedf580ded33532f98c5d354e6deec031bb9e8f1518d8ad6520881a9da9fd82d6697ffc1b512435351c684ca7b259bc9fd08c90fd79ef609bb31693ba31313c1225771c980187b6325028569f16158d7e237db61",
-  "size": 8215987,
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/photo-factory/releases/PhotoFactory_update_1.0.5_2026-12-15.7z",
-  "version": "1.0.5",
-  "zip": "PhotoFactory_1.0.5_2026-12-15.zip"
+  "sha256": "377a7c213774ddc9512300f2d89cf563b3af8a68233fe37e68db5c259806e1a8",
+  "signature": "d211784214702e7e828c75e35c1e7aa1f4a66e56341246b160fb6646b4c7aad25b9739b9d90e1ed98e6b8a797cd6a7ef09d1ec850435786444c42b2562859f3822d3788c1b44162fddef3433c44459947088e598ffdf4ffc57c0f81ee0a7fa397e0695b1a8b96be8be4416761449f3f1b27e31d22a6307446dadc4ccf8fc1468d120472f8ddd31b2ad255d7797dac9a571e0cbad3184c5612e4f5e7f440b925bfa530864e33decffdc2a31ba380ae45a642dd5ff3c8e292f44b764aa28169c5c8e7ac1cdd360deabe0803076e0b94daa41bbd9bb0ff95c4135bf3e8f66ff49c8f5cc3070a1da396ebc7c44251147c75bd6b7ee668a801c9d7cb1b020708e614",
+  "size": 8382019,
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/photo-factory/releases/PhotoFactory_update_1.0.6_2026-12-15.7z",
+  "version": "1.0.6",
+  "zip": "PhotoFactory_1.0.6_2026-12-15.zip"
 }
