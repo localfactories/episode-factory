@@ -1,18 +1,18 @@
 {
   "product": "EpisodeFactory",
-  "version": "3.8.5",
-  "date": "2026-12-10",
+  "version": "3.8.6",
+  "date": "2026-12-15",
   "applies_from": "",
-  "file": "EpisodeFactory_update_3.8.5_2026-12-10.7z",
+  "file": "EpisodeFactory_update_3.8.6_2026-12-15.7z",
   "format": "7z",
-  "zip": "EpisodeFactory_3.8.5_2026-12-10.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.8.5_2026-12-10.7z",
-  "size": 18329091,
-  "sha256": "a717ea254d1b7132b60d85bffb7de29294cd4f52b1439c293a0f69148537795d",
-  "notes": "You agree to the terms once, at the start of the install. Stop or cancel the install at any time. Footage keys are added in the app; one is enough.",
+  "zip": "EpisodeFactory_3.8.6_2026-12-15.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.8.6_2026-12-15.7z",
+  "size": 20059395,
+  "sha256": "f2e6be72c6ef18e854a4381ff77339b193f520de61f4c4aadc2033c75879a472",
+  "notes": "Closing the window now frees the graphics card at once. Finished films and narrations carry a hidden note that they were made with AI, and the finished card reminds you to use the platform's AI label when you upload. A copied voice will not read sexual content. Setup > About now has Report misuse and the voice part's licence.",
   "python": [
     "3.12",
     "3.14"
   ],
-  "signature": "25da6eb3f30d9cb0e835de32d24b3777767a38f5890e57787c492a92a8d9f6787fb45d19c08570eb3a4e936e73f8b4506da1a67b48173ce7de8f9dc0e3af8ee294f95a1be7838b4d44d021eb65121548b4107ae44abd10ade9a65853970fc60b31d40c499a97497abbcf7a198c603d14c96f38c349a5a0d6da81f9bf7d343aae52b44b21f81f8c3cc712f4b2e22a83c5d568f27772ddd9bbbf8a305bffeb398f0076c9a0b4e962f9a219264fa0d138de886ab050a002feb2fbbfbf490b7884ff2db8c07bb5ecd546dad08e10aa0b377ce804f41eeed6c64f2ac648131812750da9c519bf3627a8e043c088e5a75d9b50ccad888980e8b950a3d15aff511a17a8"
+  "signature": "e72038c4c7c6d8246fda2c34af1980f6b8504be1460cce3a9125af0c0f31fe51d64c6bcfbc90a967af4452363a936788f9446704ab24bc0b84732e446d0df0d8f2991a975f9bc0cb01c5d3b160d1ce9b8f02b41c49a8baabdbf1379311f488c7ae3e88edc3855b7d1312f291b9ec0347238265ba2797c63d6acc0e38ac156c911706c80595431a00c08f68fc5a6115b4a2d3f8bf28e047b901d24770351096d42839027b15236af2477a9e1788f0536060e57a7ecf9cd3edea0a675e9a697862ba87987c82c91490f4712670869a6fdb3ead63975f57112e08447c0bf54ff8278c3df645a3ee8c6c224a26e865e36c56f8f849106ba9ad0137b856817a702ae"
 }
