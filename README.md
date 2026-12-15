@@ -1,7 +1,6 @@
 # Episode Factory
 
-**A written script and 10-15 seconds of a voice in. A finished, narrated 4K documentary out - any length, any
-style, made entirely on your own Windows PC and NVIDIA graphics card.**
+Episode Factory turns a written script into a finished, narrated long-form 4K film for your YouTube channel, with footage matched to the words, on your own Windows PC.
 
 [![Episode Factory demo - a written script becomes a narrated 4K film](docs/img/ef-demo-thumbnail.jpg)](https://youtu.be/CytSaWRcsCs)
 
@@ -39,25 +38,23 @@ style, made entirely on your own Windows PC and NVIDIA graphics card.**
 
 ## Built for real machines
 
-- It reads your card and shares it between the voice and the picture model. Films have been made end to end on 8 GB,
-  12 GB and 24 GB cards.
-- Installing takes one folder and one double click.
+- It reads your card and sets itself up to fit it. How much of the card each step used, as we measured it: [Measured on real hardware](https://local-factories.com/measured#ef).
+- The download is a zip. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway.
 - Updates arrive inside the app, and your films and settings are kept.
 - **Nothing is metered.** There are no per-minute voice bills and no credits; everything runs on your own PC.
-- Example: a 1 h 54 min film took 3 h 07 min from the press to the finished 4K file, on a laptop ([watch that run](https://youtu.be/Owo2AyJs0G4)). Short
-  films work just as well, because it takes any length.
+- Example: a 1 h 54 min film took 3 h 07 min – one film, first run, press to finished 4K file – 30 Sep 2026, version 3.4.0, on our own laptop with a 24 GB NVIDIA card ([watch the video of that run](https://youtu.be/Owo2AyJs0G4)). One run, not a promise of speed. Short films work just as well, because it takes any length.
 
 ## What you need
 
 - Windows 10 or 11.
-- An NVIDIA graphics card with 8 GB or more. It does not run on a Mac.
-- About 35 GB of disk space for the install.
+- An NVIDIA graphics card with 8 GB of memory or more. It does not run on a Mac.
+- About 25 GB on the drive, plus about 55 GB free while a film renders.
 - One free footage key, from Pexels or Pixabay. Either one is enough.
 - 10-15 seconds of clean speech in a voice you have the rights to.
 
 ## Price
 
-One plan: **GBP 18.99 a month, tax included, unlimited films of any length.** Try it free for 7 days first - **no card and no email needed**.
+One plan: **GBP 18.99 a month or GBP 149 a year, tax included, unlimited films of any length.** Try it free for 7 days first - **no card and no email needed**.
 [Download the free trial](https://local-factories.com/?utm_source=github&utm_campaign=readme)
 
 Questions: support@local-factories.com · YouTube: [@local.factories](https://www.youtube.com/@local.factories)

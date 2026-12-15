@@ -6,36 +6,36 @@
 <script>/* the padlock for everyone: a visitor who arrives on the plain address is moved to the secure one, with the same campaign tags */
 if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location.hostname)) location.replace("https://local-factories.com" + location.pathname + location.search + location.hash);</script>
 <title>Episode Factory — a script in, a narrated 4K film out</title>
-<meta name="description" content="Episode Factory turns a written script and ten to fifteen seconds of a voice into a finished, narrated, long-form 4K film on your own Windows PC and NVIDIA graphics card. One click installs, one click runs. £18.99 a month or £149 a year, tax included, unlimited, with a 7-day free trial.">
+<meta name="description" content="Episode Factory turns a written script into a finished, narrated long-form 4K film for your YouTube channel, with footage matched to the words, on your own Windows PC. £18.99 a month or £149 a year, tax included, unlimited, with a 7-day free trial.">
 <meta name="theme-color" content="#0a0c0f">
 <link rel="canonical" href="https://local-factories.com/episode-factory">
-<link rel="icon" href="img/ef-favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="192x192" href="img/ef-icon.png">
-<link rel="apple-touch-icon" href="img/ef-touch.png">
+<link rel="icon" href="/img/ef-favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/ef-icon.png">
+<link rel="apple-touch-icon" href="/img/ef-touch.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Local Factories">
 <meta property="og:url" content="https://local-factories.com/episode-factory">
-<meta property="og:title" content="Episode Factory — Local Factories">
-<meta property="og:description" content="A written script in, a narrated long-form 4K film out — on your own graphics card. £18.99 a month or £149 a year, tax included, unlimited, 7-day free trial.">
+<meta property="og:title" content="Episode Factory — a script in, a narrated 4K film out">
+<meta property="og:description" content="Episode Factory turns a written script into a finished, narrated long-form 4K film for your YouTube channel, with footage matched to the words, on your own Windows PC. £18.99 a month or £149 a year, tax included, unlimited, with a 7-day free trial.">
 <meta property="og:image" content="https://local-factories.com/img/ef-demo-thumbnail.jpg">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
 <style>
   :root {
-    color-scheme: dark;
     --bg: #0a0c0f; --panel: #11151a; --panel-2: #161b21;
     --line: rgba(255, 255, 255, .08); --line-2: rgba(255, 255, 255, .15);
     --text: #edebe6; --muted: #a6acb5; --dim: #7c838d;
     --amber: #e9b65a; --amber-hi: #f6d08a; --amber-lo: #cf9a3f; --ink: #1a1305;
     --amber-wash: rgba(233, 182, 90, .10); --amber-line: rgba(233, 182, 90, .30);
-    --r: 14px; --r-lg: 20px; --max: 1160px;
+    --r: 14px; --r-lg: 20px; --max: 1160px; --bar: 66px; --sub: 0px;
     --font: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Roboto, Arial, sans-serif;
     --display: "Segoe UI Variable Display", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Roboto, Arial, sans-serif;
     --mono: ui-monospace, "Cascadia Mono", "Cascadia Code", Consolas, "SF Mono", Menlo, monospace;
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adjust: 100%; }
+  html { scroll-behavior: smooth; scroll-padding-top: calc(var(--bar) + var(--sub) + 18px); -webkit-text-size-adjust: 100%; }
+  html:has(.subnav) { --sub: 46px; }
   body { position: relative; margin: 0; background: var(--bg); color: var(--text); font: 17px/1.65 var(--font); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; overflow-x: hidden; }
   img { max-width: 100%; }
   a { color: var(--amber); text-decoration: none; }
@@ -44,37 +44,10 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   .wrap { max-width: var(--max); margin: 0 auto; padding: 0 28px; }
   .ico { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
   .ico.solid { fill: currentColor; stroke: none; }
-
-  /* ---- the bar at the top ---- */
-  .top { position: sticky; top: 0; z-index: 50; background: rgba(10, 12, 15, .62); -webkit-backdrop-filter: saturate(150%) blur(14px); backdrop-filter: saturate(150%) blur(14px); border-bottom: 1px solid var(--line); }
-  .top .wrap { display: flex; align-items: center; gap: 26px; height: 66px; }
-  .brand { display: flex; align-items: center; gap: 11px; color: var(--text); font: 650 17px/1 var(--display); letter-spacing: -.01em; white-space: nowrap; }
-  .brand:hover { color: var(--text); }
-  .brand img { width: 30px; height: 30px; border-radius: 8px; display: block; }
-  .brand small { color: var(--dim); font: 400 13px/1 var(--font); letter-spacing: 0; }
-  .top nav { margin-left: auto; display: flex; gap: 28px; }
-  .top nav a { color: var(--muted); font-size: 15px; transition: color .15s; }
-  .top nav a:hover { color: var(--text); }
-  .top nav a, .top .btn { white-space: nowrap; }
-  /* the header stays one line: the section links give way before they would wrap */
-  @media (max-width: 1180px) { .top nav { display: none; } .top .btn { margin-left: auto; } }
-  /* (6 Dec 2026, the owner: "my plan should be big visible on top no too tiny hidden at the end of page") My plan is a
-     gold-edged button in the top bar of every page, at every screen width - never only a small footer link */
-  .top .myplan { color: #f5cb7c; border-color: rgba(233, 182, 90, .65); background: rgba(233, 182, 90, .09); }
-  .top .myplan:hover, .top .myplan[aria-current] { color: #ffe0a3; border-color: #e9b65a; background: rgba(233, 182, 90, .18); }
-  .top .myplan + .btn { margin-left: 0 !important; }
-  .top .wrap:has(.myplan) .brand small { display: none; }   /* the bar is 1160 wide: with My plan, the menu needs that room */
-  @media (max-width: 560px) {
-    .top .wrap { gap: 10px; }
-    .top .btn-sm { padding: 9px 12px; font-size: 13.5px; }
-    .top .wrap:has(.myplan + .btn) .brand { font-size: 0; gap: 0; }
-  }
-  /* ---- the other Local Factories apps ---- */
-  .other { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; }
-  @media (max-width: 760px) { .other { grid-template-columns: 1fr; } }
+  .nb { white-space: nowrap; }
 
   /* ---- buttons ---- */
-  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 22px; border-radius: 11px; font: 650 16px/1.2 var(--font); border: 1px solid transparent; cursor: pointer; transition: transform .15s, filter .15s, background .15s, border-color .15s; text-align: center; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 22px; border-radius: 11px; font: 650 16px/1.2 var(--font); border: 1px solid transparent; cursor: pointer; transition: transform .15s, filter .15s, background .15s, border-color .15s; text-align: center; white-space: nowrap; }
   .btn[hidden] { display: none; }
   .btn .ico { width: 18px; height: 18px; }
   .btn-primary { color: var(--ink); background: linear-gradient(180deg, #f5cb7c, #e2a848); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), 0 10px 30px -10px rgba(233, 182, 90, .6); }
@@ -84,101 +57,163 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   .btn-sm { padding: 10px 16px; font-size: 14.5px; border-radius: 9px; }
   .btn-lg { padding: 17px 28px; font-size: 17px; }
 
-  /* ---- the opening ---- */
-  .hero { position: relative; padding: 0 0 44px; }
-  /* the real film, softened, behind the headline; it runs up under the bar at the top */
-  .hero-bg { position: absolute; z-index: -1; left: 0; right: 0; top: -66px; height: 880px; overflow: hidden; background: #0a0c0f; }
-  .hero-bg video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: saturate(1.08); }
-  .hero-bg::after { content: ""; position: absolute; inset: 0;
-    background:
-      radial-gradient(1100px 560px at 50% 34%, rgba(10, 12, 15, .30), rgba(10, 12, 15, .74) 72%),
-      linear-gradient(180deg, rgba(10, 12, 15, .80) 0%, rgba(10, 12, 15, .46) 26%, rgba(10, 12, 15, .62) 58%, #0a0c0f 100%); }
-  .hero-copy { max-width: 940px; padding-top: 104px; text-align: center; }
-  .hero-copy .lead { margin-left: auto; margin-right: auto; max-width: 39em; color: #c9cdd3; }
+  /* ---- the bar at the top: the same on every page ---- */
+  .top { position: sticky; top: 0; z-index: 60; background: rgba(10, 12, 15, .78); -webkit-backdrop-filter: saturate(150%) blur(14px); backdrop-filter: saturate(150%) blur(14px); border-bottom: 1px solid var(--line); }
+  .top .bar-row { display: flex; align-items: center; gap: 30px; height: var(--bar); }
+  .brand { display: flex; align-items: center; gap: 11px; color: var(--text); font: 650 17px/1 var(--display); letter-spacing: -.01em; white-space: nowrap; }
+  .brand:hover { color: var(--text); }
+  .brand img { width: 30px; height: 30px; border-radius: 8px; display: block; }
+  .menu { display: flex; align-items: center; gap: 6px; }
+  .menu-link { display: inline-flex; align-items: center; gap: 6px; padding: 9px 12px; border-radius: 9px; border: 0; background: none; color: var(--muted); font: 500 15px/1 var(--font); cursor: pointer; }
+  .menu-link:hover, .menu-link[aria-current="page"], .menu-apps:hover > .menu-link, .menu-apps.open > .menu-link { color: var(--text); background: rgba(255, 255, 255, .05); }
+  .menu-link .ico { width: 15px; height: 15px; transition: transform .2s; }
+  .menu-apps { position: relative; }
+  .menu-apps.open > .menu-link .ico { transform: rotate(180deg); }
+  .apps-panel { display: none; position: absolute; left: -12px; top: calc(100% + 10px); width: 430px; padding: 10px; border-radius: 16px; border: 1px solid var(--line-2);
+    background: #12161c; box-shadow: 0 30px 80px -20px #000, 0 0 0 1px rgba(0, 0, 0, .4); }
+  .apps-panel::before { content: ""; position: absolute; left: 0; right: 0; top: -12px; height: 12px; }
+  .menu-apps:hover .apps-panel, .menu-apps:focus-within .apps-panel, .menu-apps.open .apps-panel { display: grid; gap: 2px; }
+  .app-link { display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 13px; align-items: center; padding: 10px 12px; border-radius: 11px; color: var(--text); }
+  .app-link:hover { color: var(--text); background: rgba(233, 182, 90, .08); }
+  .app-link img { width: 38px; height: 38px; border-radius: 10px; }
+  .app-link b { display: block; font: 650 15.5px/1.25 var(--display); }
+  .app-link small { display: block; margin-top: 2px; color: var(--muted); font-size: 13.5px; line-height: 1.35; }
+  .app-link .soon { display: inline-block; margin-left: 8px; padding: 2px 8px; border-radius: 99px; border: 1px solid var(--amber-line); color: var(--amber-hi); font: 600 10.5px/1.4 var(--font); letter-spacing: .06em; text-transform: uppercase; vertical-align: 2px; }
+  .apps-panel .all { margin-top: 6px; padding: 11px 12px 6px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  .apps-panel .all:hover { color: var(--text); }
+  .bar-end { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+  /* (6 Dec 2026, the owner: "my plan should be big visible on top") My plan: a gold-edged button in the bar of every page */
+  .top .myplan { color: #f5cb7c; border-color: rgba(233, 182, 90, .65); background: rgba(233, 182, 90, .09); }
+  .top .myplan:hover, .top .myplan[aria-current] { color: #ffe0a3; border-color: #e9b65a; background: rgba(233, 182, 90, .18); }
+  .menu-open { display: none; align-items: center; gap: 8px; height: 40px; padding: 0 12px; border-radius: 9px; border: 1px solid var(--line-2); background: rgba(255, 255, 255, .03); color: var(--text); font: 600 14.5px/1 var(--font); cursor: pointer; }
+  .menu-open .ico { width: 19px; height: 19px; }
+  .menu-open .x { display: none; }
+  .top.open .menu-open .x { display: block; }
+  .top.open .menu-open .m { display: none; }
+  .sheet { display: none; border-top: 1px solid var(--line); background: #0d1014; max-height: calc(100vh - var(--bar)); overflow: auto; }
+  .top.open .sheet { display: block; }
+  .sheet .wrap { padding-top: 14px; padding-bottom: 22px; }
+  .sheet h4 { margin: 10px 12px 6px; color: var(--dim); font: 650 12px/1 var(--font); letter-spacing: .12em; text-transform: uppercase; }
+  .sheet .rows { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 12px; }
+  .sheet .plain { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 12px 0; }
+  @media (max-width: 1180px) { .menu { display: none; } .menu-open { display: inline-flex; } }
+  @media (max-width: 760px) { .sheet .rows { grid-template-columns: 1fr; } }
+  @media (max-width: 600px) {
+    :root { --bar: 60px; }
+    .top .bar-row { gap: 12px; }
+    .brand { font-size: 16px; gap: 9px; }
+    .brand img { width: 28px; height: 28px; }
+    .bar-end { gap: 8px; }
+    .bar-end .bar-cta { display: none; }
+    .top .btn-sm { padding: 9px 12px; font-size: 14px; }
+    .menu-open { padding: 0 10px; }
+    .menu-open span { display: none; }
+  }
+
+  /* ---- an app page's own row ---- */
+  .subnav { position: sticky; top: var(--bar); z-index: 55; height: 46px; background: rgba(13, 16, 20, .86); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+  .subnav .wrap { display: flex; align-items: center; gap: 22px; height: 100%; }
+  .subnav-name { display: inline-flex; align-items: center; gap: 9px; color: var(--text); font: 650 15px/1 var(--display); white-space: nowrap; }
+  .subnav-name img { width: 22px; height: 22px; border-radius: 6px; }
+  .subnav-links { display: flex; gap: 4px; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
+  .subnav-links::-webkit-scrollbar { display: none; }
+  .subnav-links a { padding: 7px 11px; border-radius: 8px; color: var(--muted); font-size: 14px; white-space: nowrap; }
+  .subnav-links a:hover { color: var(--text); background: rgba(255, 255, 255, .05); }
+  @media (max-width: 760px) { .subnav-name { display: none; } .subnav-links { margin-left: -11px; padding-right: 30px; }
+    /* (14 Dec 2026, the check: "... Price Qu" cut mid-word) the row fades at its right edge: more to scroll to */
+    .subnav .wrap { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 44px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 44px), transparent); } }
+
+  /* ---- the opening of a page ---- */
+  .hero { position: relative; padding: 0 0 40px; }
+  .glow { position: absolute; z-index: -1; left: 0; right: 0; top: calc(-1 * var(--bar)); height: 900px; overflow: hidden; pointer-events: none;
+    background: radial-gradient(640px 340px at 50% 12%, rgba(233, 182, 90, .18), transparent 72%), radial-gradient(760px 520px at 12% 70%, rgba(86, 120, 170, .10), transparent 70%), radial-gradient(760px 520px at 88% 70%, rgba(233, 182, 90, .06), transparent 70%); }
+  .glow::after { content: ""; position: absolute; inset: 0; opacity: .5;
+    background-image: linear-gradient(rgba(255, 255, 255, .035) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .035) 1px, transparent 1px);
+    background-size: 56px 56px; -webkit-mask-image: radial-gradient(800px 420px at 50% 20%, #000, transparent 75%); mask-image: radial-gradient(800px 420px at 50% 20%, #000, transparent 75%); }
+  .hero-copy { max-width: 920px; padding-top: 88px; text-align: center; }
+  .hero-copy .lead { margin-left: auto; margin-right: auto; max-width: 38em; color: #c9cdd3; }
   .hero-copy .points, .hero-copy .actions { justify-content: center; }
-  .hero-copy .reassure { color: #b9bec6; }
-  .hero-stage { max-width: 1010px; margin-top: 68px; }
-  .hero-stage .needs { max-width: 760px; margin: 26px auto 0; background: rgba(13, 16, 20, .72); }
+  .hero-stage { max-width: 1010px; margin-top: 60px; }
   .chip { display: inline-flex; align-items: center; gap: 9px; padding: 6px 13px 6px 11px; margin: 0 0 22px; border: 1px solid var(--amber-line); background: var(--amber-wash); border-radius: 999px; color: var(--amber-hi); font-size: 12.5px; font-weight: 650; letter-spacing: .09em; text-transform: uppercase; }
   .chip i { width: 7px; height: 7px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 4px rgba(233, 182, 90, .18); }
-  h1 { margin: 0 0 26px; font: 700 clamp(2.35rem, 6.2vw, 4.5rem)/1.04 var(--display); letter-spacing: -.034em; text-wrap: balance; text-shadow: 0 2px 30px rgba(0, 0, 0, .45); }
-  .nb { white-space: nowrap; }
+  h1 { margin: 0 0 24px; font: 700 clamp(2.3rem, 6vw, 4.3rem)/1.05 var(--display); letter-spacing: -.034em; text-wrap: balance; }
   h1 em { font-style: normal; color: var(--amber); background: linear-gradient(95deg, #ffe6b0, #f4c466 55%, #eab04e); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
-  .lead { margin: 0 0 24px; font-size: 1.16rem; line-height: 1.62; color: var(--muted); max-width: 35em; }
+  .lead { margin: 0 0 24px; font-size: 1.15rem; line-height: 1.62; color: var(--muted); max-width: 35em; }
   .points { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 22px; padding: 0; margin: 0 0 30px; font-size: 15.5px; color: var(--text); }
   .points li { display: inline-flex; align-items: center; gap: 8px; }
   .points .ico { width: 17px; height: 17px; color: var(--amber); stroke-width: 2.4; }
   .actions { display: flex; flex-wrap: wrap; gap: 12px; }
-  .reassure { margin: 16px 0 0; color: var(--muted); font-size: 14.5px; }
-  .needs { display: flex; gap: 14px; margin: 26px 0 0; padding: 15px 18px; border: 1px solid var(--line); border-radius: var(--r); background: rgba(255, 255, 255, .025); font-size: 15px; line-height: 1.55; }
+  .reassure { margin: 16px 0 0; color: #b9bec6; font-size: 14.5px; }
+  .needs { display: flex; gap: 14px; max-width: 780px; margin: 26px auto 0; padding: 15px 18px; border: 1px solid var(--line); border-radius: var(--r); background: rgba(13, 16, 20, .72); font-size: 15px; line-height: 1.55; text-align: left; }
   .needs .ico { margin-top: 2px; color: var(--amber); }
   .needs b { color: var(--text); }
   .needs span { display: block; margin-top: 4px; color: var(--dim); font-size: 13.5px; }
-
-  .hero figure { margin: 0; }
-  .frame { border-radius: 20px; padding: 1px; background: linear-gradient(160deg, rgba(233, 182, 90, .75), rgba(255, 255, 255, .14) 38%, rgba(255, 255, 255, .07)); box-shadow: 0 60px 140px -50px #000, 0 0 0 8px rgba(10, 12, 15, .35), 0 0 180px -60px rgba(233, 182, 90, .55); }
+  figure { margin: 0; }
+  .frame { border-radius: 20px; padding: 1px; background: linear-gradient(160deg, rgba(233, 182, 90, .75), rgba(255, 255, 255, .14) 38%, rgba(255, 255, 255, .07)); box-shadow: 0 60px 140px -50px #000, 0 0 0 8px rgba(10, 12, 15, .35), 0 0 180px -60px rgba(233, 182, 90, .5); }
   .player { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 19px; overflow: hidden; background: #000; cursor: pointer; }
-  .player img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .6s cubic-bezier(.2, .7, .2, 1); }
+  .player img, .player video { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .6s cubic-bezier(.2, .7, .2, 1); }
   .player:hover img { transform: scale(1.025); }
   .player .play { position: absolute; left: 50%; top: 50%; width: 10.8%; min-width: 54px; aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 22%; display: grid; place-items: center; color: var(--ink); background: linear-gradient(180deg, #f9d692, #e6ab4a); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), 0 14px 34px -10px rgba(0, 0, 0, .75); transition: transform .2s; }
   .player .play .ico { width: 40%; height: 40%; margin-left: 6%; }
   .player:hover .play { transform: translate(-50%, -50%) scale(1.07); }
   .player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-  .hero figcaption { margin: 16px 4px 0; color: var(--muted); font-size: 14.5px; text-align: center; }
+  figcaption { margin: 16px 4px 0; color: var(--muted); font-size: 14.5px; text-align: center; }
 
   /* ---- four plain facts ---- */
-  .stats { display: grid; grid-template-columns: repeat(4, 1fr); margin: 64px 0 0; border: 1px solid var(--line); border-radius: var(--r-lg); background: linear-gradient(180deg, rgba(255, 255, 255, .04), rgba(255, 255, 255, .012)); }
-  .stat { padding: 26px 28px; border-left: 1px solid var(--line); }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); margin: 60px 0 0; border: 1px solid var(--line); border-radius: var(--r-lg); background: linear-gradient(180deg, rgba(255, 255, 255, .04), rgba(255, 255, 255, .012)); }
+  .stat { padding: 24px 26px; border-left: 1px solid var(--line); }
   .stat:first-child { border-left: 0; }
-  .stat b { display: block; font: 700 2rem/1.15 var(--display); letter-spacing: -.02em; color: var(--text); }
+  .stat b { display: block; font: 700 1.9rem/1.15 var(--display); letter-spacing: -.02em; color: var(--text); }
   .stat span { display: block; margin-top: 6px; color: var(--muted); font-size: 14.5px; line-height: 1.5; text-wrap: balance; }
-  .madefor { margin: 30px auto 0; max-width: 46em; text-align: center; color: var(--muted); font-size: 15.5px; }
 
   /* ---- sections ---- */
-  section { padding: 92px 0; }
+  section { padding: 80px 0; }
   .band { border-top: 1px solid var(--line); background: linear-gradient(180deg, rgba(255, 255, 255, .022), transparent 420px); }
-  .head { max-width: 44em; margin: 0 0 44px; }
+  .head { max-width: 44em; margin: 0 0 42px; }
+  .head.center { margin-left: auto; margin-right: auto; text-align: center; }
   .eyebrow { margin: 0 0 12px; color: var(--amber); font-size: 12.5px; font-weight: 650; letter-spacing: .14em; text-transform: uppercase; }
-  h2 { margin: 0 0 14px; font: 700 clamp(1.8rem, 3.2vw, 2.5rem)/1.12 var(--display); letter-spacing: -.024em; text-wrap: balance; }
+  h2 { margin: 0 0 14px; font: 700 clamp(1.75rem, 3.1vw, 2.45rem)/1.12 var(--display); letter-spacing: -.024em; text-wrap: balance; }
   .sub { margin: 0; color: var(--muted); font-size: 1.06rem; }
   h3 { margin: 0 0 8px; font: 650 1.16rem/1.3 var(--display); letter-spacing: -.01em; }
-
-  /* ---- the program's own window ---- */
-  .window { border: 1px solid var(--line-2); border-radius: 16px; overflow: hidden; background: #0b0e12; box-shadow: 0 50px 130px -50px #000, 0 0 0 1px rgba(0, 0, 0, .5); }
-  .window .bar { display: flex; align-items: center; gap: 10px; height: 38px; padding-left: 14px; background: #10141a; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 12.5px; }
-  .window .bar img { width: 16px; height: 16px; border-radius: 4px; }
-  .window .ctl { margin-left: auto; display: flex; height: 100%; }
-  .window .ctl svg { width: 46px; height: 100%; padding: 14px 18px; fill: none; stroke: var(--dim); stroke-width: 1; }
-  .window picture, .window > img { display: block; }
-  .window picture img { display: block; width: 100%; height: auto; }
-  .caption { margin: 18px 4px 0; color: var(--dim); font-size: 14px; }
-  .stills { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin: 44px 0 0; }
-  .stills img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 11px; border: 1px solid var(--line); }
 
   /* ---- cards ---- */
   .card { position: relative; background: linear-gradient(180deg, var(--panel-2), var(--panel)); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 28px; transition: border-color .2s; }
   .card:hover { border-color: var(--line-2); }
   .card p { margin: 0; color: var(--muted); font-size: 15.5px; }
   .tile { display: grid; place-items: center; width: 44px; height: 44px; margin: 0 0 18px; border-radius: 12px; color: var(--amber); background: var(--amber-wash); border: 1px solid var(--amber-line); }
-  .bento { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-  .bento .wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr); gap: 44px; padding: 0 0 0 36px; overflow: hidden; }
-  .bento .wide .txt { align-self: center; padding: 36px 0; }
-  .shot { align-self: end; margin: 36px 0 0; height: 400px; overflow: hidden; border: 1px solid var(--line-2); border-right: 0; border-bottom: 0; border-radius: 14px 0 0 0; background: #0b0e12; box-shadow: -30px 30px 80px -30px #000; -webkit-mask-image: linear-gradient(#000 62%, transparent 99%); mask-image: linear-gradient(#000 62%, transparent 99%); }
-  .shot img { display: block; width: 100%; height: auto; }
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  .grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; padding: 0; list-style: none; }
+  .chips li { padding: 4px 11px; border-radius: 99px; border: 1px solid rgba(233, 182, 90, .32); color: #e9c07a; font-size: 13.5px; line-height: 1.5; }
+  .new { display: inline-block; margin-left: 10px; padding: 3px 9px; border-radius: 999px; background: var(--amber); color: #1b1305; font: 700 11px/1.3 var(--font); letter-spacing: .08em; text-transform: uppercase; vertical-align: 3px; }
 
-  /* ---- the four stages ---- */
-  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; counter-reset: step; }
+  /* ---- see it: one row per feature, a real picture beside its words ---- */
+  .features { display: grid; gap: 22px; }
+  .feature { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); gap: 46px; align-items: center; padding: 34px; border: 1px solid var(--line); border-radius: 22px; background: linear-gradient(180deg, var(--panel-2), var(--panel)); }
+  .feature:nth-child(even) .feature-shot { order: -1; }
+  .feature h3 { font-size: 1.4rem; margin-bottom: 12px; }
+  .feature p { margin: 0; color: var(--muted); font-size: 16px; }
+  .feature-shot { position: relative; margin: 0; border-radius: 14px; overflow: hidden; border: 1px solid var(--line-2); background: #0b0e12; aspect-ratio: 16 / 10; box-shadow: 0 40px 90px -45px #000; }
+  .feature-shot img, .feature-shot video { display: block; width: 100%; height: 100%; object-fit: cover; object-position: var(--pos, 0 0); }
+  .feature-shot .tag { position: absolute; left: 12px; top: 12px; display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 8px; background: rgba(10, 12, 15, .8); color: var(--amber-hi); font: 650 12px/1.2 var(--font); letter-spacing: .06em; text-transform: uppercase; }
+  .stills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; width: 100%; height: 100%; padding: 8px; }
+  .stills img { border-radius: 8px; }
+
+  /* ---- how it works ---- */
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
   .step .no { display: flex; align-items: center; gap: 12px; margin: 0 0 20px; color: var(--amber); font: 600 12.5px/1 var(--mono); letter-spacing: .1em; }
   .step .no::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--amber-line), transparent); }
   .step .ico { display: block; margin: 0 0 14px; color: var(--text); width: 24px; height: 24px; }
 
   /* ---- what it needs ---- */
   .specs { margin: 0; border: 1px solid var(--line); border-radius: var(--r-lg); background: linear-gradient(180deg, var(--panel-2), var(--panel)); overflow: hidden; }
-  .specs > div { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 28px; padding: 24px 28px; border-top: 1px solid var(--line); }
+  .specs > div { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 28px; padding: 22px 28px; border-top: 1px solid var(--line); }
   .specs > div:first-child { border-top: 0; }
   .specs dt { display: flex; align-items: center; gap: 12px; align-self: start; font-weight: 650; color: var(--text); }
   .specs dt .ico { color: var(--amber); }
   .specs dd { margin: 0; color: var(--muted); font-size: 15.5px; }
+  .specs dd b { color: var(--text); font-weight: 600; }
 
   /* ---- the price ---- */
   .plan { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; padding: 44px; border-radius: 22px; border: 1px solid transparent;
@@ -189,113 +224,217 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   .price small { margin-left: 8px; font: 400 1rem/1 var(--font); letter-spacing: 0; color: var(--muted); }
   .plan .note { margin: 0 0 26px; color: var(--muted); font-size: 15.5px; }
   .plan .actions { flex-direction: column; align-items: stretch; }
+  .price-tiles { display: flex; flex-wrap: wrap; gap: 10px 28px; margin: 16px 0 4px; }
+  .price-tiles .amt b { font-size: 2.6rem; letter-spacing: -.03em; }
+  .price-tiles .amt small { font-size: 15px; }
+  .soon-box { margin: 16px 0 22px; padding: 16px 18px; border-radius: 14px; border: 1px dashed rgba(233, 182, 90, .45); background: rgba(233, 182, 90, .05); color: var(--muted); font-size: 15px; }
+  .soon-box b { color: var(--text); }
   .ticks { list-style: none; margin: 0; padding: 0; align-self: center; }
-  .ticks li { display: flex; gap: 13px; padding: 13px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 16px; }
+  .ticks li { display: flex; gap: 13px; padding: 12px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 16px; }
   .ticks li:first-child { border-top: 0; }
   .ticks .ico { width: 19px; height: 19px; margin-top: 4px; color: var(--amber); stroke-width: 2.4; }
   .ticks b { color: var(--text); font-weight: 650; }
   .fine { margin: 26px 0 0; color: var(--dim); font-size: 14px; }
 
+  /* ---- a plan's figures: month and year side by side, the same weight ---- */
+  .amt { display: inline-flex; align-items: baseline; gap: 6px; white-space: nowrap; }
+  .amt b { color: var(--text); font: 700 1.55rem/1.1 var(--display); letter-spacing: -.02em; }
+  .amt small { color: var(--muted); font-size: 14px; }
+
   /* ---- questions ---- */
   .faq { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.6fr); gap: 60px; align-items: start; }
-  .faq .head { margin: 0; position: sticky; top: 104px; }
+  .faq .head { margin: 0; position: sticky; top: calc(var(--bar) + var(--sub) + 30px); }
   .faq .head .sub { font-size: 1rem; }
   .qa { border-top: 1px solid var(--line); }
   details { border-bottom: 1px solid var(--line); }
-  summary { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; padding: 21px 4px; list-style: none; cursor: pointer; font: 600 1.06rem/1.4 var(--display); color: var(--text); transition: color .15s; }
+  summary { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; padding: 20px 4px; list-style: none; cursor: pointer; font: 600 1.06rem/1.4 var(--display); color: var(--text); transition: color .15s; }
   summary::-webkit-details-marker { display: none; }
   summary:hover { color: var(--amber-hi); }
   summary::after { content: ""; flex: none; width: 9px; height: 9px; margin: 5px 6px 0 0; border-right: 2px solid var(--dim); border-bottom: 2px solid var(--dim); transform: rotate(45deg); transition: transform .2s, margin .2s, border-color .2s; }
   details[open] summary::after { transform: rotate(-135deg); margin-top: 10px; border-color: var(--amber); }
-  details p { margin: 0 4px 24px; max-width: 68ch; color: var(--muted); font-size: 16px; }
+  details p { margin: 0 4px 22px; max-width: 68ch; color: var(--muted); font-size: 16px; }
+
+  /* ---- ONE app card: the home page, and "Also from Local Factories" ---- */
+  .app-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px; }
+  .app-grid.compact { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .app-card { display: flex; flex-direction: column; border-radius: 24px; border: 1px solid transparent; overflow: hidden;
+    background: linear-gradient(180deg, #161b21, #0f1317) padding-box, linear-gradient(160deg, rgba(233, 182, 90, .55), rgba(255, 255, 255, .09) 38%, rgba(255, 255, 255, .05)) border-box;
+    box-shadow: 0 50px 120px -60px #000; transition: transform .25s cubic-bezier(.2, .7, .2, 1), box-shadow .25s; }
+  .app-card:hover { transform: translateY(-3px); box-shadow: 0 64px 140px -60px #000, 0 0 140px -70px rgba(233, 182, 90, .5); }
+  .app-poster { display: block; padding: 22px 22px 0; background: radial-gradient(520px 260px at 50% 0%, rgba(233, 182, 90, .12), transparent 72%); }
+  .app-poster .player { border-radius: 14px; box-shadow: 0 30px 70px -40px #000; }
+  .app-body { display: flex; flex-direction: column; flex: 1; padding: 24px 28px 28px; }
+  .app-kicker { margin: 0 0 10px; color: var(--amber); font: 650 12px/1.3 var(--font); letter-spacing: .14em; text-transform: uppercase; }
+  .app-name { display: flex; align-items: center; gap: 12px; margin: 0 0 10px; font: 700 1.75rem/1.1 var(--display); letter-spacing: -.025em; }
+  .app-name img { width: 34px; height: 34px; border-radius: 9px; }
+  .app-name a { color: var(--text); }
+  .app-line { margin: 0 0 18px; font: 600 1.14rem/1.4 var(--display); letter-spacing: -.01em; color: var(--text); }
+  .app-line em { font-style: normal; color: var(--amber-hi); }
+  .app-desc { margin: 0 0 18px; color: #c9cdd3; font-size: 16px; line-height: 1.6; }
+  .app-card .points { margin: 0 0 22px; font-size: 15px; gap: 8px 18px; }
+  .app-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; margin: auto 0 18px; padding-top: 18px; border-top: 1px solid var(--line); }
+  .app-price .terms { flex-basis: 100%; color: var(--muted); font-size: 13.5px; line-height: 1.5; }
+  .app-price .terms b { color: var(--amber-hi); font-weight: 600; }
+  .app-price .free-word { color: var(--text); font: 700 1.55rem/1.1 var(--display); letter-spacing: -.02em; }
+  .app-price .free-word + .terms { flex-basis: auto; flex: 1 1 220px; }
+  /* (14 Dec 2026) a free app: the big word, a few words beside it, one smaller line below */
+  .app-price .free-note { margin-left: -10px; color: var(--amber-hi); font: 600 15px/1.3 var(--font); }
+  .app-card .actions { flex-wrap: nowrap; }
+  .app-card .actions .btn { flex: 1 1 0; padding-left: 12px; padding-right: 12px; }
+  .app-card.compact .app-poster { padding: 16px 16px 0; }
+  .app-card.compact .app-body { padding: 18px 20px 20px; }
+  .app-card.compact .app-name { font-size: 1.3rem; }
+  .app-card.compact .app-name img { width: 28px; height: 28px; }
+  .app-card.compact .app-line { font-size: 1rem; margin-bottom: 14px; }
+  .app-card.compact .amt b { font-size: 1.2rem; }
+  .app-card.compact .app-price { margin-bottom: 14px; padding-top: 14px; }
+  .app-chips { display: none; gap: 8px; margin: 26px -20px 0; padding: 2px 20px 6px; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding: 0 20px; scrollbar-width: none; }
+  .app-chips::-webkit-scrollbar { display: none; }
+  .app-chips a { flex: none; display: inline-flex; align-items: center; gap: 9px; padding: 9px 14px 9px 10px; border-radius: 12px; border: 1px solid var(--amber-line); background: rgba(233, 182, 90, .07); color: var(--text); font: 650 14.5px/1 var(--display); white-space: nowrap; scroll-snap-align: start; }
+  .app-chips img { width: 24px; height: 24px; border-radius: 6px; }
 
   /* ---- the last word ---- */
-  .final { padding: 0 0 92px; }
-  .closing { padding: 64px 32px; text-align: center; border-radius: 24px; border: 1px solid var(--amber-line);
+  .final { padding: 0 0 80px; }
+  .closing { padding: 60px 32px; text-align: center; border-radius: 24px; border: 1px solid var(--amber-line);
     background: radial-gradient(700px 300px at 50% -10%, rgba(233, 182, 90, .22), transparent 70%), linear-gradient(180deg, #161b21, #0e1216); }
   .closing h2 { margin-bottom: 12px; }
   .closing p { margin: 0 auto 28px; color: var(--muted); font-size: 1.1rem; }
   .closing .fine { margin: 24px auto 0; color: var(--dim); font-size: 14px; }
 
-  footer { border-top: 1px solid var(--line); padding: 56px 0 60px; color: var(--muted); font-size: 14.5px; }
-  .foot { display: grid; grid-template-columns: 1.3fr 1fr 1.5fr; gap: 48px; }
-  .foot h4 { margin: 0 0 14px; color: var(--text); font: 650 13px/1 var(--font); letter-spacing: .1em; text-transform: uppercase; }
+  /* ---- a page of words (About, Terms, Privacy, Help, My plan) ---- */
+  .doc { max-width: 780px; margin: 0 auto; padding: 72px 28px 80px; }
+  .doc h1 { font-size: clamp(2.1rem, 4.4vw, 3rem); margin-bottom: 12px; }
+  .doc .updated { color: var(--dim); font-size: 14px; margin: 0 0 28px; }
+  .doc .lead { max-width: none; font-size: 1.15rem; color: #d3d7dd; margin: 0 0 30px; }
+  .doc h2 { font-size: 1.45rem; margin: 46px 0 12px; padding-top: 26px; border-top: 1px solid var(--line); }
+  .doc h2:first-of-type { margin-top: 20px; }
+  .doc p, .doc li { font-size: 16.5px; line-height: 1.7; color: #c3c9d1; }
+  .doc ul, .doc ol { padding-left: 22px; margin: 8px 0 14px; }
+  .doc li { margin: 6px 0; }
+  .doc strong { color: var(--text); }
+  .doc p.small { font-size: 14.5px; color: var(--dim); }
+  /* (14 Dec 2026) a calm note: the blue Windows box, the Microsoft Store */
+  .note-box { display: flex; gap: 14px; margin: 18px 0; padding: 16px 18px; border-radius: 14px; border: 1px solid var(--line-2); background: rgba(86, 120, 170, .08); color: #c3c9d1; font-size: 15.5px; line-height: 1.6; }
+  .note-box .ico { margin-top: 3px; color: #9db6d8; }
+  .note-box b { color: var(--text); }
+  .note-box p { margin: 0 0 6px; font-size: 15.5px; }
+  .note-box p:last-child { margin-bottom: 0; }
+  .doc .card p { font-size: 15.5px; }
+  .who { margin: 0 0 8px; padding: 16px 20px; border-radius: 14px; border: 1px solid var(--line); background: rgba(255, 255, 255, .025); color: #c3c9d1; font-size: 15.5px; }
+  .who b { color: var(--text); }
+
+  /* ---- the footer: the same on every page ---- */
+  .site-foot { border-top: 1px solid var(--line); padding: 56px 0 46px; color: var(--muted); font-size: 14.5px; background: linear-gradient(180deg, rgba(255, 255, 255, .015), transparent 200px); }
+  .foot { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 40px; }
+  .foot h4 { margin: 4px 0 14px; color: var(--text); font: 650 12.5px/1 var(--font); letter-spacing: .12em; text-transform: uppercase; }
   .foot p { margin: 0 0 9px; }
-  .foot .brand { margin-bottom: 16px; }
+  .foot .brand { margin-bottom: 14px; }
   .foot ul { list-style: none; margin: 0; padding: 0; }
   .foot li { margin: 0 0 9px; }
   .foot ul a { color: var(--muted); }
   .foot ul a:hover { color: var(--text); }
-  .legal { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--dim); font-size: 13px; }
+  .legal { margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--dim); font-size: 13px; }
+  .legal-links { margin: 6px 0 0; font-size: 13px; color: #9aa4b0; }
+  .legal-links a { color: #9aa4b0; text-decoration: underline; text-underline-offset: 3px; }
+  .legal-links a:hover { color: #e9edf2; }
+  .legal-links.company { color: var(--dim); }
 
   @keyframes rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
   .hero-copy > * { animation: rise .9s cubic-bezier(.2, .7, .2, 1) both; }
   .hero-copy > :nth-child(2) { animation-delay: .08s; } .hero-copy > :nth-child(3) { animation-delay: .16s; }
   .hero-copy > :nth-child(4) { animation-delay: .24s; } .hero-copy > :nth-child(5) { animation-delay: .32s; }
   .hero-copy > :nth-child(6) { animation-delay: .40s; }
-  .hero-stage { animation: rise 1.1s cubic-bezier(.2, .7, .2, 1) .45s both; }
-  /* ---- things arrive as they are reached (only when the page's script runs) ---- */
+  .hero-stage { animation: rise 1.1s cubic-bezier(.2, .7, .2, 1) .4s both; }
   .js [data-reveal] { opacity: 0; transform: translateY(18px); transition: opacity .7s cubic-bezier(.2, .7, .2, 1), transform .7s cubic-bezier(.2, .7, .2, 1); }
   .js [data-reveal].in { opacity: 1; transform: none; }
 
   @media (max-width: 1000px) {
-    .hero-copy { padding-top: 72px; }
-    .hero-stage { margin-top: 52px; }
-    .top nav { display: none; }
-    .top .btn { margin-left: auto; }
+    .hero-copy { padding-top: 66px; }
+    .hero-stage { margin-top: 48px; }
     .stats { grid-template-columns: 1fr 1fr; }
     .stat:nth-child(3) { border-left: 0; }
     .stat:nth-child(n+3) { border-top: 1px solid var(--line); }
-    .bento { grid-template-columns: 1fr; }
-    .bento .wide { grid-template-columns: 1fr; gap: 0; padding: 0 0 0 28px; }
-    .bento .wide .txt { padding: 28px 28px 0 0; }
-    .shot { margin-top: 26px; height: 340px; }
+    .grid, .grid.four { grid-template-columns: 1fr 1fr; }
+    .feature { grid-template-columns: 1fr; gap: 24px; padding: 26px; }
+    .feature:nth-child(even) .feature-shot { order: 0; }
     .steps { grid-template-columns: 1fr 1fr; }
     .plan { grid-template-columns: 1fr; gap: 28px; }
-    .faq { grid-template-columns: 1fr; gap: 28px; }
+    .faq { grid-template-columns: 1fr; gap: 26px; }
     .faq .head { position: static; }
-    .foot { grid-template-columns: 1fr 1fr; }
+    .app-grid { grid-template-columns: 1fr; max-width: 660px; margin-left: auto; margin-right: auto; }
+    .app-grid.compact { grid-template-columns: 1fr 1fr; max-width: none; }
+    .app-chips { display: flex; justify-content: center; }
+    .foot { grid-template-columns: 1fr 1fr 1fr; }
     .foot > div:first-child { grid-column: 1 / -1; }
   }
   @media (max-width: 640px) {
     body { font-size: 16.5px; }
     .wrap { padding: 0 20px; }
-    section { padding: 72px 0; }
-    .final { padding: 0 0 72px; }
-    .head { margin-bottom: 32px; }
-    .brand small { display: none; }
-    .hero-bg { height: 760px; }
-    .hero-copy { padding-top: 52px; }
-    .hero-copy .lead { font-size: 1.06rem; }
-    .hero-stage { margin-top: 40px; }
-    .hero-stage .needs { text-align: left; }
+    section { padding: 64px 0; }
+    .final { padding: 0 0 64px; }
+    .head { margin-bottom: 28px; }
+    .hero-copy { padding-top: 46px; }
+    .hero-copy .lead { font-size: 1.05rem; }
+    .hero-stage { margin-top: 36px; }
     .actions .btn { flex: 1 1 100%; }
-    .stat { padding: 20px; }
-    .stat b { font-size: 1.6rem; }
-    .stills { grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 28px; }
-    .steps { grid-template-columns: 1fr; }
-    .card { padding: 24px; }
-    .bento .wide { padding-left: 24px; }
-    .bento .wide .txt { padding: 24px 24px 0 0; }
-    .shot { height: 280px; }
-    .shot img { width: 170%; max-width: none; }
-    .specs > div { grid-template-columns: 1fr; gap: 10px; padding: 22px; }
-    .plan { padding: 28px 24px; }
-    .plan .btn { padding: 14px 12px; font-size: 15px; }
+    .stats { margin-top: 44px; }
+    .stat { padding: 18px; }
+    .stat b { font-size: 1.5rem; }
+    .grid, .grid.two, .grid.four, .steps { grid-template-columns: 1fr; }
+    .card { padding: 22px; }
+    .feature { padding: 18px 18px 22px; gap: 18px; }
+    .feature h3 { font-size: 1.25rem; }
+    .chips li { font-size: 13px; padding: 3px 10px; }
+    .specs > div { grid-template-columns: 1fr; gap: 8px; padding: 20px; }
+    .plan { padding: 26px 20px; }
     .price { font-size: 3rem; }
-    .closing { padding: 48px 22px; }
-    .foot { grid-template-columns: 1fr; gap: 34px; }
+    .closing { padding: 44px 20px; }
+    .btn-lg { padding: 15px 18px; font-size: 16px; }
+    /* (14 Dec 2026, the check: the price button wrapped to two lines, its icon out of line) one line, the short words */
+    .closing .btn, .plan .btn { width: 100%; white-space: nowrap; }
+    .dl-more { display: none; }
+    .app-grid.compact { grid-template-columns: 1fr; }
+    .app-poster { padding: 14px 14px 0; }
+    .app-body { padding: 20px 20px 22px; }
+    .app-name { font-size: 1.5rem; }
+    .app-card .actions { flex-wrap: wrap; }
+    .app-card .actions .btn { flex: 1 1 100%; }
+    .app-chips { justify-content: flex-start; }
+    .doc { padding: 46px 20px 64px; }
+    .foot { grid-template-columns: 1fr 1fr; gap: 30px; }
+  }
+  /* (14 Dec 2026, the check: one row of pills cut the ads app to its icon and left Photo Factory off the screen) on a
+     phone the apps' pills stand two by two, every app on the first screen */
+  @media (max-width: 560px) {
+    .app-chips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 24px 0 0; padding: 0; overflow: visible; }
+    .app-chips a { min-width: 0; padding: 9px 10px 9px 9px; font-size: 14px; white-space: normal; line-height: 1.2; }
   }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     .js [data-reveal] { opacity: 1; transform: none; transition: none; }
-    .btn, .player img, .player .play { transition: none; }
+    .btn, .player img, .player .play, .app-card { transition: none; }
     .hero-copy > *, .hero-stage { animation: none; }
   }
-  @media print { .js [data-reveal] { opacity: 1; transform: none; } }
-  .legal-links{margin-top:10px;font-size:13px;color:#9aa4b0}.legal-links a{color:#9aa4b0;text-decoration:underline;text-underline-offset:3px}.legal-links a:hover{color:#e9edf2}
+  @media print { .js [data-reveal] { opacity: 1; transform: none; } .top, .subnav { position: static; } }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Episode Factory","url":"https://local-factories.com/episode-factory","description":"Turns a written script and ten to fifteen seconds of a voice into a finished, narrated, long-form 4K film on your own Windows PC and NVIDIA graphics card.","applicationCategory":"MultimediaApplication","operatingSystem":"Windows 10, Windows 11","softwareRequirements":"An NVIDIA graphics card with 8 GB of memory or more","downloadUrl":"https://local-factories.com/episode-factory/download","offers":{"@type":"Offer","url":"https://local-factories.com/episode-factory","price":"18.99","priceCurrency":"GBP","availability":"https://schema.org/InStock","priceSpecification":{"@type":"UnitPriceSpecification","price":"18.99","priceCurrency":"GBP","unitCode":"MON","valueAddedTaxIncluded":true}},"publisher":{"@type":"Organization","name":"Local Factories","url":"https://local-factories.com/","logo":"https://local-factories.com/icon-192.png","email":"support@local-factories.com","sameAs":["https://www.youtube.com/@local.factories"]}}</script>
+<style>
+  .hero-film { position: absolute; z-index: -1; left: 0; right: 0; top: calc(-1 * var(--bar) - var(--sub)); height: 900px; overflow: hidden; background: #0a0c0f; }
+  .hero-film video, .hero-film img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .hero-film::after { content: ""; position: absolute; inset: 0;
+    background: radial-gradient(1100px 560px at 50% 34%, rgba(10, 12, 15, .34), rgba(10, 12, 15, .78) 72%),
+                linear-gradient(180deg, rgba(10, 12, 15, .82) 0%, rgba(10, 12, 15, .5) 26%, rgba(10, 12, 15, .66) 58%, #0a0c0f 100%); }
+  .sample { display: flex; flex-direction: column; gap: 12px; max-width: 780px; margin: 26px auto 0; padding: 20px 22px; border-radius: 16px; background: var(--panel); border: 1px solid var(--line); }
+  .sample audio { width: 100%; color-scheme: dark; border-radius: 10px; }
+  .sample p { margin: 0; font-size: 15px; color: var(--muted); }
+  .sample b { color: var(--amber); }
+  .langs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 26px 0 0; padding: 0; list-style: none; }
+  .langs li { padding: 5px 13px; border-radius: 99px; border: 1px solid rgba(233, 182, 90, .32); color: #e9c07a; font-size: 14px; }
+  @media (max-width: 640px) { .hero-film { height: 760px; } }
+  .episode-film { max-width: 1010px; margin: 34px auto 0; }
+  .episode-film figcaption { max-width: 760px; margin: 20px auto 0; text-align: center; color: var(--muted); font-size: 15.5px; line-height: 1.6; }
+  .episode-film figcaption b { color: var(--amber); }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://local-factories.com/episode-factory#app","name":"Episode Factory","url":"https://local-factories.com/episode-factory","description":"Episode Factory turns a written script into a finished, narrated long-form 4K film for your YouTube channel, with footage matched to the words, on your own Windows PC.","applicationCategory":"MultimediaApplication","image":"https://local-factories.com/img/ef-demo-thumbnail.jpg","operatingSystem":"Windows 10, Windows 11","softwareRequirements":"Windows 10 or 11 and an NVIDIA graphics card with 8 GB of memory or more","downloadUrl":"https://local-factories.com/episode-factory/download","storageRequirements":"About 25 GB on the drive for the install, plus about 55 GB free while a film renders","softwareVersion":"3.8.5","featureList":["No per-minute voice bills","No editing timeline","Any length","Free to try for 7 days, with no email and no payment card; the days start the first time the app opens."],"offers":[{"@type":"Offer","name":"Episode Factory, monthly","url":"https://local-factories.com/episode-factory#pricing","price":"18.99","priceCurrency":"GBP","availability":"https://schema.org/InStock","priceSpecification":[{"@type":"UnitPriceSpecification","name":"Free trial","price":"0","priceCurrency":"GBP","billingDuration":7,"unitCode":"DAY"},{"@type":"UnitPriceSpecification","price":"18.99","priceCurrency":"GBP","unitCode":"MON","valueAddedTaxIncluded":true}]},{"@type":"Offer","name":"Episode Factory, yearly","url":"https://local-factories.com/episode-factory#pricing","price":"149","priceCurrency":"GBP","availability":"https://schema.org/InStock","priceSpecification":[{"@type":"UnitPriceSpecification","name":"Free trial","price":"0","priceCurrency":"GBP","billingDuration":7,"unitCode":"DAY"},{"@type":"UnitPriceSpecification","price":"149","priceCurrency":"GBP","unitCode":"ANN","valueAddedTaxIncluded":true}]}],"publisher":{"@type":"Organization","name":"Local Factories","url":"https://local-factories.com/","logo":"https://local-factories.com/icon-192.png","email":"support@local-factories.com","sameAs":["https://www.youtube.com/@local.factories"],"@id":"https://local-factories.com/#org"}}</script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -312,174 +451,182 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   <symbol id="i-drive" viewBox="0 0 24 24"><line x1="22" y1="12" x2="2" y2="12"/><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/><line x1="6" y1="16" x2="6.01" y2="16"/><line x1="10" y1="16" x2="10.01" y2="16"/></symbol>
   <symbol id="i-key" viewBox="0 0 24 24"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+  <symbol id="i-ear" viewBox="0 0 24 24"><path d="M6 8.5a6 6 0 0 1 12 0c0 3.5-3 4.5-3 7a3 3 0 0 1-6 0"/><path d="M10 8.5a2 2 0 0 1 4 0"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+  <symbol id="i-wave" viewBox="0 0 24 24"><line x1="4" y1="10" x2="4" y2="14"/><line x1="8" y1="6" x2="8" y2="18"/><line x1="12" y1="3" x2="12" y2="21"/><line x1="16" y1="7" x2="16" y2="17"/><line x1="20" y1="10" x2="20" y2="14"/></symbol>
+  <symbol id="i-text" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  <symbol id="i-type" viewBox="0 0 24 24"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.6L19.5 10.5 13.9 12.4 12 18l-1.9-5.6L4.5 10.5l5.6-1.9z"/><path d="M19 3v4M21 5h-4"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><line x1="11" y1="18" x2="13" y2="18"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></symbol>
+  <symbol id="i-move" viewBox="0 0 24 24"><polyline points="5 9 2 12 5 15"/><polyline points="9 5 12 2 15 5"/><polyline points="15 19 12 22 9 19"/><polyline points="19 9 22 12 19 15"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="12" y1="2" x2="12" y2="22"/></symbol>
 </svg>
-
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#top"><img src="img/ef-icon.png" width="30" height="30" alt=""> Episode Factory <small>by Local Factories</small></a>
-    <nav aria-label="Sections">
-      <a href="#how">How it works</a>
-      <a href="#need">What you need</a>
-      <a href="#pricing">Price</a>
-      <a href="#faq">Questions</a>
-      <a href="/voice-factory" data-goatcounter-click="vf-from-ef-nav">Voice Factory</a>
-      <a href="mailto:support@local-factories.com">Contact</a>
+<header class="top" id="top-bar">
+  <div class="wrap bar-row">
+    <a class="brand" href="/"><img src="/img/lf-symbol.png" width="30" height="30" alt=""> Local Factories</a>
+    <nav class="menu" aria-label="Main">
+      <div class="menu-apps">
+        <button class="menu-link" type="button" aria-expanded="false" aria-controls="apps-panel">Apps <svg class="ico"><use href="#i-chevron"/></svg></button>
+        <div class="apps-panel" id="apps-panel">
+<a class="app-link" href="/episode-factory" data-goatcounter-click="menu-ef"><img src="/img/ef-icon.png" alt="" width="38" height="38"><span><b>Episode Factory</b><small>A script in, a narrated 4K film out</small></span></a>
+<a class="app-link" href="/voice-factory" data-goatcounter-click="menu-vf"><img src="/img/vf-icon.png" alt="" width="38" height="38"><span><b>Voice Factory</b><small>Any text in, a checked narration out</small></span></a>
+<a class="app-link" href="/promo-factory/" data-goatcounter-click="menu-af"><img src="/img/af-icon.png" alt="" width="38" height="38"><span><b>Promo Factory</b><small>Your photos in, a video ad out</small></span></a>
+<a class="app-link" href="/photo-factory" data-goatcounter-click="menu-pf"><img src="/img/pf-icon.png" alt="" width="38" height="38"><span><b>Photo Factory<span class="soon">Free to try</span></b><small>Words in, every picture out</small></span></a>
+          <a class="all" href="/#apps">See every app side by side &rarr;</a>
+        </div>
+      </div>
+      <a class="menu-link" href="/pricing">Pricing</a>
+      <a class="menu-link" href="/help">Help</a>
     </nav>
-    <a class="btn btn-ghost btn-sm myplan" href="/my-plan">My plan</a>
-    <a class="btn btn-primary btn-sm" href="https://local-factories.com/episode-factory/download" data-app="EpisodeFactory" data-goatcounter-click="trial-nav">Try free for 7 days</a>
+    <div class="bar-end">
+      <a class="btn btn-ghost btn-sm myplan" href="/my-plan">My plan</a>
+      <a class="btn btn-primary btn-sm bar-cta" href="https://local-factories.com/episode-factory/download" data-app="EpisodeFactory" data-card="an NVIDIA graphics card with 8 GB of memory or more" data-goatcounter-click="trial-nav"><svg class="ico"><use href="#i-download"/></svg><span class="dl-label">Download free</span></a>
+      <button class="menu-open" type="button" aria-expanded="false" aria-controls="menu-sheet" aria-label="Menu"><svg class="ico m"><use href="#i-menu"/></svg><svg class="ico x"><use href="#i-close"/></svg><span>Menu</span></button>
+    </div>
+  </div>
+  <div class="sheet" id="menu-sheet">
+    <div class="wrap">
+      <h4>Apps</h4>
+      <div class="rows">
+<a class="app-link" href="/episode-factory" data-goatcounter-click="menu-ef"><img src="/img/ef-icon.png" alt="" width="38" height="38"><span><b>Episode Factory</b><small>A script in, a narrated 4K film out</small></span></a>
+<a class="app-link" href="/voice-factory" data-goatcounter-click="menu-vf"><img src="/img/vf-icon.png" alt="" width="38" height="38"><span><b>Voice Factory</b><small>Any text in, a checked narration out</small></span></a>
+<a class="app-link" href="/promo-factory/" data-goatcounter-click="menu-af"><img src="/img/af-icon.png" alt="" width="38" height="38"><span><b>Promo Factory</b><small>Your photos in, a video ad out</small></span></a>
+<a class="app-link" href="/photo-factory" data-goatcounter-click="menu-pf"><img src="/img/pf-icon.png" alt="" width="38" height="38"><span><b>Photo Factory<span class="soon">Free to try</span></b><small>Words in, every picture out</small></span></a>
+      </div>
+      <div class="plain">
+        <a class="btn btn-ghost btn-sm" href="/pricing">Pricing</a>
+        <a class="btn btn-ghost btn-sm" href="/help">Help</a>
+        <a class="btn btn-ghost btn-sm" href="mailto:support@local-factories.com">Contact</a>
+      </div>
+    </div>
   </div>
 </header>
-
-<main id="top">
-  <section class="hero">
-    <div class="hero-bg" aria-hidden="true"><video id="bgfilm" muted loop playsinline preload="none" poster="img/hero.jpg" tabindex="-1"></video></div>
+<nav class="subnav" aria-label="On this page"><div class="wrap"><a class="subnav-name" href="#overview"><img src="/img/ef-icon.png" alt="" width="22" height="22">Episode Factory</a><span class="subnav-links"><a href="#overview">Overview</a><a href="#why">Features</a><a href="#need">What you need</a><a href="#pricing">Price</a><a href="#faq">Questions</a></span></div></nav>
+<main>
+  <section class="hero" id="overview">
+    <div class="hero-film" aria-hidden="true"><video id="bgfilm" muted loop playsinline preload="none" poster="/img/hero.jpg" tabindex="-1"></video></div>
     <div class="wrap hero-copy">
-        <p class="chip"><i></i>For faceless YouTube channels</p>
-        <h1>A written script in.<br><em>A narrated, <span class="nb">long-form</span> <span class="nb">4K film out.</span></em></h1>
-        <p class="lead">Give it ten to fifteen seconds of a voice once. Then paste a script and press Run. Episode Factory narrates every line, picks the footage sentence by sentence, and renders the whole film in 4K on your own PC — with the title, description, chapters and tags ready to paste.</p>
-        <ul class="points">
-          <li><svg class="ico"><use href="#i-check"/></svg>No per-minute voice bills</li>
-          <li><svg class="ico"><use href="#i-check"/></svg>No editing timeline</li>
-          <li><svg class="ico"><use href="#i-check"/></svg>No limit on length</li>
-        </ul>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://local-factories.com/episode-factory/download" data-app="EpisodeFactory" data-goatcounter-click="trial-hero"><svg class="ico"><use href="#i-download"/></svg><span class="dl-label">Download free – 7 days, no card</span></a>
-          <a class="btn btn-ghost" href="#demo" data-goatcounter-click="demo-button" onclick="playDemo(); return false;"><svg class="ico solid"><use href="#i-play"/></svg>Watch the demo</a>
-        </div>
-        <p class="reassure" data-phone-note="On a phone? Episode Factory runs on a Windows PC – the button sends this page to your PC. After the 7 days it is £18.99 a month or £149 a year, tax included, unlimited.">No payment card, no email – it downloads straight away. For Windows 10 or 11 with an NVIDIA graphics card of 8 GB or more. After the 7 days it is £18.99 a month or £149 a year, tax included, unlimited.</p>
+      <p class="chip"><i></i>For faceless YouTube channels</p>
+      <h1>A written script in.<br><em>A narrated, <span class="nb">long-form</span> <span class="nb">4K film out.</span></em></h1>
+      <p class="lead">Episode Factory turns a written script into a finished, narrated long-form 4K film for your YouTube channel, with footage matched to the words, on your own Windows PC.</p>
+      <ul class="points"><li><svg class="ico"><use href="#i-check"/></svg>No per-minute voice bills</li><li><svg class="ico"><use href="#i-check"/></svg>No editing timeline</li><li><svg class="ico"><use href="#i-check"/></svg>No limit on length</li></ul>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://local-factories.com/episode-factory/download" data-app="EpisodeFactory" data-card="an NVIDIA graphics card with 8 GB of memory or more" data-goatcounter-click="trial-hero"><svg class="ico"><use href="#i-download"/></svg><span class="dl-label">Download free<span class="dl-more"> &ndash; 7 days, no card</span></span></a>
+        <a class="btn btn-ghost" href="#demo" data-goatcounter-click="demo-button" onclick="playDemo(); return false;"><svg class="ico solid"><use href="#i-play"/></svg>Watch the demo</a>
+      </div>
+      <p class="reassure" data-phone-note="On a phone? Episode Factory runs on a Windows PC &ndash; the button sends this page to your PC. After the 7 days it is £18.99 a month or £149 a year, tax included, unlimited.">It downloads straight away &ndash; no email, no payment card. After the 7 days it is £18.99 a month or £149 a year, tax included, unlimited.</p>
     </div>
     <div class="wrap hero-stage">
       <figure>
         <div class="frame">
-          <a class="player" id="demo" href="https://youtu.be/G_CHzytT53M" data-goatcounter-click="demo-thumbnail" onclick="playDemo(); return false;" aria-label="Play the demo"><img src="img/ef-demo-thumbnail.jpg" alt="Episode Factory demo — a written script becomes a narrated 4K film" width="1280" height="720" fetchpriority="high"><span class="play"><svg class="ico solid"><use href="#i-play"/></svg></span></a>
+          <a class="player" id="demo" href="https://youtu.be/G_CHzytT53M" data-goatcounter-click="demo-thumbnail" onclick="playDemo(); return false;" aria-label="Play the demo"><img src="/img/ef-demo-thumbnail.jpg" alt="Episode Factory demo — a written script becomes a narrated 4K film" width="1280" height="720" fetchpriority="high"><span class="play" style="left:50%;top:61%"><svg class="ico solid"><use href="#i-play"/></svg></span></a>
         </div>
-        <figcaption>The demo, under a minute: paste a script, press Run, and get a narrated 4K film.</figcaption>
+        <figcaption>The demo, under a minute.</figcaption>
       </figure>
-        <div class="needs">
-          <svg class="ico"><use href="#i-monitor"/></svg>
-          <div><b>Needs:</b> Windows 10 or 11 and an NVIDIA graphics card with 8 GB or more. It does not run on a Mac. <span>Not sure? Open Task Manager → Performance → GPU and read “Dedicated GPU memory”.</span></div>
-        </div>
+      
+      <div class="needs"><svg class="ico"><use href="#i-monitor"/></svg><div><b>Needs:</b> a Windows PC with an NVIDIA card, 8 GB or more &ndash; <a href="#need">details below</a>. It does not run on a Mac. <span>Not sure? Open Task Manager &rarr; Performance &rarr; GPU and read &ldquo;Dedicated GPU memory&rdquo;.</span></div></div>
     </div>
     <div class="wrap">
-      <div class="stats" data-reveal>
-        <div class="stat"><b>4K</b><span>Every film, rendered on your own PC</span></div>
-        <div class="stat"><b>Any length</b><span>One film made with it runs 1 hour 54 minutes</span></div>
-        <div class="stat"><b>10–15 s</b><span>of a voice, given once, narrates every film</span></div>
-        <div class="stat"><b>£18.99</b><span>a month or £149 a year, tax included, unlimited. Free for 7 days, no card</span></div>
-      </div>
-      <p class="madefor">Made for long-form narrated formats — sleep documentaries, nature and history films, the kind of episode that runs for an hour or two and is listened to as much as watched.</p>
+      <div class="stats" data-reveal><div class="stat"><b>4K</b><span>every film, with its subtitles and chapters</span></div><div class="stat"><b>10–15 s</b><span>of a voice, given once, narrates every film</span></div><div class="stat"><b>5</b><span>languages: English, Spanish, Arabic, Chinese and Japanese</span></div><div class="stat"><b>1 h 54 min</b><span>one film made with it &ndash; <a href="#episode">how it was made, below</a></span></div></div>
     </div>
   </section>
-
-  <section id="run" class="band">
+  <section id="why" class="band">
     <div class="wrap">
       <div class="head" data-reveal>
-        <p class="eyebrow">See it work</p>
-        <h2>One real run, start to finish</h2>
-        <p class="sub">This is the program's own page after the run in the demo. A 356-word script went in; a 2-minute 4K film came out, 4 minutes 8 seconds after the press.</p>
+        <p class="eyebrow">Built for faceless channels</p>
+        <h2>What it does</h2>
+        <p class="sub">Long narrated films are slow and costly to make by hand. Episode Factory makes them on the machine you already own.</p>
       </div>
-      <div class="window" data-reveal>
-        <div class="bar"><img src="img/ef-icon.png" width="16" height="16" alt=""> Episode Factory
-          <span class="ctl" aria-hidden="true"><svg viewBox="0 0 10 10"><path d="M0 5.5h10"/></svg><svg viewBox="0 0 10 10"><path d="M.5.5h9v9h-9z"/></svg><svg viewBox="0 0 10 10"><path d="M0 0l10 10M10 0L0 10"/></svg></span>
-        </div>
-        <picture>
-          <source media="(max-width: 640px)" srcset="img/run-m.webp" width="1000" height="1282">
-          <img src="img/run.webp" width="2000" height="1162" loading="lazy" decoding="async" alt="The Episode Factory page for the film “A Day on a Coral Reef”: six of six stages done — Write, Build, Voice, Verify, Clips, Render — and the line “It finished after 4 min 08 s.”">
-        </picture>
-      </div>
-      <p class="caption">Times depend on your graphics card and the length of the script.</p>
-      <div class="stills" data-reveal>
-        <img src="img/still-1.webp" width="640" height="360" loading="lazy" decoding="async" alt="Frame from the film: sunlight on a calm shore">
-        <img src="img/still-2.webp" width="640" height="360" loading="lazy" decoding="async" alt="Frame from the film: a sea turtle on the reef">
-        <img src="img/still-3.webp" width="640" height="360" loading="lazy" decoding="async" alt="Frame from the film: a clownfish in an anemone">
-        <img src="img/still-4.webp" width="640" height="360" loading="lazy" decoding="async" alt="Frame from the film: a school of silver fish">
-        <img src="img/still-5.webp" width="640" height="360" loading="lazy" decoding="async" alt="Frame from the film: a moray eel in the rock">
-        <img src="img/still-6.webp" width="640" height="360" loading="lazy" decoding="async" alt="Frame from the film: pillar coral">
-      </div>
-      <p class="caption">Six frames from that film. The footage is picked sentence by sentence, to match the words.</p>
+      <div class="grid"><div class="card" data-reveal><div class="tile"><svg class="ico"><use href="#i-mic"/></svg></div><h3>Your voice, checked</h3><p>Every line is narrated in your voice, then listened to and compared with your words. What does not match is recorded again.</p></div><div class="card" data-reveal><div class="tile"><svg class="ico"><use href="#i-image"/></svg></div><h3>Footage that fits the words</h3><p>Each sentence gets footage that shows what it says, checked before it is kept.</p></div><div class="card" data-reveal><div class="tile"><svg class="ico"><use href="#i-infinity"/></svg></div><h3>As many films as you like</h3><p>Nothing is counted per minute, per word or per film: one film a week or one a day costs the same.</p></div></div>
+      
     </div>
   </section>
-
-  <section id="why">
+  <section id="features">
     <div class="wrap">
       <div class="head" data-reveal>
-        <p class="eyebrow">Built for long films</p>
-        <h2>Why creators use it</h2>
-        <p class="sub">Long narrated films are slow and costly to make by hand. This makes them on the machine you already own.</p>
+        <p class="eyebrow">See it</p>
+        <h2>A short film, start to finish</h2>
+        <p class="sub">Everything below came out of Episode Factory, with nothing edited by hand.</p>
       </div>
-      <div class="bento">
-          <div class="card" data-reveal><div class="tile"><svg class="ico"><use href="#i-film"/></svg></div><h3>Hours of film, not clips</h3><p>Any length of script. One film made with it is 1 hour 54 minutes long, and it took 3 hours 7 minutes from the press to the finished 4K file — on a laptop. <a href="https://youtu.be/Owo2AyJs0G4">Watch that run</a>.</p></div>
-          <div class="card" data-reveal><div class="tile"><svg class="ico"><use href="#i-infinity"/></svg></div><h3>No per-minute bills</h3><p>The voice, the transcript checks and the render all run on your own graphics card, so nothing is metered. Make one film a week or one a day — the price is the same.</p></div>
-        <div class="card wide" data-reveal><div class="txt"><div class="tile"><svg class="ico"><use href="#i-upload"/></svg></div><h3>Ready to upload</h3><p>Every film comes with a clean folder: the film, its subtitles, one report, and the upload text — a title with four more to test, the description with every chapter time, the tags and a thumbnail prompt.</p></div>
-          <div class="shot"><img src="img/package.webp" width="1500" height="1756" loading="lazy" decoding="async" alt="The finished episode in Episode Factory: the film's length and size, then the title, four other titles, the description and the chapters, each with a Copy button"></div>
+      <div class="features">
+        <div class="feature" data-reveal id="run">
+          <div><h3>A finished 4K film</h3><p>Six frames from one film it made from a 356-word script.</p><ul class="chips"><li>356 words in</li><li>A 4K film out</li></ul></div>
+          <figure class="feature-shot"><div class="stills"><img src="/img/still-1.webp" alt="Frame from the film: sunlight on a calm shore" width="640" height="360" loading="lazy" decoding="async"><img src="/img/still-2.webp" alt="Frame from the film: a sea turtle on the reef" width="640" height="360" loading="lazy" decoding="async"><img src="/img/still-3.webp" alt="Frame from the film: a clownfish in an anemone" width="640" height="360" loading="lazy" decoding="async"><img src="/img/still-4.webp" alt="Frame from the film: a school of silver fish" width="640" height="360" loading="lazy" decoding="async"><img src="/img/still-5.webp" alt="Frame from the film: a moray eel in the rock" width="640" height="360" loading="lazy" decoding="async"><img src="/img/still-6.webp" alt="Frame from the film: pillar coral" width="640" height="360" loading="lazy" decoding="async"></div></figure>
+        </div>
+        <div class="feature" data-reveal>
+          <div><h3>The upload text, written for you</h3><p>The finished episode in the app: the film's length and size, then a title with four more to test, the description with every chapter time, and the tags &ndash; each with a Copy button.</p><ul class="chips"><li>Title + 4 to test</li><li>Description</li><li>Chapters</li><li>Tags</li></ul></div>
+          <figure class="feature-shot"><img src="/img/package.webp" alt="The finished episode in Episode Factory: the film's length and size, then the title, four other titles, the description and the chapters, each with a Copy button" width="1500" height="1756" loading="lazy" decoding="async" style="--pos:0 0"></figure>
         </div>
       </div>
     </div>
   </section>
-
+  <section id="episode">
+    <div class="wrap">
+      <div class="head" data-reveal>
+        <p class="eyebrow">One real run, measured</p>
+        <h2>See a finished episode</h2>
+        <p class="sub">A short video of one real run: a written script goes in, and passages of the finished 4K film it made come out.</p>
+      </div>
+      <figure class="episode-film" data-reveal>
+        <div class="frame">
+          <a class="player" id="episode-player" href="https://youtu.be/Owo2AyJs0G4" data-goatcounter-click="ef-real-run" onclick="playIn(this, 'Owo2AyJs0G4', 'Episode Factory: One real run, measured'); return false;" aria-label="Play the video: Episode Factory: One real run, measured"><img src="/img/ef-run-poster.jpg" alt="One real run, measured: a written script in, a long-form narrated 4K film out" width="1280" height="720" loading="lazy" decoding="async"><span class="play" style="left:50%;top:77%"><svg class="ico solid"><use href="#i-play"/></svg></span></a>
+        </div>
+        <figcaption><b>3 h 07 min</b> &ndash; one film, first run, press to finished 4K file – 30 Sep 2026, version 3.4.0, on our own laptop with a 24 GB NVIDIA card. One run, not a promise of speed: the time depends on the script, the PC and its graphics card. This video was made on 4 Oct 2026 with version 3.4.7: today's price is in Price below, and how much of the card each step uses is on <a href="/measured#ef">Measured on real hardware</a>.</figcaption>
+      </figure>
+    </div>
+  </section>
   <section id="how" class="band">
     <div class="wrap">
       <div class="head" data-reveal>
-        <p class="eyebrow">One press</p>
+        <p class="eyebrow">Four steps</p>
         <h2>How it works</h2>
-        <p class="sub">One program, one press. Every stage runs on your machine and leaves its evidence in the episode folder.</p>
+        <p class="sub">What you do &ndash; the rest happens on your own machine.</p>
       </div>
-      <div class="steps">
-        <div class="card step" data-reveal><p class="no">01 · WRITE</p><svg class="ico"><use href="#i-pen"/></svg><h3>Attach your script</h3><p>Paste or attach a script of any length. The program splits it into short pieces and plans the pictures from the words themselves — the place, the creatures, the subjects it names.</p></div>
-        <div class="card step" data-reveal><p class="no">02 · VOICE</p><svg class="ico"><use href="#i-mic"/></svg><h3>Your voice, verified</h3><p>A local speech engine narrates in the voice of a ten- to fifteen-second clip you give it. Every piece is transcribed back and checked word by word; what does not match is recorded again.</p></div>
-        <div class="card step" data-reveal><p class="no">03 · FOOTAGE</p><svg class="ico"><use href="#i-image"/></svg><h3>Found and judged</h3><p>Stock clips are fetched from free libraries for every subject, and a small vision model looks at a frame of each candidate before it is kept: footage that does not match the words is refused.</p></div>
-        <div class="card step" data-reveal><p class="no">04 · RENDER</p><svg class="ico"><use href="#i-film"/></svg><h3>A finished 4K film</h3><p>The narration is mastered, the montage is cut to the words, and a quality gate refuses a film that is not complete. You get the film, the transcript and the chapter timestamps.</p></div>
-      </div>
+      <div class="steps"><div class="card step" data-reveal><p class="no">01 · VOICE</p><svg class="ico"><use href="#i-mic"/></svg><h3>Give a voice once</h3><p>Record or choose a short clip. Every film after that is narrated in it.</p></div><div class="card step" data-reveal><p class="no">02 · SCRIPT</p><svg class="ico"><use href="#i-pen"/></svg><h3>Paste a script</h3><p>Paste or attach it, any length. The pictures are planned from the words themselves.</p></div><div class="card step" data-reveal><p class="no">03 · RUN</p><svg class="ico"><use href="#i-film"/></svg><h3>Press Run</h3><p>Narration, footage and the render follow one another, with nothing for you to watch over.</p></div><div class="card step" data-reveal><p class="no">04 · UPLOAD</p><svg class="ico"><use href="#i-upload"/></svg><h3>Upload it</h3><p>The film, its subtitles and its upload text are ready for YouTube.</p></div></div>
     </div>
   </section>
-
   <section id="need">
     <div class="wrap">
       <div class="head" data-reveal>
         <p class="eyebrow">Requirements</p>
         <h2>What you need</h2>
-        <p class="sub">Hardware you own and a free footage key. Nothing inside the program is metered: every film, any length.</p>
+        <p class="sub">Hardware you own and a free footage key.</p>
       </div>
-      <dl class="specs" data-reveal>
-        <div><dt><svg class="ico"><use href="#i-monitor"/></svg>Computer</dt><dd>Windows 10 or 11, with an NVIDIA graphics card from 8 GB. The program reads the card and adapts to it: a film was made end to end with the card held to 8 GB, and to 12 GB, and on the full 24 GB. A card of 32 GB or more runs two speech engines at once. The picture judge takes the card when there is room and the processor otherwise.</dd></div>
-        <div><dt><svg class="ico"><use href="#i-drive"/></svg>Disk</dt><dd>About 35 GB for the install (the speech engine and the vision model are fetched from their publishers once) and about 55 GB of working space while an episode renders.</dd></div>
-        <div><dt><svg class="ico"><use href="#i-key"/></svg>Footage</dt><dd>One free footage key, from Pexels or Pixabay &ndash; either one is enough. A Pixabay key is shown as soon as you sign in to a free account.</dd></div>
-        <div><dt><svg class="ico"><use href="#i-mic"/></svg>Voice</dt><dd>Ten to fifteen seconds of clean speech in the voice you want the narration in — yours, or one you have the rights to.</dd></div>
-        <div><dt><svg class="ico"><use href="#i-globe"/></svg>Internet</dt><dd>For the install and for fetching clips. The narration, the transcription and the render never leave your machine.</dd></div>
-      </dl>
+      <dl class="specs" data-reveal><div><dt><svg class="ico"><use href="#i-monitor"/></svg>Computer</dt><dd>Windows 10 or 11 and an NVIDIA graphics card with <b>8 GB of memory or more</b>. It reads your card and sets itself up to fit it &ndash; nothing to choose. How much of the card each step used, as we measured it: <a href="/measured#ef">Measured on real hardware</a>.</dd></div><div><dt><svg class="ico"><use href="#i-drive"/></svg>Download and install</dt><dd>The download is a zip. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs &ndash; about 25 GB on the drive, plus about 55 GB free while a film renders &ndash; and says the exact figure for your PC before anything is downloaded. <a href="/help#protected">If Windows shows a blue “Windows protected your PC” box</a>, press More info, then Run anyway. A Microsoft Store version is coming: from there it installs with one click.</dd></div><div><dt><svg class="ico"><use href="#i-key"/></svg>Footage</dt><dd>One free footage key, from Pexels or Pixabay &ndash; either one is enough. A Pixabay key is shown as soon as you sign in to a free account.</dd></div><div><dt><svg class="ico"><use href="#i-mic"/></svg>Voice</dt><dd>Clean speech in the voice you want &ndash; yours, or one you have the rights to.</dd></div><div><dt><svg class="ico"><use href="#i-globe"/></svg>Internet</dt><dd>For the install, for fetching clips and for a short check of your plan when you press Run. The narration and the render never leave your machine.</dd></div><div><dt><svg class="ico"><use href="#i-download"/></svg>Latest version</dt><dd>Episode Factory 3.8.5, 10 December 2026. Updates arrive inside the app; your work and settings are kept.</dd></div></dl>
     </div>
   </section>
-
   <section id="pricing" class="band">
     <div class="wrap">
       <div class="head" data-reveal>
         <p class="eyebrow">One plan</p>
         <h2>Price</h2>
-        <p class="sub">One plan with everything in it. No word counts, no limits, no tiers.</p>
+        <p class="sub">One plan with everything in it.</p>
       </div>
       <div class="plan" data-reveal>
         <div>
           <h3>Episode Factory — unlimited</h3>
           <!--the plan's prices (subscribe_button.py)--><div class="sb-prices"><div><span>Monthly</span><b>£18.99</b><small>a month, tax included</small></div><div><span>Yearly</span><b>£149</b><small>a year, tax included – equal to £12.42 a month</small></div></div><!--/the plan's prices-->
-          <p class="note">Try it free for 7 days first – no card needed. Subscribe when you want to keep going.</p>
           <div class="actions">
-            <a class="btn btn-primary" href="https://local-factories.com/episode-factory/download" data-app="EpisodeFactory" data-goatcounter-click="trial-price"><svg class="ico"><use href="#i-download"/></svg><span class="dl-label">Download free – 7 days, no card</span></a>
+            <a class="btn btn-primary" href="https://local-factories.com/episode-factory/download" data-app="EpisodeFactory" data-card="an NVIDIA graphics card with 8 GB of memory or more" data-goatcounter-click="trial-price"><svg class="ico"><use href="#i-download"/></svg><span class="dl-label">Download free<span class="dl-more"> &ndash; 7 days, no card</span></span></a>
             <a class="btn btn-ghost" id="subscribe-here" hidden href="https://buy.stripe.com/00wbJ1aKb0nq5H2aqScwg01" data-subscribe="ef" data-price="£18.99" data-consent="/account-api/episode-factory/v1/consent/start" data-price-year="£149" data-pay-year="https://buy.stripe.com/14A6oHcSjeegd9ugPgcwg06" data-goatcounter-click="subscribe-price">Subscribe – £18.99 a month or £149 a year, tax included</a>
           </div>
-          <p class="reassure" id="subscribe-note">Already using it? Subscribe from inside the program – Setup, "Your plan". Your films and settings are kept.</p>
+          <p class="reassure" id="subscribe-note">Already using it? Subscribe from inside the app &ndash; Setup, “Your plan”. Your films and settings are kept.</p>
         </div>
-        <ul class="ticks">
-          <li><svg class="ico"><use href="#i-check"/></svg><span><b>Unlimited films</b>, any length, in 4K</span></li>
-          <li><svg class="ico"><use href="#i-check"/></svg><span>The whole program, every stage: voice, checks, footage, render</span></li>
-          <li><svg class="ico"><use href="#i-check"/></svg><span>Every update included</span></li>
-          <li><svg class="ico"><use href="#i-check"/></svg><span>One machine at a time</span></li>
-          <li><svg class="ico"><use href="#i-check"/></svg><span>Support by email</span></li>
-        </ul>
+        <ul class="ticks"><li><svg class="ico"><use href="#i-check"/></svg><span><b>Unlimited films</b>, every part of the program included</span></li><li><svg class="ico"><use href="#i-check"/></svg><span>Every update included</span></li><li><svg class="ico"><use href="#i-check"/></svg><span>One machine at a time</span></li><li><svg class="ico"><use href="#i-check"/></svg><span>Support by email</span></li></ul>
       </div>
-      <p class="fine">Prices in GBP, tax included. Checkout and billing are handled by Stripe, our merchant of record. Nothing is typed to activate the program. Cancel any time at local-factories.com/manage.</p>
+      <p class="fine">Prices in GBP. Checkout and billing are handled by Stripe, our merchant of record. Nothing is typed to activate the program. Episode Factory is a separate subscription from our other apps. <a href="/pricing">Every app's plans side by side</a>.</p>
     </div>
   </section>
-
   <section id="faq">
     <div class="wrap faq">
       <div class="head" data-reveal>
@@ -487,100 +634,156 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
         <h2>Questions</h2>
         <p class="sub">Something else? Write to <a href="mailto:support@local-factories.com">support@local-factories.com</a>.</p>
       </div>
-      <div class="qa" data-reveal>
-        <details><summary>How does the free trial work?</summary><p>Press "Download free" on your Windows PC – it downloads straight away, no email, no payment card. Right-click the zip, choose Extract All, double-click INSTALL.bat in the folder it makes and open the program: the 7 days start by themselves, with nothing to type. When they end, the program tells you; subscribe from inside it for £18.99 a month or £149 a year, tax included – nothing is reinstalled, and your films and settings are kept. The subscription then renews by itself every month until you cancel. If you don't subscribe, nothing is ever charged.</p></details>
-        <details><summary>Is there really no limit?</summary><p>None. Make as many films as you like, of any length: nothing is counted. The voice and the transcript are made by programs on your own machine, and the clips come from free libraries under their free keys.</p></details>
-        <details><summary>Can I cancel?</summary><p>Any time, from the store's customer portal. The program stops starting new episodes when the paid month ends; your films, your episodes and your settings stay yours.</p></details>
-        <details><summary>Where does the footage come from, and may I publish it?</summary><p>From Pexels and Pixabay &ndash; whichever key you add, or both &ndash; under their own licences, which allow use in published videos. Put a footage credit in your description; the program's documentation lists the vendors' terms with the dates they were read. Read them yourself before you publish for money — they are the vendors' terms, not ours.</p></details>
-        <details><summary>Does it need the internet while it runs?</summary><p>Yes, for fetching clips and for the short check of your plan each time you press Run. Narration, transcription, judging and rendering are local. The program checks for updates once a day; that check can be switched off.</p></details>
-        <details><summary>Is there a refund?</summary><p>Not for a change of mind or for time you did not use - that is what the free trial is for: try it for 7 days first. Cancel any time and the plan simply ends at the renewal. If the program is faulty or not as described, write to us: we put it right or refund you. Check the requirements above before you start; if the install does not complete on a machine that meets them, write to us with the install log and we will get it running with you.</p></details>
-        <details><summary>Can I move the licence to a new computer?</summary><p>Yes. The plan runs on one machine at a time. Setting the program up again on the same computer needs nothing – it carries on by itself. To move to a different computer, open the program there and choose "Move your plan here" on its plan card: type the email you paid with, then the 6-digit code that arrives - the plan moves, and the old computer stops by itself. You can also see your plan and unlink a computer on <a href="/my-plan">My plan</a>.</p></details>
-        <details><summary>Which languages?</summary><p>The speech engine narrates in the language of your script and your voice clip; the product is documented and tested in English.</p></details>
-      </div>
+      <div class="qa" data-reveal><details><summary>How does the free trial work?</summary><p>Download it free on your Windows PC and install it as <a href="#need">What you need</a> shows. You agree to the terms once, on the install's first screen, and the 7 days start the first time the program opens &ndash; the whole program, unlimited. When they end, subscribe from inside it for £18.99 a month or £149 a year, tax included &ndash; nothing is reinstalled, and your films and settings are kept. If you don't subscribe, nothing is ever charged.</p></details><details><summary>May I publish the footage?</summary><p>Yes: the clips come from the libraries of the key you add, under their own licences, which allow use in published videos. Put a footage credit in your description, and read their terms before you publish for money: they are the libraries' terms, not ours.</p></details><details><summary>Can I cancel?</summary><p>Any time, at local-factories.com/manage &ndash; no notice needed. Your plan runs to the end of the time you have paid for; your films and settings stay yours.</p></details><details><summary>Is there a refund?</summary><p>Not for a change of mind or for time you did not use &ndash; that is what the free week is for. After each yearly renewal you have a new 14 days to cancel and be refunded for the time you did not use. If the program is faulty or not as described, write to us: we put it right or refund you. If the install does not finish on a computer that meets the needs above, write to us and we get it running with you.</p></details><details><summary>Can I move it to a new computer?</summary><p>Yes. Open the program on the new computer and choose “Move your plan here”: type the email you paid with, then the 6-digit code that arrives. You can also see your plan and unlink a computer on <a href="/my-plan">My plan</a>.</p></details></div>
     </div>
   </section>
-
-  <section id="other">
+  <section id="also" class="band">
     <div class="wrap">
       <div class="head" data-reveal>
         <p class="eyebrow">Also from Local Factories</p>
-        <h2>Voice Factory</h2>
+        <h2>The other factories</h2>
+        <p class="sub">Each app is its own plan, made the same way: on your own device, free to try first.</p>
       </div>
-      <div class="card other" data-reveal>
-        <div><h3>Any text in. A checked narration out.</h3><p>The same voice and the same word-by-word check, for narration alone: audiobooks, voice-overs and long videos, any length, five languages, with subtitles — plus dubbing, a voice changer and music. £8.99 a month or £69 a year, tax included, 7 days free.</p></div>
-        <a class="btn btn-ghost" href="/voice-factory" data-goatcounter-click="ef-to-vf">See Voice Factory</a>
+      <div class="app-grid compact">
+    <article class="app-card compact" id="also-vf" data-reveal>
+      <a class="app-poster" href="/voice-factory#demo" data-goatcounter-click="ef-vf-demo" onclick="playIn(this, 'e_1aFDG2PxQ', 'Voice Factory demo'); return false;" aria-label="Play the Voice Factory demo"><span class="player"><img src="/img/vf-demo-thumbnail.jpg" alt="Voice Factory demo: any text in your voice, any video in another language" width="1280" height="720" loading="lazy"><span class="play" style="left:75%;top:46%"><svg class="ico solid"><use href="#i-play"/></svg></span></span></a>
+      <div class="app-body">
+        <p class="app-kicker">For narrators, audiobooks and dubbing</p>
+        <h3 class="app-name"><img src="/img/vf-icon.png" alt="" width="34" height="34"><a href="/voice-factory" data-goatcounter-click="ef-vf-name">Voice Factory</a></h3>
+        <p class="app-line">Any text in. <em>A checked narration out.</em></p>
+        
+        <p class="app-price"><span class="amt"><b>£8.99</b> <small>a month</small></span> <span class="amt"><b>£69</b> <small>a year</small></span> <span class="terms"><b>7 days free, no card.</b> Tax included, unlimited.</span></p>
+        <div class="actions"><a class="btn btn-primary" href="/voice-factory" data-goatcounter-click="ef-vf-see">See it</a><a class="btn btn-ghost" href="https://local-factories.com/voice-factory/download" data-app="VoiceFactory" data-card="an NVIDIA graphics card with 8 GB of memory or more" data-page="/voice-factory" data-goatcounter-click="ef-vf-trial"><svg class="ico"><use href="#i-download"/></svg><span class="dl-label">Download free</span></a></div>
+      </div>
+    </article>
+    <article class="app-card compact" id="also-af" data-reveal>
+      <a class="app-poster" href="/promo-factory/" data-goatcounter-click="ef-af-picture" aria-label="Promo Factory"><span class="player"><img src="/img/af-poster.jpg" alt="Promo Factory: your photos become a video ad, on a phone or a computer" width="1280" height="720" loading="lazy"></span></a>
+      <div class="app-body">
+        <p class="app-kicker">For small shops</p>
+        <h3 class="app-name"><img src="/img/af-icon.png" alt="" width="34" height="34"><a href="/promo-factory/" data-goatcounter-click="ef-af-name">Promo Factory</a></h3>
+        <p class="app-line">Your photos or your website in. <em>A video ad out.</em></p>
+        
+        <p class="app-price"><span class="free-word">Free</span> <span class="free-note">to make ads.</span> <span class="terms"><b>Pro: £4.99 a month or £29.99 a year</b>, tax included &ndash; 7 days free.</span></p>
+        <div class="actions"><a class="btn btn-primary" href="/promo-factory/" data-goatcounter-click="ef-af-open">Open it</a><a class="btn btn-ghost" href="/pricing#plan-af" data-goatcounter-click="ef-af-plans">Plans</a></div>
+      </div>
+    </article>
+    <article class="app-card compact" id="also-pf" data-reveal>
+      <a class="app-poster" href="/photo-factory#demo" data-goatcounter-click="ef-pf-demo" aria-label="Watch the Photo Factory demo"><span class="player"><img src="/img/pf-poster.jpg" alt="Photo Factory: a few words become every picture of a story, with the same girl in each" width="1280" height="720" loading="lazy"><span class="play" style="left:59%;top:52%"><svg class="ico solid"><use href="#i-play"/></svg></span></span></a>
+      <div class="app-body">
+        <p class="app-kicker">For shops, creators and families</p>
+        <h3 class="app-name"><img src="/img/pf-icon.png" alt="" width="34" height="34"><a href="/photo-factory" data-goatcounter-click="ef-pf-name">Photo Factory</a></h3>
+        <p class="app-line">A few words in. <em>Every picture out.</em></p>
+        
+        <p class="app-price"><span class="free-word">Free to try</span> <span class="free-note">&ndash; 7 days, no card.</span> <span class="terms">Buying opens soon: £4.99 a month or £29.99 a year, tax included.</span></p>
+        <div class="actions"><a class="btn btn-primary" href="/photo-factory" data-goatcounter-click="ef-pf-see">See it</a><a class="btn btn-ghost" href="https://local-factories.com/photo-factory/download" data-app="PhotoFactory" data-card="an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more" data-page="/photo-factory" data-goatcounter-click="ef-pf-trial"><svg class="ico"><use href="#i-download"/></svg><span class="dl-label">Download free</span></a></div>
+      </div>
+    </article>
       </div>
     </div>
   </section>
-
   <section class="final">
     <div class="wrap">
       <div class="closing" data-reveal>
         <h2>See it on your own script.</h2>
         <p>Free for 7 days, no card. Then £18.99 a month or £149 a year, tax included, unlimited.</p>
-        <a class="btn btn-primary btn-lg" href="https://local-factories.com/episode-factory/download" data-app="EpisodeFactory" data-goatcounter-click="trial-bottom"><svg class="ico"><use href="#i-download"/></svg><span class="dl-label">Download free – 7 days, no card</span></a>
-        <p class="fine">Windows 10 or 11 · NVIDIA graphics card with 8 GB or more · free download, no email, no payment card</p>
+        <a class="btn btn-primary btn-lg" href="https://local-factories.com/episode-factory/download" data-app="EpisodeFactory" data-card="an NVIDIA graphics card with 8 GB of memory or more" data-goatcounter-click="trial-bottom"><svg class="ico"><use href="#i-download"/></svg><span class="dl-label">Download free<span class="dl-more"> &ndash; 7 days, no card</span></span></a>
       </div>
     </div>
   </section>
 </main>
-
-<footer>
+<footer class="site-foot">
   <div class="wrap foot">
     <div>
-      <a class="brand" href="#top"><img src="img/ef-icon.png" width="30" height="30" alt="" loading="lazy"> Episode Factory</a>
-      <p><a href="/" data-goatcounter-click="home-from-ef-footer"><strong>Local Factories</strong></a> — Episode Factory · <a href="/voice-factory" data-goatcounter-click="vf-from-ef-footer">Voice Factory</a> · <a href="./#apps" data-goatcounter-click="apps-from-ef-footer">All apps</a></p>
-      <p>A written script in. A narrated, long-form 4K film out.</p>
+      <a class="brand" href="/"><img src="/img/lf-symbol.png" width="30" height="30" alt="" loading="lazy"> Local Factories</a>
+      <p>Studio work, made on your own device.</p>
+      <p><a href="mailto:support@local-factories.com">support@local-factories.com</a></p>
     </div>
     <div>
-      <h4>On this page</h4>
+      <h4>Apps</h4>
       <ul>
-        <li><a href="#how">How it works</a></li>
-        <li><a href="#need">What you need</a></li>
-        <li><a href="#pricing">Price</a></li>
-        <li><a href="#faq">Questions</a></li>
+        <li><a href="/episode-factory">Episode Factory</a></li>
+        <li><a href="/voice-factory">Voice Factory</a></li>
+        <li><a href="/promo-factory/">Promo Factory</a></li>
+        <li><a href="/photo-factory">Photo Factory</a></li>
+        <li><a href="/which-app">Which app for which job</a></li>
+        <li><a href="/local-vs-cloud">Local apps vs cloud tools</a></li>
       </ul>
     </div>
     <div>
-      <h4>Contact</h4>
-      <p>Buying and every question: <a href="mailto:support@local-factories.com">support@local-factories.com</a></p>
-      <p>Demo and episodes: <a href="https://www.youtube.com/@local.factories">YouTube — Local Factories</a></p>
+      <h4>Help</h4>
+      <ul>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/help">Help and install</a></li>
+        <li><a href="/my-plan">My plan</a></li>
+        <li><a href="/manage">Manage subscription</a></li>
+        <li><a href="mailto:support@local-factories.com">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="/about">About</a></li>
+        <li><a href="/terms">Terms and refunds</a></li>
+        <li><a href="/privacy">Privacy</a></li>
+        <li><a href="https://www.youtube.com/@local.factories">YouTube</a></li>
+      </ul>
     </div>
   </div>
-  <div class="wrap"><div class="legal"><p class="legal-links"><a href="/my-plan">My plan</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms and refunds</a></p><p class="legal-links">&copy; 2026 Local Factories. All rights reserved.</p></div></div>
+  <div class="wrap"><div class="legal"><p class="legal-links"><a href="/my-plan">My plan</a> &middot; <a href="/pricing">Pricing</a> &middot; <a href="/about">About</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/terms">Terms and refunds</a> &middot; <a href="mailto:support@local-factories.com">Contact</a></p><p class="legal-links">&copy; 2026 Local Factories. All rights reserved.</p></div></div>
 </footer>
-
 <script>
   // the demo plays here, on the page: the picture is swapped for YouTube's privacy-enhanced player only when pressed
-  function playDemo() {
-    var p = document.getElementById("demo");
+  function playIn(p, id, title) {
     if (!p || p.querySelector("iframe")) return;
     var f = document.createElement("iframe");
-    f.src = "https://www.youtube-nocookie.com/embed/G_CHzytT53M?autoplay=1&rel=0&playsinline=1";
-    f.title = "Episode Factory demo";
+    f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0&playsinline=1";
+    f.title = title;
     f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
     f.allowFullscreen = true;
-    p.replaceChildren(f);
+    var box = p.querySelector(".player") || p;
+    box.replaceChildren(f);
     p.removeAttribute("href");
     p.onclick = null;
     p.style.cursor = "default";
-    p.scrollIntoView({ behavior: "smooth", block: "center" });
   }
-  // the film behind the headline: on a wide screen, when the reader has not asked for less motion or less data.
-  // Anywhere else the still picture stays, and nothing more is downloaded.
+  function playDemo() { playIn(document.getElementById("demo"), "G_CHzytT53M", "Episode Factory demo"); }
+  // the film behind the headline: on a wide screen, when the reader has not asked for less motion or less data
   (function () {
     var v = document.getElementById("bgfilm");
     if (!v || !window.matchMedia) return;
     var saving = navigator.connection && navigator.connection.saveData;
     if (saving || !matchMedia("(min-width: 760px)").matches || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    function start() {
-      v.src = "img/hero.mp4";
-      var p = v.play();
-      if (p && p.catch) p.catch(function () {});
-    }
+    function start() { v.src = "/img/hero.mp4"; var p = v.play(); if (p && p.catch) p.catch(function () {}); }
     if (document.readyState === "complete") start(); else window.addEventListener("load", start);
   })();
-  // sections arrive as they are reached; with no script, or where the reader asks for less motion, everything is simply there
+  // the bar: the Apps panel opens on a press too (a touch screen has no hover); below 1180 px the Menu sheet
+  (function () {
+    var bar = document.getElementById("top-bar");
+    if (!bar) return;
+    var apps = bar.querySelector(".menu-apps"), ab = apps && apps.querySelector("button");
+    var mb = bar.querySelector(".menu-open");
+    function shut() {
+      if (apps) { apps.classList.remove("open"); ab.setAttribute("aria-expanded", "false"); }
+    }
+    if (ab) ab.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var open = !apps.classList.contains("open");
+      apps.classList.toggle("open", open); ab.setAttribute("aria-expanded", String(open));
+    });
+    if (mb) mb.addEventListener("click", function () {
+      var open = !bar.classList.contains("open");
+      bar.classList.toggle("open", open); mb.setAttribute("aria-expanded", String(open));
+    });
+    bar.querySelectorAll(".sheet a").forEach(function (a) {
+      a.addEventListener("click", function () { bar.classList.remove("open"); if (mb) mb.setAttribute("aria-expanded", "false"); });
+    });
+    document.addEventListener("click", function (e) { if (apps && !apps.contains(e.target)) shut(); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape") return;
+      shut(); bar.classList.remove("open"); if (mb) mb.setAttribute("aria-expanded", "false");
+    });
+  })();
+  // sections arrive as they are reached; with no script, or where the reader asks for less motion, everything is there
   (function () {
     var items = document.querySelectorAll("[data-reveal]");
     if (!("IntersectionObserver" in window)) return;
@@ -595,34 +798,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     setTimeout(function () { items.forEach(function (el) { el.classList.add("in"); }); }, 6000);
   })();
 </script>
-<script>
-  // Sent here by Episode Factory's own Subscribe button, a visitor arrives with ?ref=... - the reference of the PC
-  // the program runs on (a one-way hash; it names nobody). It is handed on to the checkout, so the key that payment
-  // makes finds its own way back to that PC: nothing is copied out of a receipt, nothing is typed.
-  (function () {
-    var m = /[?&]ref=([0-9a-f]{64})(?:&|$)/.exec(location.search);
-    if (!m) return;
-    // (1 Dec 2026) the subscription is sold through Stripe: its payment link carries the reference as client_reference_id
-    document.querySelectorAll('a[href*="buy.stripe.com/"]').forEach(function (a) {
-      try {
-        var u = new URL(a.href);
-        u.searchParams.set("client_reference_id", m[1]);
-        a.href = u.toString();
-      } catch (e) {}
-    });
-    // Subscribing is done from inside the program, so the Subscribe button is shown only to a visitor the program
-    // sent - and to them it is the one thing to press (they have the download already).
-    var sub = document.getElementById("subscribe-here");
-    var note = document.getElementById("subscribe-note");
-    if (sub) {
-      sub.hidden = false;
-      sub.className = "btn btn-primary";
-      var free = sub.parentNode.querySelector('[data-goatcounter-click="trial-price"]');
-      if (free) free.hidden = true;
-    }
-    if (note) note.textContent = "Pay in your browser, then go back to the program: it unlocks by itself. Your films and settings are kept.";
-  })();
-</script>
+<!-- the download note (download_button.py) -->
 <style>
   .dl-next { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); z-index: 200;
              width: min(640px, calc(100% - 32px)); padding: 15px 46px 15px 18px; border-radius: 14px; background: #14181e;
@@ -635,10 +811,9 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
                     font-size: 22px; line-height: 1; cursor: pointer; padding: 4px; }
   .dl-next[hidden] { display: none; }
 </style>
-<div class="dl-next" id="dl-next" role="status" hidden><button type="button" aria-label="Close">×</button><b>Downloading.</b> When it has finished, right-click the zip and choose <b>Extract All…</b> – into somewhere short such as <code data-folder>D:\EpisodeFactory</code> – then double-click <b>INSTALL.bat</b> in that folder. It needs Windows 10 or 11 and an NVIDIA graphics card with 8 GB or more. The 7 free days start when you press “I agree – start” the first time it opens – nothing to type, no payment card.</div>
+<div class="dl-next" id="dl-next" role="status" hidden><button type="button" aria-label="Close">×</button><b>Downloading.</b> When it has finished, right-click the zip and choose <b>Extract All…</b> – into somewhere short such as <code data-folder>D:\EpisodeFactory</code> – then double-click <b>INSTALL.bat</b> in that folder. It needs Windows 10 or 11 and <span data-card>an NVIDIA graphics card with 8 GB of memory or more</span>. You agree to the terms once, on the install’s first screen; the 7 free days start the first time the app opens – nothing to type, no payment card. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway.</div>
 <script>/* THE FREE DOWNLOAD, NO EMAIL (download_button.py): a computer downloads at once. A phone cannot run the
-   program, so its button sends this page to the visitor's own PC - the phone's share menu (WhatsApp, an email to
-   themselves ...), else the link copied (1 Dec 2026: no store in between - Lemon Squeezy is gone) */
+   program, so its button sends this page to the visitor's own PC - the phone's share menu, else the link copied */
 (function () {
   var phone = /Android|iPhone|iPad|iPod|Mobile|Windows Phone/i.test(navigator.userAgent);
   var note = document.getElementById("dl-next");
@@ -650,7 +825,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
       a.setAttribute("data-goatcounter-click", (a.getAttribute("data-goatcounter-click") || "trial") + "-phone");
       a.addEventListener("click", function (e) {
         e.preventDefault();
-        var url = location.origin + location.pathname;
+        var url = location.origin + (a.getAttribute("data-page") || location.pathname);
         var said = function (t) { if (l) l.textContent = t; };
         if (navigator.share) {
           navigator.share({ title: document.title, text: "Open this on your Windows PC", url: url }).catch(function () {});
@@ -666,12 +841,40 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
       if (!note) return;
       var f = note.querySelector("[data-folder]");
       if (f) f.textContent = "D:\\" + (a.getAttribute("data-app") || "EpisodeFactory");
+      var g = note.querySelector("[data-card]");
+      if (g) g.textContent = a.getAttribute("data-card") || "an NVIDIA graphics card with 8 GB of memory or more";
       note.hidden = false;
     });
   });
   if (note) note.querySelector("button").addEventListener("click", function () { note.hidden = true; });
   if (phone) document.querySelectorAll("[data-phone-note]").forEach(function (p) { p.textContent = p.getAttribute("data-phone-note"); });
 })();
+</script>
+<!-- /the download note -->
+<script>
+  // Sent here by Episode Factory's own Subscribe button, a visitor arrives with ?ref=... - the reference of the PC the
+  // program runs on (a one-way hash; it names nobody). It is handed on to the checkout, so the key that payment makes
+  // finds its own way back to that PC: nothing is copied out of a receipt, nothing is typed.
+  (function () {
+    var m = /[?&]ref=([0-9a-f]{64})(?:&|$)/.exec(location.search);
+    if (!m) return;
+    document.querySelectorAll('a[href*="buy.stripe.com/"]').forEach(function (a) {
+      try {
+        var u = new URL(a.href);
+        u.searchParams.set("client_reference_id", m[1]);
+        a.href = u.toString();
+      } catch (e) {}
+    });
+    var sub = document.getElementById("subscribe-here");
+    var note = document.getElementById("subscribe-note");
+    if (sub) {
+      sub.hidden = false;
+      sub.className = "btn btn-primary";
+      var free = sub.parentNode.querySelector('[data-goatcounter-click="trial-price"]');
+      if (free) free.hidden = true;
+    }
+    if (note) note.textContent = "Pay in your browser, then go back to the program: it unlocks by itself. Your films and settings are kept.";
+  })();
 </script>
 <style>/* THE PLAN SHEET (subscribe_button.py) */
   .sb-plan { position: fixed; inset: 0; z-index: 310; display: flex; align-items: center; justify-content: center;

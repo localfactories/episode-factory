@@ -1,4 +1,7 @@
+# local-factories.com - made by build_site.py from the site's facts
+# Content signals: search, AI input (answers that quote or use this site) and AI training are all allowed.
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 Sitemap: https://local-factories.com/sitemap.xml

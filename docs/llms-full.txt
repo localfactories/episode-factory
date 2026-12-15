@@ -1,0 +1,1027 @@
+# Local Factories - every page in plain text
+
+> The main words of every public page of https://local-factories.com, made from the same facts as the pages. Local Factories is an independent software maker in the United Kingdom: its apps turn your words and photos into finished films, narrations, pictures and video ads, on your own computer or phone.
+
+---
+
+# Local Factories — studio work, made on your own device
+
+Address: https://local-factories.com/
+
+Local Factories
+
+## Studio work, made on your own device.
+Local Factories is an independent software maker in the United Kingdom: its apps turn your words and photos into finished films, narrations, pictures and video ads, on your own computer or phone.
+
+#### Why on your own device
+You pay for the software, not for AI usage: there is no per-minute, per-word or per-picture cost, and your files stay on your own device. What you make is yours to publish.
+Local apps vs cloud tools →
+
+#### Which app does what
+- Episode Factory – films from a script
+- Voice Factory – narration, dubbing and speech to text
+- Promo Factory – video ads for a shop
+- Photo Factory – pictures and photo edits
+Which app for which job →
+
+#### What you need
+- Episode Factory: Windows 10 or 11 and an NVIDIA graphics card with 8 GB of memory or more; about 25 GB on the drive, plus about 55 GB free while a film renders.
+- Voice Factory: Windows 10 or 11 and an NVIDIA graphics card with 8 GB of memory or more; about 18 GB on the drive; making music needs a PC with 16 GB of memory (RAM) or more.
+- Promo Factory: Chrome or Edge on an Android phone or on any computer.
+- Photo Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more; about 30 to 40 GB on the drive.
+The Windows apps do not run on a Mac. To see your card's memory: Task Manager → Performance → GPU → “Dedicated GPU memory”.
+
+#### What the free week includes
+Episode Factory, Voice Factory and Photo Factory: the whole app, unlimited, for 7 days – no email, no payment card. The days start the first time the app opens. When they end, subscribe from inside the app (Photo Factory: once buying opens – the app tells you the day), or simply stop: nothing is ever charged.
+Making ads in Promo Factory is free, and Pro can be tried free for 7 days with no payment card.
+Prices and plans →
+For faceless YouTube channels
+
+#### Episode Factory
+Episode Factory turns a written script into a finished, narrated long-form 4K film for your YouTube channel, with footage matched to the words, on your own Windows PC.
+- No per-minute voice bills
+- No editing timeline
+- Any length
+£18.99 a month £149 a year 7 days free, no card. Tax included, unlimited.
+For narrators, audiobooks and dubbing
+
+#### Voice Factory
+Voice Factory turns any text into a checked narration with subtitles, and dubs videos into another language in the speakers' own voices, on your own Windows PC.
+- Every sentence listened to
+- A voice changer and speech to text
+- Songs from your words
+£8.99 a month £69 a year 7 days free, no card. Tax included, unlimited.
+For small shops
+
+#### Promo Factory
+Promo Factory turns your shop's photos or website into a video ad, made in the browser on your phone or computer.
+- Nothing to install
+- Seven languages
+- Your photos stay on your device
+Free to make ads. Pro: £4.99 a month or £29.99 a year, tax included – 7 days free.
+For shops, creators and families
+
+#### Photo Factory
+Photo Factory makes pictures from a few words or a whole story with the same characters in every picture, plus product photos and edits to your own photos, on your own Windows PC.
+- The same places, scene after scene
+- Words on pictures, spelled right
+- Old family photos restored
+Free to try – 7 days, no card. Buying opens soon: £4.99 a month or £29.99 a year, tax included.
+Questions
+
+### Before you choose
+Anything else: support@local-factories.com · Help and install
+
+#### Is it one plan for every app?
+No – each app is its own plan. Episode Factory is £18.99 a month or £149 a year; Voice Factory is £8.99 a month or £69 a year; Promo Factory is free to make ads, and its Pro plan is £4.99 a month or £29.99 a year after a free week; Photo Factory is free to try now, and can be bought soon. Every price includes tax, and each plan can be cancelled at any time. Every plan side by side.
+
+#### What goes online?
+Episode Factory, Voice Factory and Photo Factory go online to install, to fetch their updates and to check your plan. Episode Factory also searches the footage libraries with a few words from your script (never the script) and downloads the clips. Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer. It fetches only the music you choose, the part that writes captions (once, the first time you add captions) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether this device's free Pro week was used, with a scrambled code of the device – never your photos, voice or ads. Privacy says what we keep, and for how long.
+
+#### How do I install a Windows app?
+Press Download free on your Windows PC: Photo Factory is a zip of about 6 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs (the room each app takes is above) and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. Windows shows it for a new app it does not know yet: ours come from a small maker and are not in the Microsoft Store yet. Episode Factory, Voice Factory and Photo Factory are coming to the Microsoft Store: from there each installs with one click, with no zip to unpack and no blue box. The first start still fetches what your card needs. More on Help and install.
+
+---
+
+# Episode Factory — a script in, a narrated 4K film out
+
+Address: https://local-factories.com/episode-factory
+
+For faceless YouTube channels
+
+## A written script in.
+A narrated, long-form 4K film out.
+Episode Factory turns a written script into a finished, narrated long-form 4K film for your YouTube channel, with footage matched to the words, on your own Windows PC.
+- No per-minute voice bills
+- No editing timeline
+- No limit on length
+It downloads straight away – no email, no payment card. After the 7 days it is £18.99 a month or £149 a year, tax included, unlimited.
+The demo, under a minute.
+Needs: a Windows PC with an NVIDIA card, 8 GB or more – details below. It does not run on a Mac. Not sure? Open Task Manager → Performance → GPU and read “Dedicated GPU memory”.
+4K every film, with its subtitles and chapters
+10–15 s of a voice, given once, narrates every film
+5 languages: English, Spanish, Arabic, Chinese and Japanese
+1 h 54 min one film made with it – how it was made, below
+Built for faceless channels
+
+### What it does
+Long narrated films are slow and costly to make by hand. Episode Factory makes them on the machine you already own.
+
+#### Your voice, checked
+Every line is narrated in your voice, then listened to and compared with your words. What does not match is recorded again.
+
+#### Footage that fits the words
+Each sentence gets footage that shows what it says, checked before it is kept.
+
+#### As many films as you like
+Nothing is counted per minute, per word or per film: one film a week or one a day costs the same.
+See it
+
+### A short film, start to finish
+Everything below came out of Episode Factory, with nothing edited by hand.
+
+#### A finished 4K film
+Six frames from one film it made from a 356-word script.
+- 356 words in
+- A 4K film out
+
+#### The upload text, written for you
+The finished episode in the app: the film's length and size, then a title with four more to test, the description with every chapter time, and the tags – each with a Copy button.
+- Title + 4 to test
+- Description
+- Chapters
+- Tags
+One real run, measured
+
+### See a finished episode
+A short video of one real run: a written script goes in, and passages of the finished 4K film it made come out.
+3 h 07 min – one film, first run, press to finished 4K file – 30 Sep 2026, version 3.4.0, on our own laptop with a 24 GB NVIDIA card. One run, not a promise of speed: the time depends on the script, the PC and its graphics card. This video was made on 4 Oct 2026 with version 3.4.7: today's price is in Price below, and how much of the card each step uses is on Measured on real hardware.
+Four steps
+
+### How it works
+What you do – the rest happens on your own machine.
+01 · VOICE
+
+#### Give a voice once
+Record or choose a short clip. Every film after that is narrated in it.
+02 · SCRIPT
+
+#### Paste a script
+Paste or attach it, any length. The pictures are planned from the words themselves.
+03 · RUN
+
+#### Press Run
+Narration, footage and the render follow one another, with nothing for you to watch over.
+04 · UPLOAD
+
+#### Upload it
+The film, its subtitles and its upload text are ready for YouTube.
+Requirements
+
+### What you need
+Hardware you own and a free footage key.
+Computer
+Windows 10 or 11 and an NVIDIA graphics card with 8 GB of memory or more. It reads your card and sets itself up to fit it – nothing to choose. How much of the card each step used, as we measured it: Measured on real hardware.
+Download and install
+The download is a zip. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs – about 25 GB on the drive, plus about 55 GB free while a film renders – and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. A Microsoft Store version is coming: from there it installs with one click.
+Footage
+One free footage key, from Pexels or Pixabay – either one is enough. A Pixabay key is shown as soon as you sign in to a free account.
+Voice
+Clean speech in the voice you want – yours, or one you have the rights to.
+Internet
+For the install, for fetching clips and for a short check of your plan when you press Run. The narration and the render never leave your machine.
+Latest version
+Episode Factory 3.8.5, 10 December 2026. Updates arrive inside the app; your work and settings are kept.
+One plan
+
+### Price
+One plan with everything in it.
+
+#### Episode Factory — unlimited
+Monthly £18.99 a month, tax included
+Yearly £149 a year, tax included – equal to £12.42 a month
+Already using it? Subscribe from inside the app – Setup, “Your plan”. Your films and settings are kept.
+- Unlimited films, every part of the program included
+- Every update included
+- One machine at a time
+- Support by email
+Prices in GBP. Checkout and billing are handled by Stripe, our merchant of record. Nothing is typed to activate the program. Episode Factory is a separate subscription from our other apps. Every app's plans side by side.
+Good to know
+
+### Questions
+Something else? Write to support@local-factories.com.
+
+#### How does the free trial work?
+Download it free on your Windows PC and install it as What you need shows. You agree to the terms once, on the install's first screen, and the 7 days start the first time the program opens – the whole program, unlimited. When they end, subscribe from inside it for £18.99 a month or £149 a year, tax included – nothing is reinstalled, and your films and settings are kept. If you don't subscribe, nothing is ever charged.
+
+#### May I publish the footage?
+Yes: the clips come from the libraries of the key you add, under their own licences, which allow use in published videos. Put a footage credit in your description, and read their terms before you publish for money: they are the libraries' terms, not ours.
+
+#### Can I cancel?
+Any time, at local-factories.com/manage – no notice needed. Your plan runs to the end of the time you have paid for; your films and settings stay yours.
+
+#### Is there a refund?
+Not for a change of mind or for time you did not use – that is what the free week is for. After each yearly renewal you have a new 14 days to cancel and be refunded for the time you did not use. If the program is faulty or not as described, write to us: we put it right or refund you. If the install does not finish on a computer that meets the needs above, write to us and we get it running with you.
+
+#### Can I move it to a new computer?
+Yes. Open the program on the new computer and choose “Move your plan here”: type the email you paid with, then the 6-digit code that arrives. You can also see your plan and unlink a computer on My plan.
+Also from Local Factories
+
+### The other factories
+Each app is its own plan, made the same way: on your own device, free to try first.
+For narrators, audiobooks and dubbing
+
+#### Voice Factory
+Any text in. A checked narration out.
+£8.99 a month £69 a year 7 days free, no card. Tax included, unlimited.
+For small shops
+
+#### Promo Factory
+Your photos or your website in. A video ad out.
+Free to make ads. Pro: £4.99 a month or £29.99 a year, tax included – 7 days free.
+For shops, creators and families
+
+#### Photo Factory
+A few words in. Every picture out.
+Free to try – 7 days, no card. Buying opens soon: £4.99 a month or £29.99 a year, tax included.
+
+### See it on your own script.
+Free for 7 days, no card. Then £18.99 a month or £149 a year, tax included, unlimited.
+
+---
+
+# Voice Factory — any text in, a checked narration out
+
+Address: https://local-factories.com/voice-factory
+
+For narrators, audiobooks and dubbing
+
+## Any text in.
+A checked narration out.
+Voice Factory turns any text into a checked narration with subtitles, and dubs videos into another language in the speakers' own voices, on your own Windows PC.
+- No per-character bills
+- Every sentence listened to
+- A voice changer and music too
+It downloads straight away – no email, no payment card. After the 7 days it is £8.99 a month or £69 a year, tax included, unlimited.
+The demo, one minute.
+Hear it: the first 76 seconds of a real narration Voice Factory made – a sleep documentary of 1 hour 51 minutes, nothing edited by hand.
+Needs: a Windows PC with an NVIDIA card, 8 GB or more – details below. It does not run on a Mac. Not sure? Open Task Manager → Performance → GPU and read “Dedicated GPU memory”.
+10–15 s of a voice, given once, reads everything
+5 languages: English, Spanish, Arabic, Chinese and Japanese
+Any length a sentence, a script, a whole book
+WAV · MP3 with SRT and VTT subtitles
+Checked, not hoped
+
+### What it does
+Most voice tools speak and hope. Voice Factory listens back to every sentence and fixes it before you hear it.
+
+#### Word by word
+Each part is compared with your text word by word. A missing or wrong word is recorded again; a stumble or a long gap is cut.
+
+#### Change one line, redo one line
+Edit a sentence and only that part is recorded and checked again. Everything else keeps its checked take.
+
+#### Subtitles in your own words
+Every narration comes with subtitles timed to the voice, in the words of your script.
+
+#### The same check in every language
+Each language is listened to and repaired the same way, with numbers read out properly.
+
+#### Voice changer
+The same words, another voice: every line of a recording or a video said again in a voice of yours – one for each speaker if you like.
+
+#### Make music
+A song from your words, in any style, sung by a woman, a man, a child or a choir. Every take is heard before you get it.
+See it
+
+### More tools in the same studio
+Every picture below is Voice Factory's own window, after a real run.
+
+#### Dub a video – in the same voices
+Drop a video. Every line is heard, translated and said again in the voice of the person who said it, at the moment they said it, over the same music. A recording with no video works too.
+- Every line checked
+- Correct one line, only it is made again
+- MP4 · MP3 · WAV · SRT
+
+#### Speech to text – and who said it
+Interviews, podcasts, lectures: any length, in more than thirty languages. Each line marked with who said it, ready as text, subtitles, Word or PDF – or written in another language.
+- Text
+- SRT
+- VTT
+- Word
+- PDF
+- Who is speaking
+
+#### Clean audio – the voice alone
+Music, noise and the room taken out of any recording or video. The voice comes out on its own, the background too, and a video gets its picture back with the clean voice.
+- The voice
+- The background
+- Clean video
+Four steps
+
+### How it works
+One studio window. Every step runs on your machine.
+01 · TEXT
+
+#### Paste it or open a file
+Paste text, or drop a file:.txt,.docx,.pdf,.epub and more – or subtitles to voice again.
+02 · VOICE
+
+#### Your voice
+Record a short clip in the studio, or choose one.
+03 · MAKE
+
+#### Press Make
+Every part is recorded and checked, then joined and levelled into one narration.
+04 · FILES
+
+#### Ready to use
+For a video, a podcast, a book or a course.
+Requirements
+
+### What you need
+Hardware you own.
+Computer
+Windows 10 or 11 and an NVIDIA graphics card with 8 GB of memory or more. Making music needs a PC with 16 GB of memory (RAM) or more. It reads your card and sets itself up to fit it – nothing to choose. How much of the card each step used, as we measured it: Measured on real hardware.
+Download and install
+The download is a zip. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs – about 18 GB on the drive – and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. A Microsoft Store version is coming: from there it installs with one click. Already have Episode Factory? Voice Factory downloads much less. Making music downloads its own part the first time you make a song – the studio says how much for your PC first.
+Internet
+For the install and to check your plan. Your text, your voice and your files never leave your machine.
+Latest version
+Voice Factory 1.6.8, 10 December 2026. Updates arrive inside the app; your work and settings are kept.
+One plan
+
+### Price
+One plan with everything in it. No character counts, no tiers.
+
+#### Voice Factory — unlimited
+Monthly £8.99 a month, tax included
+Yearly £69 a year, tax included – equal to £5.75 a month
+Already using it? Subscribe from inside the app – Setup, “Your plan”. Your projects and settings are kept.
+- Unlimited narration
+- Every tool in the studio included
+- Every update included
+- One machine at a time
+- Support by email
+Prices in GBP. Checkout and billing are handled by Stripe, our merchant of record. Nothing is typed to activate the program. Voice Factory is a separate subscription from our other apps. Every app's plans side by side.
+Good to know
+
+### Questions
+Something else? Write to support@local-factories.com.
+
+#### How does the free trial work?
+Download it free on your Windows PC and install it as What you need shows. You agree to the terms once, on the install's first screen, and the 7 days start the first time the studio opens – the whole studio, unlimited. When they end, the studio shows a Subscribe button; after paying it unlocks by itself.
+
+#### Whose voice can I use?
+Your own, or a voice you have the speaker's permission to use. The studio asks you to confirm this each time you add a voice, and before a video is dubbed in its speakers' own voices. Never use a voice to pretend to be someone.
+
+#### I already have Episode Factory. Do I need Voice Factory?
+Episode Factory makes finished films: narration, footage and render. Voice Factory is the narration on its own – for audiobooks, podcasts, courses or videos you edit yourself – plus dubbing, speech to text and music. They are separate plans.
+
+#### Can I cancel?
+Any time, at local-factories.com/manage or from the link in your receipt. Your projects stay on your PC.
+
+#### Is there a refund?
+Not for a change of mind or for time you did not use – that is what the free week is for. After each yearly renewal you have a new 14 days to cancel and be refunded for the time you did not use. If the studio is faulty or not as described, write to us: we put it right or refund you. If the install does not finish on a computer that meets the needs above, write to us and we get it running with you.
+
+#### Can I move it to a new computer?
+Yes. Open the studio on the new computer and choose “Move your plan here”: type the email you paid with, then the 6-digit code that arrives. You can also see your plan and unlink a computer on My plan.
+Also from Local Factories
+
+### The other factories
+Each app is its own plan, made the same way: on your own device, free to try first.
+For faceless YouTube channels
+
+#### Episode Factory
+A written script in. A narrated 4K film out.
+£18.99 a month £149 a year 7 days free, no card. Tax included, unlimited.
+For small shops
+
+#### Promo Factory
+Your photos or your website in. A video ad out.
+Free to make ads. Pro: £4.99 a month or £29.99 a year, tax included – 7 days free.
+For shops, creators and families
+
+#### Photo Factory
+A few words in. Every picture out.
+Free to try – 7 days, no card. Buying opens soon: £4.99 a month or £29.99 a year, tax included.
+
+### Hear it read your own text.
+Free for 7 days, no card. Then £8.99 a month or £69 a year, tax included, unlimited.
+
+---
+
+# Photo Factory — the same characters in every picture
+
+Address: https://local-factories.com/photo-factory
+
+For shops, creators and families
+
+## Same characters. Same places.
+Every picture.
+Photo Factory makes pictures from a few words or a whole story with the same characters in every picture, plus product photos and edits to your own photos, on your own Windows PC.
+- No new face in every picture
+- Products, thumbnails and family photos
+- No credits, no queue, no limit
+It downloads straight away – no email, no payment card. Buying opens soon: £4.99 a month or £29.99 a year, tax included.
+The demo: every picture tool in two and a half minutes – every picture in it made with Photo Factory.
+Needs: a Windows PC with an NVIDIA RTX card (20 series or newer), 4 GB or more – details below. It does not run on a Mac. Not sure? Open Task Manager → Performance → GPU and read “Dedicated GPU memory”.
+1 press a whole story, one picture for every paragraph
+6 scenes from one photo of a product
+8 looks to choose from
+480p–2K every picture, the size you choose
+Fixed, by itself
+
+### What it does
+Photo Factory plans the whole set before it paints a single picture.
+
+#### Your characters stay the same
+Paste a story and every character is made first – face, hair, clothes – then kept the same in every picture.
+
+#### Background lock
+Every place in your story is found and painted once. Each scene set there is the same place, seen from a new angle.
+
+#### Words spelled right
+The story's words go on the pictures in boxes and speech bubbles – letter for letter, in any language, Arabic too.
+
+#### Old family photos, restored
+Bring back a faded or damaged family photo. Your original never changes.
+
+#### Unlimited, no credits
+A hundred pictures cost the same as one – there is no daily allowance.
+
+#### Your pictures stay with you
+Your words, photos and characters never leave your PC. Every set is kept in its own folder.
+See it
+
+### Every picture a shop, a creator or a family needs
+In one window, in one plan. Every picture below was made with Photo Factory.
+
+#### A whole story
+Paste a story: the same Mila, the same grandfather, the same harbour from the first picture to the last.
+- Story
+- Same characters
+- Words on pictures
+
+#### Your character, anywhere
+Make a character once – from words, or from a photo you have the right to use – then just write the name. A prompts file makes a whole set in one go, every place locked.
+- Characters
+- Prompts file
+- Background lock
+
+#### Product photos without a studio
+Studio white, at home, outdoors, luxury dark, flat lay, in a hand – the product kept exactly as it is in every scene.
+- For shops
+- From one photo
+
+#### Edit your own photos
+Remove a person or a thing, replace a part, change it with a few words, expand it, give it a new background or cut it out – kept at its own size. Use only photos you have the right to use, and never to pretend to be someone.
+- Remove
+- Replace
+- Enhance
+- Expand
+- New background
+- Cut out
+Four steps
+
+### How it works
+One window. Every step runs on your machine.
+01 · WORDS
+
+#### A few words or a story
+Type an idea, paste a whole story, or drop in a prompts file – fifty lines, fifty pictures.
+02 · LOOK
+
+#### Choose a look
+Photo, cinematic, 3D, anime, watercolour, portrait, oil or storybook.
+03 · MAKE
+
+#### Press Make
+The characters come first, then every scene, each place kept the same.
+04 · PICTURES
+
+#### Keep, change or edit
+Change any picture with a few words, or edit it.
+Requirements
+
+### What you need
+Hardware you own.
+Computer
+Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more; it works best with 16 GB of memory (RAM) or more. It reads your card and sets itself up to fit it – nothing to choose.
+Download and install
+The download is a zip of about 6 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs – about 30 to 40 GB on the drive – and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. A Microsoft Store version is coming: from there it installs with one click.
+Internet
+For the install and to check your plan.
+Latest version
+Photo Factory 1.0.4, 10 December 2026. Updates arrive inside the app; your work and settings are kept.
+One plan
+
+### Price
+One plan with everything in it.
+
+#### Photo Factory — unlimited
+£4.99 a month £29.99 a year
+Buying opens soon. Until then Photo Factory is free to try for 7 days, and nothing is ever charged. News of every app comes first on our YouTube channel – no email needed.
+Already using it? The app tells you the day buying opens – your pictures and settings are kept.
+- Unlimited pictures, every tool included
+- Every update included
+- One machine at a time
+- Support by email
+Prices in GBP, tax included. Photo Factory will be a separate subscription from our other apps. Every app's plans side by side.
+Good to know
+
+### Questions
+Something else? Write to support@local-factories.com.
+
+#### How does the free trial work?
+Download it free on your Windows PC and install it as What you need shows. You agree to the terms once, on the install's first screen, and the 7 days start the first time Photo Factory opens – the whole app, unlimited.
+
+#### Can I use the pictures in my videos and products?
+Yes. The pictures are yours to use under the picture model's licence, which Photo Factory shows you before it is downloaded – it allows commercial use while your business earns under US$5 million a year. Where the law asks, say that a picture was made with AI.
+
+#### Which languages does the app speak?
+English, Arabic, Spanish, French, Portuguese, Chinese and Hindi.
+Also from Local Factories
+
+### The other factories
+Each app is its own plan, made the same way: on your own device, free to try first.
+For faceless YouTube channels
+
+#### Episode Factory
+A written script in. A narrated 4K film out.
+£18.99 a month £149 a year 7 days free, no card. Tax included, unlimited.
+For narrators, audiobooks and dubbing
+
+#### Voice Factory
+Any text in. A checked narration out.
+£8.99 a month £69 a year 7 days free, no card. Tax included, unlimited.
+For small shops
+
+#### Promo Factory
+Your photos or your website in. A video ad out.
+Free to make ads. Pro: £4.99 a month or £29.99 a year, tax included – 7 days free.
+
+### Make your whole story tonight.
+
+---
+
+# Which app for which job — Local Factories
+
+Address: https://local-factories.com/which-app
+
+Choosing
+
+## Which app for which job
+Each app does one kind of work, start to finish. Find your job below.
+You want · The app · You give it · You get
+A long narrated film for a YouTube channel · Episode Factory · A script, a short clip of a voice and a free footage key · A finished 4K film with subtitles, chapters and the upload text
+A narration or an audiobook · Voice Factory · Your text or a book file, and a short clip of a voice · A checked narration with subtitles
+A video in another language, in the same voices · Voice Factory · The video, or a recording · The video dubbed line by line, over the same music
+An interview or a podcast written out · Voice Factory · The recording · The text, each line marked with who said it – as subtitles, Word or PDF
+A voice without the music and the noise · Voice Factory · A recording or a video · The voice alone, and the background
+A song from your words · Voice Factory · Your words and a few sentences about the music · Takes to choose from
+Pictures for a story, with the same characters · Photo Factory · A few words or the whole story · One picture for every paragraph, the same faces and places in each
+Product photos without a studio · Photo Factory · One photo of the product · Six scenes, the product kept as it is
+An old family photo restored · Photo Factory · The photo · The same photo restored – your original never changes
+A video ad for your shop · Promo Factory · Your shop's photos, or its web address · A video ad, made in your browser
+
+### A finished film, or only its narration?
+Episode Factory makes the whole film: narration, footage and render. Voice Factory makes the narration on its own – for a film you edit yourself, a podcast, a book or a course – plus dubbing, speech to text and music. They are separate plans.
+
+### What each one needs
+Episode Factory and Voice Factory: Windows 10 or 11 and an NVIDIA graphics card with 8 GB of memory or more. Photo Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more. In Voice Factory, making music needs a PC with 16 GB of memory (RAM) or more. Promo Factory runs in Chrome or Edge on an Android phone or on any computer. What each app needs, in full.
+
+### Not sure?
+Write to support@local-factories.com: tell us what you want to make, and we tell you which app does it – or that none of them does.
+
+---
+
+# Local apps vs cloud tools — Local Factories
+
+Address: https://local-factories.com/local-vs-cloud
+
+Choosing
+
+## Local apps vs cloud tools
+Our Windows apps do their work on your own computer; many tools of this kind do it on their own servers, in the cloud. Neither suits everyone. Here is what changes, plainly.
+
+### What changes when the work runs on your own PC
+- One price, no usage meter. You pay for the software, not for AI usage. Many cloud tools charge for use instead – by the minute, the character, the picture or in credits.
+- Your files stay at home. Your scripts, voices, photos and finished work stay on your computer. What does go online – to install, to check your plan, and in Episode Factory to fetch footage – is on our Privacy page.
+- It needs an NVIDIA graphics card. The work runs on your own card: Windows 10 or 11 and an NVIDIA card with 4 GB or 8 GB of memory or more, depending on the app (what each app needs). A cloud tool runs on almost any laptop or phone.
+- The first setup is a big download. Before the first use, the install fetches what the app needs for your card – about 18 to 40 GB on the drive, depending on the app and the card. A cloud tool has nothing to install.
+- How long a job takes depends on your card. A cloud tool's time depends on its servers and its queue; ours on the graphics card you have.
+
+### When a cloud tool may suit you better
+- You have no NVIDIA graphics card, or you work on a Mac.
+- You make something only now and then, and a few credits cost less than a plan.
+- You need to work on the same project from several computers, or with a team.
+
+### When a local app may suit you better
+- You make long work often: a channel, a series, a book.
+- You want one known price each month or each year, whatever you make.
+- Your scripts, voices or photos should stay on your own computer.
+
+### Promo Factory: in between
+Promo Factory works in Chrome or Edge on an Android phone or on any computer: nothing to install and no graphics card needed. Even so, your photos, your voice and the ads you make stay on your phone or computer. It fetches only the music you choose, the part that writes captions (once, the first time you add captions) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether this device's free Pro week was used, with a scrambled code of the device – never your photos, voice or ads.
+Every app can be tried free first: which app for which job · prices.
+
+---
+
+# Pricing — Local Factories
+
+Address: https://local-factories.com/pricing
+
+Pricing
+
+## One plan for each app.
+Nothing metered.
+Every price includes tax. Try each app free first, then subscribe from inside the app when you want to keep going (Photo Factory: once buying opens – the app tells you the day).
+
+### Episode Factory
+A written script in. A narrated 4K film out.
+Monthly £18.99 a month, tax included
+Yearly £149 a year, tax included – equal to £12.42 a month
+- Windows 10 or 11 and an NVIDIA graphics card with 8 GB of memory or more.
+
+### Voice Factory
+Any text in. A checked narration out.
+Monthly £8.99 a month, tax included
+Yearly £69 a year, tax included – equal to £5.75 a month
+- Windows 10 or 11 and an NVIDIA graphics card with 8 GB of memory or more.
+
+### Promo Factory Pro
+Your photos or your website in. A video ad out.
+Making ads Free for everyone
+Pro, monthly £4.99 a month, tax included
+Pro, yearly £29.99 a year, tax included – equal to £2.50 a month
+- Pro can be tried free for 7 days, once per device and per person, with no payment card.
+- Lower-income countries: £1.99 a month or £11.99 a year in countries the World Bank does not class as high income.
+- Chrome or Edge on an Android phone or on any computer.
+
+### Photo Factory
+A few words in. Every picture out.
+Monthly £4.99 a month, tax included
+Yearly £29.99 a year, tax included – equal to £2.50 a month
+- Buying opens soon – these will be its prices. Nothing can be bought yet.
+- Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 4 GB of memory or more.
+
+#### Free first, then unlimited
+Episode Factory, Voice Factory and Photo Factory are free for 7 days first, with no email and no payment card. Then each is unlimited – nothing counted per film, word or picture – on one computer at a time, which you can move to a new one.
+
+#### Monthly or yearly
+A monthly plan renews each month, a yearly plan each year, until you cancel. We email you before each yearly renewal.
+
+#### Cancel any time
+At local-factories.com/manage, no notice needed. Your plan runs to the end of the time you have paid for.
+
+#### Refunds
+No refunds for a change of mind – the free trial is for that. After each yearly renewal you have a new 14 days to cancel and be refunded for the time you did not use. A faulty app is put right or refunded. Terms and refunds.
+Prices in GBP. Checkout and billing are handled by Stripe, our merchant of record. See your plan on My plan.
+
+---
+
+# Help and install — Local Factories
+
+Address: https://local-factories.com/help
+
+Help
+
+## Help and install
+Everything you need to get an app running, and what to do if something does not work. A person reads every message to support@local-factories.com, and a first answer arrives straight away.
+
+### Install a Windows app
+Today a Windows app comes as a zip: you unpack it, then start its install. Four steps.
+- Download it free on your Windows PC, from the app's page: no email, no payment card. On a phone, the button sends the page to your PC.
+- Extract All. Right-click the zip and choose Extract All… – into somewhere short such as D:\EpisodeFactory. Double-clicking INSTALL.bat inside the zip does not work.
+- Double-click INSTALL.bat in the folder it makes. Its first screen says how much room it needs for your PC and asks you to agree to the terms – once. Then it fetches what your card needs.
+- Open the app. The 7 free days start by themselves the first time it opens. Nothing to type.
+If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. Windows shows it for a new app it does not know yet: ours come from a small maker and are not in the Microsoft Store yet.
+Episode Factory, Voice Factory and Photo Factory are coming to the Microsoft Store: from there each installs with one click, with no zip to unpack and no blue box. The first start still fetches what your card needs.
+
+### Will it run on my PC?
+Open Task Manager → Performance → GPU and read “Dedicated GPU memory”. That number is your graphics card's memory.
+App · System · Graphics card · Download · Room on the drive · Latest version
+Episode Factory · Windows 10 or 11 · NVIDIA, 8 GB or more · – · About 25 GB, plus about 55 GB free while a film renders · 3.8.5 · 10 December 2026
+Voice Factory · Windows 10 or 11 · NVIDIA, 8 GB or more · – · About 18 GB · 1.6.8 · 10 December 2026
+Photo Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 4 GB or more · A zip of about 6 MB · About 30 to 40 GB · 1.0.4 · 10 December 2026
+Promo Factory · Chrome or Edge on an Android phone or on any computer. Nothing to install.
+The Windows apps do not run on a Mac. Voice Factory: making music needs a PC with 16 GB of memory (RAM) or more.
+
+### Measured on real hardware
+How much graphics-card memory each step of Episode Factory and Voice Factory used, measured on our own 24 GB card against the room a smaller card leaves – and what is not measured yet: Measured on real hardware. Results on other PCs differ.
+
+### Updates
+Every update is included. Updates arrive inside the app: open it and it offers the newer version. Your work and your settings are kept.
+
+### Your plan
+- Subscribe from inside the app when the free days end (Photo Factory: once buying opens – the app tells you the day) – it unlocks by itself after paying.
+- See your plan and the computer it runs on at My plan, with a code sent to the email you paid with.
+- Move to a new computer: open the app there and choose “Move your plan here”.
+- Change your card or cancel at local-factories.com/manage.
+
+### Something not working?
+Make sure your computer has what the app needs (above) and the app is on its newest version, then try once more. Still stuck? Write to support@local-factories.com – tell us which app and what you saw, and we get it running with you.
+
+---
+
+# Measured on real hardware — Local Factories
+
+Address: https://local-factories.com/measured
+
+Help
+
+## Measured on real hardware
+How much graphics-card memory each step of Episode Factory and Voice Factory used when we measured it – and what is not measured yet.
+
+### How these were measured
+- Each figure is the most graphics-card memory one step of an app used: its own use of the card, read while it ran on our own laptop's 24 GB NVIDIA graphics card.
+- Beside it is the room a smaller card leaves for an app: 7,400 MiB on an 8 GB card and 11,400 MiB on a 12 GB card. So each figure is measured on our 24 GB card against the room a smaller card leaves – not tested on a real card of that size.
+- Each step was measured on its own: no card size is measured whole yet.
+- Results on other PCs differ: another card, its driver and the programs open beside the app all play a part.
+
+### Episode Factory
+Episode Factory needs an NVIDIA graphics card with 8 GB of memory or more, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 3.8.5).
+Step · Card sizes · Card memory used, at most · Measured
+Planning and checking the footage, all on the card · 8 GB, 12 GB, 16 GB and above · 6,921 MiB of the 7,400 MiB an 8 GB card leaves · 9 Dec 2026
+Narration in its smaller version, with its word check beside it · 8 GB · 5,912 MiB of the 7,400 MiB an 8 GB card leaves · 9 Dec 2026
+Narration, then its word check – never both on the card at once · 8 and 12 GB, in a PC with less than 16 GB of memory · 6,819 MiB of the 7,400 MiB an 8 GB card leaves · 9 Dec 2026
+Narration loaded part by part, its word check and footage checking, all at once · 12 GB, in a PC with 32 GB of memory · 9,989 MiB of the 11,400 MiB a 12 GB card leaves · 9 Dec 2026
+Narration, loaded part by part, with its word check beside it · 12 GB, in a PC with 16 GB of memory · 3,074 MiB of the 11,400 MiB a 12 GB card leaves · 9 Dec 2026
+The word check and footage checking together, the narration closed · 16 to 20 GB · 9,989 MiB of the 11,400 MiB a 12 GB card leaves Measured within a 12 GB card's room – 16 to 20 GB cards have more. · 9 Dec 2026
+Not measured yet on these card sizes:
+- Narration on RTX 20 and GTX 16 series cards
+- Putting the film together (the render)
+- Narration and footage checking at the same time (16 GB and above)
+- One whole film from start to finish with the settings for 8 to 20 GB cards
+
+#### One real film – not a card test
+A 1 h 54 min 19 s film in 4K took 3 h 07 min: one film, first run, press to finished 4K file – 30 Sep 2026, version 3.4.0, on our own laptop with a 24 GB NVIDIA card. It is one run, not a speed figure for other films or other PCs. Watch the video of that run.
+
+### Voice Factory
+Voice Factory needs an NVIDIA graphics card with 8 GB of memory or more, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.6.8).
+Step · Card sizes · Card memory used, at most · Measured
+Narration – Text to audio, Audio to audio and a dub's voice – loaded part by part, with its word check beside it · 8 GB · 3,086 MiB of the 7,400 MiB an 8 GB card leaves · 9 Dec 2026
+Narration – Text to audio, Audio to audio – then its word check, never both on the card at once · 8 GB, in a PC with less than 16 GB of memory · 6,819 MiB of the 7,400 MiB an 8 GB card leaves Measured in Episode Factory, which runs this same step. · 9 Dec 2026
+Audio to text, and a dub's listening step · 8, 12, 16 and 20 GB · 2,465 MiB of the 7,400 MiB an 8 GB card leaves · 9 Dec 2026
+Clean audio, and a dub's step that lifts the voices off the music · 8, 12, 16 and 20 GB · 1,035 MiB of the 7,400 MiB an 8 GB card leaves · 9 Dec 2026
+Translation, and a dub's translating step · 8, 12, 16 and 20 GB · 1,355 MiB of the 7,400 MiB an 8 GB card leaves · 9 Dec 2026
+A dub's step that finds the songs · 8, 12, 16 and 20 GB · 751 MiB of the 7,400 MiB an 8 GB card leaves · 9 Dec 2026
+Audio to text with speakers, and a dub's step that finds who speaks · 8, 12, 16 and 20 GB · 4,897 MiB of the 7,400 MiB an 8 GB card leaves · 9 Dec 2026
+Design a voice · 8, 12, 16 and 20 GB · 4,846 MiB of the 7,400 MiB an 8 GB card leaves · 29 Nov 2026
+Narration – Text to audio, Audio to audio and a dub's voice – with its word check beside it · 12, 16 and 20 GB · 9,470 MiB of the 11,400 MiB a 12 GB card leaves Measured in Episode Factory, which runs this same step. · 9 Dec 2026
+Not measured yet on these card sizes:
+- Narration on RTX 20 and GTX 16 series cards
+- Audio to text in English
+- A dub's editing step
+- A dub's step that finds who says each line by the lips
+- Make music
+- Re-singing a song in another voice
+- Another tool used while the narration stays loaded (12, 16 and 20 GB)
+- One whole dub from start to finish with the settings for 8 GB and larger cards
+
+### Photo Factory
+Nothing to show yet: no step of the Photo Factory you can download has been measured in a way that counts here.
+Not sure about your own PC? What each app needs, or write to support@local-factories.com.
+
+---
+
+# About Local Factories
+
+Address: https://local-factories.com/about
+
+Company
+
+## About Local Factories
+Local Factories makes apps that do a studio's work on your own device. Episode Factory turns a written script into a finished, narrated long-form 4K film for your YouTube channel, with footage matched to the words, on your own Windows PC. Voice Factory turns any text into a checked narration with subtitles, and dubs videos into another language in the speakers' own voices, on your own Windows PC. Promo Factory turns your shop's photos or website into a video ad, made in the browser on your phone or computer. Photo Factory makes pictures from a few words or a whole story with the same characters in every picture, plus product photos and edits to your own photos, on your own Windows PC.
+
+### Who we are
+Local Factories is an independent software maker in the United Kingdom. Every app is designed, built and tested
+here. A person reads every message to support@local-factories.com,
+and a first answer arrives straight away.
+
+### One promise, every app
+- On your own device. The work runs on your own PC, phone or computer. Your scripts, voices,
+photos and files stay with you.
+- Nothing metered. Nothing per minute, per word or per picture. One plan for each app,
+monthly or yearly, unlimited.
+- Free to try first. Episode Factory, Voice Factory and Photo Factory are free for 7 days, with no email and no payment card. Making ads in Promo Factory is free, and Pro can be tried free for 7 days with no payment card.
+- Your work stays yours. What you make is yours to publish, and we keep almost nothing about
+you.
+
+### See the work
+Films made with our apps are on our YouTube channel:
+YouTube – Local Factories.
+
+### Payments
+Payments are taken by Stripe, our merchant of record: Stripe runs the checkout, sends the
+receipts and handles the VAT. You can see, change or cancel a subscription at any time at
+local-factories.com/manage.
+
+### Contact
+Buying, help and every other question:
+support@local-factories.com. See also our
+terms and refunds and our privacy notice.
+
+---
+
+# Privacy — Local Factories
+
+Address: https://local-factories.com/privacy
+
+Company
+
+## Privacy
+Last updated 14 December 2026
+We keep almost nothing about you. Our apps do their work on your own device: your scripts, voices,
+photos, recordings and finished work stay with you and never come to us.
+For the work itself, Episode Factory searches the footage libraries with a few words from your script (never the
+script). Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer. It fetches only the music you choose, the part that writes captions (once, the first time you add captions) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether this device's free Pro week was used, with a scrambled code of the device – never your photos, voice or ads. Your shop's page is read for you and handed straight back – we keep nothing of it.
+
+### What we keep, and why
+- If you only try our apps – nothing with your name or email in it: only a scrambled code
+made from your computer or device, which cannot be turned back into anything about you, so each free week is given
+once.
+- If you subscribe – the email you paid with and your plan's details, so your plan works
+and your payment is right.
+- When you agree to our terms – which version you agreed to and when. It is kept with your
+free trial or your plan, and removed with it.
+- When you start a paid plan – that you asked for it to start at once, and when; its
+price and whether it is monthly or yearly; and which emails about your plan we sent you (what you bought,
+reminders that it is running, that it has ended) and on which day. It is kept with your plan and removed with
+it.
+- When you ask for a 6-digit code – on My plan or with Move your plan here: the code, kept
+scrambled, only until it is used or runs out.
+- To stop misuse – counts of the requests that come from each internet address, kept only
+as a scrambled code that cannot be turned back into the address.
+- If you write to us – your message, so we can answer you. An automatic assistant sends a
+first answer straight away, and a person reads every message.
+That is all. It is used only to make sure payments are correct, to keep your plan working and to
+stop misuse. It is never used for research, advertising or profiling, and never sold or given to
+anyone.
+
+### Payments
+Payments are taken by Stripe, our merchant of record. Your card details go to Stripe and never
+reach us. Change your card or cancel any time at local-factories.com/manage.
+
+### How long we keep it
+- Your plan's details: while it runs. 180 days after it ends, your email and details are removed by
+themselves.
+- The amounts you paid: six years, because the law asks us to keep our accounts.
+- The scrambled code that keeps a free trial fair: two years, then it is forgotten.
+- A 6-digit code: 15 minutes at most. A visit to My plan: 30 minutes.
+- The counts of requests from an internet address: forgotten by themselves within a day; the count of free
+weeks started from one address, after 40 days.
+- Your messages to us: the automatic assistant keeps nothing of a question once it has answered it. The email
+itself stays in our mailbox only while we need it to help you.
+- A problem you report: your own words and your email address are kept with it, only so we can fix it and tell
+you when it is fixed. They are removed by themselves 14 days after that, or after
+90 days if the problem is still open.
+
+### Your plan and your email
+When you use My plan or Move your plan here, the email you type is used only
+to send you a 6-digit code. If no plan was paid for with that email, the email says so instead (once a week at
+most).
+
+### This website
+The site sets no cookies. We count visits without cookies and without knowing who you are. The demo video loads
+from YouTube only when you press play.
+
+### Your information
+Would you like to see what we hold about you, change it, have it removed or have a copy of it? Would you like us to
+use it less, or not at all? Just write to support@local-factories.com
+– we are always happy to help.
+Why we may use it: to give you what you paid for (our agreement with you); to keep free trials fair
+and stop misuse (our legitimate interest in a fair service for everyone); and to keep our accounts (the law). You may
+object to the second at any time. Local Factories is an independent software maker in the United Kingdom. A few
+trusted services help us – for payments, hosting, sending our emails, writing that first answer to a message
+and counting visits – and use your details only for that job; some are outside the UK, and are covered by the UK's own data-protection rules for such
+transfers (adequacy regulations or the UK's approved transfer agreement – ask us for a copy). If you are ever
+unhappy with how your information is looked after, the UK's Information Commissioner's Office is there for you too:
+ico.org.uk.
+
+---
+
+# Terms and refunds — Local Factories
+
+Address: https://local-factories.com/terms
+
+Company
+
+## Terms and refunds
+Last updated 7 December 2026
+The short version: try every app free first, pay monthly if you keep it, and cancel any time. We do
+not refund a change of mind or time you did not use – the free trial is there so you know before you pay. If
+something is faulty, we put it right or refund you.
+
+### Agreeing to these terms
+Every app shows these points before you start and asks you to agree. If the terms change in a way that matters, the
+app asks again. These are the terms of 7 December 2026.
+
+### The free trial
+- Episode Factory and Voice Factory: 7 days free, with no payment card and no email. The days
+start by themselves the first time you open the program on your PC. When they end, the program tells you, and you
+can subscribe from inside it.
+- Ad Factory: making ads is free. Pro can be tried free for 7 days, once per device and per person, with no payment card. To keep Pro after the 7 days, add a card from the email you get when they start; without one, Pro simply stops and nothing is charged.
+
+### Prices and billing
+- Episode Factory: £18.99 a month or £149 a year. Voice Factory: £8.99 a month or £69 a year. Promo Factory Pro: £4.99 a month or £29.99 a year, or £1.99 a month or £11.99 a year in countries the World Bank does not class as high income. Every price is what you pay: any VAT or sales tax is already included.
+- Each plan is unlimited: nothing is counted per film, per minute or per character.
+- Payments are taken by Stripe, our merchant of record. Stripe runs the checkout, sends the
+receipt and handles the tax.
+- A plan renews every month until you cancel it. A price never changes during a period you have paid for; we
+tell you at least 30 days before a renewal at which a new price would start.
+
+### Starting straight away
+You normally have 14 days to cancel something bought online. A paid plan starts the moment you subscribe, at
+your request: by subscribing you ask for it to start at once and accept that this 14-day right ends when it
+starts. Where the law does not let that right end, you keep it, and if you cancel in that time you pay only for
+the days you had.
+
+### Cancelling
+Cancel any time at local-factories.com/manage – no notice, no reason needed. Nothing
+more is charged. The plan runs to the end of the period you have already paid for, then it ends. Your films,
+narrations, ads and settings stay yours.
+
+### Refunds
+No refunds for a change of mind. Because you can try each app free first, once a paid period
+has started we do not refund it if you change your mind, do not use it, or forget to cancel. Please check the
+requirements below before you subscribe.
+Your legal rights stay. None of this takes away rights the law gives you:
+- If an app is faulty, not as described or not fit for its purpose, we repair or replace it. If we cannot do
+that within a reasonable time, we refund a fair part of what you paid, up to all of it.
+- If a payment is taken by mistake, twice, or after you cancelled, we refund it.
+- If the law gives you a right to cancel that you have not given up – for example under the law of the
+country where you live – we refund you as that law requires.
+- If we stop providing an app during a period you have paid for, we refund the part you have not had.
+Write to support@local-factories.com and we answer directly.
+
+### One device at a time
+Each subscription runs on one computer (Episode Factory, Voice Factory) or one device (Ad Factory Pro) at a time.
+Setting a program up again on the same computer needs nothing – it carries on by itself. To move to a different
+computer or device, open the app there and choose Move your plan here: type the email you paid with,
+then the 6-digit code that arrives (it works for 15 minutes). A plan can move three times a month; for anything more,
+write to support@local-factories.com.
+
+### What you need
+- Episode Factory and Voice Factory: Windows 10 or 11 and an NVIDIA graphics card with 8 GB of
+memory or more. They do not run on a Mac.
+- Ad Factory: Chrome or Edge on an Android phone or on any computer.
+
+### Using the apps fairly
+- Use only your own voice, or a voice whose owner has clearly allowed it. Use only photos and material that are
+yours or that you have permission to use.
+- Do not copy a real person's voice or likeness to deceive, defame or harass anyone, and make only content that
+is lawful where you live and where you publish it.
+- Episode Factory's footage comes from Pexels and Pixabay under their own licences. Read their terms before you
+publish for money – they are the vendors' terms, not ours. Local Factories is not affiliated with them.
+- Use your plan yourself. Please do not share, resell or tamper with it or with the free trial.
+
+### What you make
+The films, narrations and ads you make are yours. You decide what to make and where to publish it; we do not see
+or check it. You are responsible for making sure it follows the law and the rules of the place you publish it. If
+someone claims against us because of something you made or published against these terms, you agree to cover the
+reasonable loss that caused us.
+
+### The apps are licensed, not sold
+While your free trial or your plan runs you may install and use the app. It remains ours, and your right to use
+it ends when your plan ends. This does not stop you doing anything the law says a licence cannot forbid.
+
+### Our responsibility to you
+What we never limit. Nothing in these terms limits our responsibility for death or injury
+caused by our carelessness, for fraud, or for your legal rights if an app is faulty or not as described.
+What we are responsible for. If we do not keep to these terms, we are responsible for loss or
+damage you suffer that was a foreseeable result of our failure – loss that was obvious would happen, or that
+you told us about before you subscribed.
+Your computer and your files. If an app damages your computer or your other files because we
+did not use reasonable care and skill, we repair the damage or pay you fair compensation. We are not responsible
+for damage you could have avoided by following our instructions, installing a free update we offered, or using a
+computer that meets the needs listed above. The apps keep your projects on your own computer: please keep your own
+copies, because we cannot restore them.
+Business use. If you use an app for a business, a trade or a paid channel, we are not
+responsible for business losses – lost profit, lost income, lost contracts or interruption of business
+– and our total responsibility in any 12 months is limited to what you paid us in those 12 months.
+Things outside our control. We are not responsible for delay or failure caused by events we
+cannot reasonably control, such as an outage of the internet or of a service an app relies on. If it lasts more
+than 14 days you may cancel and we refund the part of the period you could not use.
+
+### Ending a plan for misuse
+We may pause or end a plan if these terms are seriously broken: using a voice or material without permission,
+making unlawful content, sharing or tampering with a plan, getting around the free trial, or reversing a payment
+that is owed. We write to you first with the reason and give you 14 days to put it right. We act at once, and tell
+you straight away, only where waiting would cause harm – for example fraud or unlawful content. If we end a
+plan, nothing more is charged and we refund any part of a paid period you have not had, less the reasonable loss
+the breach caused us. If you think we got it wrong, write to us and we look again; you keep your right to go to
+court.
+
+### Changes
+To the apps. We update the apps to improve them and to keep them secure and lawful. We do not
+take a main feature away during a period you have paid for unless the law, security or a supplier's change leaves
+no choice. If a change is clearly worse for you, we tell you at least 30 days before, or as early as we can if it
+is urgent, and you may cancel and have the unused part of your period refunded.
+To these terms. We change these terms only for a change in the law, for security, for a new
+app or feature, for a change by a payment or other supplier, or to make them clearer or correct a mistake. The new
+terms are shown in the app at least 30 days before they apply and you are asked to agree. If you do not agree, you
+may cancel before they apply and have the unused part of your period refunded.
+
+### Law and courts
+These terms are governed by the law of the part of the United Kingdom where Local Factories is based. If you
+are a consumer living in another country, you also keep the protection of the laws of that country that cannot be
+signed away. You can bring a claim in the courts of the place where you live. We do not require arbitration.
+
+### Other names on our pages
+NVIDIA is a trademark of NVIDIA Corporation. Pexels and Pixabay belong to their owners. Naming them only says what
+our apps work with; it does not mean they support or endorse Local Factories.
+
+### Contact
+Any question about these terms: support@local-factories.com.
+
+---
+
+# Promo Factory
+
+Address: https://local-factories.com/promo-factory/
+
+(Its page is the app itself, in the browser.)
+
+Promo Factory turns your shop's photos or website into a video ad, made in the browser on your phone or computer. Runs in Chrome or Edge on an Android phone or on any computer. Nothing to install. Making ads is free; Promo Factory Pro is £4.99 a month or £29.99 a year, tax included, and can be tried free for 7 days with no payment card (£1.99 a month or £11.99 a year in countries the World Bank does not class as high income). Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer. It fetches only the music you choose, the part that writes captions (once, the first time you add captions) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether this device's free Pro week was used, with a scrambled code of the device – never your photos, voice or ads.

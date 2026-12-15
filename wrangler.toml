@@ -19,3 +19,6 @@ routes = [
 [assets]
 directory = "./docs"
 html_handling = "auto-trailing-slash"
+# (14 Dec 2026) an address that is not there answers 404 with docs/404.html (made by make_site_pages.py: "This page is
+# not here" and every app) - never an empty page. While docs/ has no 404.html it stays the empty 404 it was.
+not_found_handling = "404-page"
