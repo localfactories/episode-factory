@@ -45,7 +45,7 @@ Episode Factory turns a written script into a finished, narrated long-form 4K fi
 - Title, description and tags
 - No editing timeline
 - Any length, no limit
-Windows PC · NVIDIA RTX card, 6 GB VRAM or higher · 16 GB of RAM
+Needs: a Windows PC · NVIDIA RTX card (20 series or newer) · 6 GB of VRAM or higher · 16 GB of RAM
 £18.99 a month £149 a year 7 days free, no card. Tax included, unlimited.
 For narrators, audiobooks and dubbing
 
@@ -57,7 +57,7 @@ Voice Factory turns any text into a checked narration with subtitles, and dubs v
 - A voice changer
 - The voice without the noise
 - Songs from your words
-Windows PC · NVIDIA RTX card, 6 GB VRAM or higher · 16 GB of RAM
+Needs: a Windows PC · NVIDIA RTX card (20 series or newer) · 6 GB of VRAM or higher · 16 GB of RAM
 £8.99 a month £69 a year 7 days free, no card. Tax included, unlimited.
 For small shops
 
@@ -81,7 +81,7 @@ Photo Factory turns a few words, a story or an attached file into pictures with 
 - Old family photos restored
 - Product photos in six scenes
 - Animate: a photo comes alive
-Windows PC · NVIDIA RTX card, 6 GB VRAM or higher · 16 GB of RAM
+Needs: a Windows PC · NVIDIA RTX card (20 series or newer) · 6 GB of VRAM or higher · 16 GB of RAM
 £4.99 a month £29.99 a year 7 days free, no card. Tax included, unlimited.
 Questions
 
@@ -287,7 +287,7 @@ Each language is listened to and repaired the same way, with numbers read out pr
 The same words, another voice: every line of a recording or a video said again in a voice of yours – one for each speaker if you like.
 
 #### Make music
-A song from your words, in any style, sung by a woman, a man, a child or a choir. Every take is heard before you get it.
+A song from your words, in any style, sung by a woman, a man, a child or a choir. Every take is heard before you get it. Music engine: ACE Music.
 See it
 
 ### More tools in the same studio
@@ -522,7 +522,7 @@ The download is a zip of about 8 MB. Right-click the zip, choose Extract All, th
 Internet
 For the install and to check your plan.
 Latest version
-Photo Factory 1.0.6, 15 December 2026. Updates arrive inside the app; your work and settings are kept.
+Photo Factory 1.0.7, 15 December 2026. Updates arrive inside the app; your work and settings are kept.
 One plan
 
 ### Price
@@ -726,7 +726,7 @@ Open Task Manager → Performance → GPU and read “Dedicated GPU memory”. T
 App · System · Graphics card · Download · Room on the drive · Latest version
 Episode Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 20 MB · About 25 GB, plus about 55 GB free while a film renders · 3.8.6 · 15 December 2026
 Voice Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 16 MB · About 18 GB · 1.6.9 · 14 December 2026
-Photo Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 8 MB · About 45 to 55 GB · 1.0.6 · 15 December 2026
+Photo Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 8 MB · About 45 to 55 GB · 1.0.7 · 15 December 2026
 Promo Factory · Chrome or Edge on an Android phone or on any computer. Nothing to install.
 The Windows apps do not run on a Mac.
 
@@ -787,27 +787,26 @@ Voice Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB o
 Step · Card sizes · Card memory used, at most · Measured
 Narration – Text to audio, Audio to audio and a dub's voice – loaded part by part, with its word check beside it · 6 and 8 GB · 3,086 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
 Audio to text, and a dub's listening step · 6, 8, 12, 16 and 20 GB · 2,465 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
-Clean audio, and a dub's step that lifts the voices off the music · 6, 8, 12, 16 and 20 GB · 1,035 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
+Clean audio, and a dub's step that lifts the voices off the music · 6, 8, 12, 16 and 20 GB · 2,628 MiB of the 5,400 MiB a 6 GB card leaves · 15 Dec 2026
 Translation, and a dub's translating step · 6, 8, 12, 16 and 20 GB · 1,355 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
 A dub's step that finds the songs · 6, 8, 12, 16 and 20 GB · 751 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
 Audio to text with speakers, and a dub's step that finds who speaks · 6, 8, 12, 16 and 20 GB · 4,897 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
 A dub's editing step, nearly all on the card · 6 GB · 4,887 MiB of the 5,400 MiB a 6 GB card leaves Measured in Episode Factory, which runs this same step. · 9 Dec 2026
 A dub's step that finds who says each line by the lips, part of it in the PC's memory · 6 GB · 5,088 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
+Make music: a song written, made into sound and checked · 6, 8, 12, 16 and 20 GB · 4,597 MiB of the 5,400 MiB a 6 GB card leaves · 15 Dec 2026
 Design a voice · 6, 8, 12, 16 and 20 GB · 4,846 MiB of the 5,400 MiB a 6 GB card leaves · 29 Nov 2026
 Narration – Text to audio, Audio to audio – then its word check, never both on the card at once · 8 GB, in a PC with less than 16 GB of memory · 6,819 MiB of the 7,400 MiB an 8 GB card leaves Measured in Episode Factory, which runs this same step. · 9 Dec 2026
 Narration – Text to audio, Audio to audio and a dub's voice – with its word check beside it · 12, 16 and 20 GB · 9,470 MiB of the 11,400 MiB a 12 GB card leaves Measured in Episode Factory, which runs this same step. · 9 Dec 2026
 Not measured yet on these card sizes:
 - Narration on RTX 20 and GTX 16 series cards
 - Audio to text in English
-- Make music
-- Re-singing a song in another voice
 - Another tool used while the narration stays loaded (6, 12, 16 and 20 GB)
 - A dub's editing step (8, 12, 16 and 20 GB)
 - A dub's step that finds who says each line by the lips (8, 12, 16 and 20 GB)
 - One whole dub from start to finish with the settings for 6 GB and larger cards
 
 ### Photo Factory
-Photo Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.0.6).
+Photo Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.0.7).
 Step · Card sizes · Card memory used, at most · Measured
 Animate: one short clip · 6 GB · 3,855 MiB, our card held to 5,400 MiB – below the 5,400 MiB a 6 GB card leaves · 14 Dec 2026
 Animate: one short clip · 8 GB · 5,807 MiB, our card held to 7,400 MiB – below the 7,400 MiB an 8 GB card leaves · 14 Dec 2026
@@ -948,7 +947,7 @@ you pay. If something is faulty, we put it right or refund you.
 
 ### Agreeing to these terms
 Every app shows these points before you start and asks you to agree. If the terms change in a way that matters, the
-app asks again. These are the terms of 7 December 2026. Photo Factory, the yearly plans and what your PC needs were added on 15 December 2026.
+app asks again. These are the terms of 7 December 2026. Photo Factory, the yearly plans, what your PC needs and the rules for songs were added on 15 December 2026.
 
 ### The free trial
 - Episode Factory, Voice Factory and Photo Factory: 7 days free, with no payment card and no email. The days
@@ -1006,6 +1005,11 @@ yours or that you have permission to use.
 is lawful where you live and where you publish it.
 - Episode Factory's footage comes from Pexels and Pixabay under their own licences. Read their terms before you
 publish for money – they are the vendors' terms, not ours. Local Factories is not affiliated with them.
+- Songs: Voice Factory's music engine is made by ACE Music. Do not use
+it or its songs to imitate a real singer or artist without their consent, to train or improve another AI model, to
+mislead people about elections or public health, or for anything else its
+licence forbids
+(its Section 5 and Exhibit A). By making a song you agree to those rules.
 - Use your plan yourself. Please do not share, resell or tamper with it or with the free trial.
 
 ### What you make

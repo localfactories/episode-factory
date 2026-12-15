@@ -1,18 +1,18 @@
 {
   "product": "VoiceFactory",
-  "version": "1.6.9",
-  "date": "2026-12-14",
+  "version": "1.7.0",
+  "date": "2026-12-15",
   "applies_from": "",
-  "file": "VoiceFactory_update_1.6.9_2026-12-14.7z",
+  "file": "VoiceFactory_update_1.7.0_2026-12-15.7z",
   "format": "7z",
-  "zip": "VoiceFactory_1.6.9_2026-12-14.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.6.9_2026-12-14.7z",
-  "size": 15513139,
-  "sha256": "a923cbdb8166e4b606179494712125e59b99d7dc74d139fadf79c499d73c94f1",
-  "notes": "Closing the window now frees the graphics card at once. Narrations, dubs, music and voice designs carry a hidden note that they were made with AI, with a reminder to use the platform's AI label when you upload. A copied voice will not read sexual content. Setup > About now has Report misuse and the voice part's licence.",
+  "zip": "VoiceFactory_1.7.0_2026-12-15.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.7.0_2026-12-15.7z",
+  "size": 15489971,
+  "sha256": "40137316d11a88934b34690e15e8e6d03015f1bb21b848d95afa67766fa064ea",
+  "notes": "Make music has a new engine: better songs, made faster, from 6 GB cards, with a smaller download. Clean audio has a new voice cleaner: the voice comes out much clearer. The old engines are removed and their space is given back.",
   "python": [
     "3.12",
     "3.14"
   ],
-  "signature": "2bfd0eac5a8bd9855488bb830eeb838356cac47776de7f2c319eaf54858c04397c1b793434b47c30f21d346c519e477ad771bbb415d80f3d350794c8e7520cd37b020c57393725058d5934c46baa54c7636b3137adc90d089767d504e39788fa0663cdae787ff1023652c7a47b172ae2e2c82cba5ebf54f9a2c2564a8c17232fc73998fdd18e8d7f974f9a4919d79f43e449cfb5a6a5d129b39ad865bab7c3e2bb0adc9f61e67f9241a3fbedada8f0b6082ab9800922ea6729a00fa2c872091e0f84840e4c26996220a84af0b55ebbc3a251ddcc8009939740de17ece6184bf340a3f6a31b35c6191ad2d62bc01cab727d6fef19ec6c3fae64e8516f9766e9ba"
+  "signature": "6d45042af5922e9c72bc8bd270f60774ab15d251641215fc77528362bfc305c339f18fe850a27f9a3434951d4394ec03ea9581f142fc61645f3c71624b3779a9bd3104867dcd94455c303a13df26b4d7d2c60c3f12d56f6591af7b048b1948f5a903d18edc91732266877fd462c8b356f23837979fbf2405295d99553362b524d88552a7bb4edfc0edcb686c6e9042057aba8771f372f571b5d9900faa2f7b264203805906233b8bab76c1daeaf92dcb58dbec965f6239cb82e5098b8d616e1f8d7ca3725a22bc2cfad2fabbf4990c6278c70093e2bc89f477df3623837d54823c766704a529fc6a893b53f8ab0e9fbbdb299e5b2e1157849bb49da0ac8c59fd"
 }
