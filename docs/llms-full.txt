@@ -926,7 +926,6 @@ Address: https://local-factories.com/terms
 Company
 
 ## Terms and refunds
-Promo Factory was called Ad Factory when these terms were written: where they say Ad Factory, they mean Promo Factory.
 Last updated 7 December 2026
 The short version: try every app free first, pay monthly if you keep it, and cancel any time. We do
 not refund a change of mind or time you did not use – the free trial is there so you know before you pay. If
@@ -940,7 +939,7 @@ app asks again. These are the terms of 7 December 2026.
 - Episode Factory and Voice Factory: 7 days free, with no payment card and no email. The days
 start by themselves the first time you open the program on your PC. When they end, the program tells you, and you
 can subscribe from inside it.
-- Ad Factory: making ads is free. Pro can be tried free for 7 days, once per device and per person, with no payment card. To keep Pro after the 7 days, add a card from the email you get when they start; without one, Pro simply stops and nothing is charged.
+- Promo Factory: making ads is free. Pro can be tried free for 7 days, once per device and per person, with no payment card. To keep Pro after the 7 days, add a card from the email you get when they start; without one, Pro simply stops and nothing is charged.
 
 ### Prices and billing
 - Episode Factory: £18.99 a month or £149 a year. Voice Factory: £8.99 a month or £69 a year. Promo Factory Pro: £4.99 a month or £29.99 a year, or £1.99 a month or £11.99 a year in countries the World Bank does not class as high income. Every price is what you pay: any VAT or sales tax is already included.
@@ -975,7 +974,7 @@ country where you live – we refund you as that law requires.
 Write to support@local-factories.com and we answer directly.
 
 ### One device at a time
-Each subscription runs on one computer (Episode Factory, Voice Factory) or one device (Ad Factory Pro) at a time.
+Each subscription runs on one computer (Episode Factory, Voice Factory) or one device (Promo Factory Pro) at a time.
 Setting a program up again on the same computer needs nothing – it carries on by itself. To move to a different
 computer or device, open the app there and choose Move your plan here: type the email you paid with,
 then the 6-digit code that arrives (it works for 15 minutes). A plan can move three times a month; for anything more,
@@ -984,7 +983,7 @@ write to support@local-factories.com.
 ### What you need
 - Episode Factory and Voice Factory: Windows 10 or 11 and an NVIDIA graphics card with 8 GB of
 memory or more. They do not run on a Mac.
-- Ad Factory: Chrome or Edge on an Android phone or on any computer.
+- Promo Factory: Chrome or Edge on an Android phone or on any computer.
 
 ### Using the apps fairly
 - Use only your own voice, or a voice whose owner has clearly allowed it. Use only photos and material that are
