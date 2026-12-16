@@ -95,7 +95,7 @@ No – each app is its own plan. Episode Factory is £18.99 a month or £149 a y
 Episode Factory, Voice Factory and Photo Factory go online to install, to fetch their updates and to check your plan. Episode Factory also searches the footage libraries with a few words from your script (never the script) and downloads the clips. Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer. Captions are written on your device too. It fetches only the music you choose, the part that writes captions (downloaded once, the first time you add them) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether this device's free Pro week was used, with a scrambled code of the device – never your photos, voice or ads. Privacy says what we keep, and for how long.
 
 #### How do I install a Windows app?
-Press Download free on your Windows PC: Episode Factory is a zip of about 20 MB; Voice Factory is a zip of about 16 MB; Photo Factory is a zip of about 8 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs (the room each app takes is above) and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. Windows shows it for a new app it does not know yet: ours come from a small maker and are not in the Microsoft Store yet. Episode Factory, Voice Factory and Photo Factory are coming to the Microsoft Store: from there each installs with one click, with no zip to unpack and no blue box. The first start still fetches what your card needs. More on Help and install.
+Press Download free on your Windows PC: Episode Factory is a zip of about 20 MB; Voice Factory is a zip of about 16 MB; Photo Factory is a zip of about 9 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs (the room each app takes is above) and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. Windows shows it for a new app it does not know yet: ours come from a small maker and are not in the Microsoft Store yet. Episode Factory, Voice Factory and Photo Factory are coming to the Microsoft Store: from there each installs with one click, with no zip to unpack and no blue box. The first start still fetches what your card needs. More on Help and install.
 
 ---
 
@@ -187,7 +187,7 @@ Clean speech in the voice you want – yours, or one you have the rights to.
 Internet
 For the install, for fetching clips and for a short check of your plan when you press Run. The narration and the render never leave your machine.
 Latest version
-Episode Factory 3.8.6, 15 December 2026. Updates arrive inside the app; your work and settings are kept.
+Episode Factory 3.8.7, 15 December 2026. Updates arrive inside the app; your work and settings are kept.
 One plan
 
 ### Price
@@ -344,7 +344,7 @@ The download is a zip of about 16 MB. Right-click the zip, choose Extract All, t
 Internet
 For the install and to check your plan. Your text, your voice and your files never leave your machine.
 Latest version
-Voice Factory 1.6.9, 14 December 2026. Updates arrive inside the app; your work and settings are kept.
+Voice Factory 1.7.0, 15 December 2026. Updates arrive inside the app; your work and settings are kept.
 One plan
 
 ### Price
@@ -518,11 +518,11 @@ Hardware you own.
 Computer
 Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM. It reads your card and sets itself up to fit it – nothing to choose. How much of the card each step used, as we measured it: Measured on real hardware.
 Download and install
-The download is a zip of about 8 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs – about 45 to 55 GB on the drive, Animate included – and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. A Microsoft Store version is coming: from there it installs with one click.
+The download is a zip of about 9 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs – about 45 to 55 GB on the drive, Animate included – and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. A Microsoft Store version is coming: from there it installs with one click.
 Internet
 For the install and to check your plan.
 Latest version
-Photo Factory 1.0.7, 15 December 2026. Updates arrive inside the app; your work and settings are kept.
+Photo Factory 1.0.8, 16 December 2026. Updates arrive inside the app; your work and settings are kept.
 One plan
 
 ### Price
@@ -724,9 +724,9 @@ Episode Factory, Voice Factory and Photo Factory are coming to the Microsoft Sto
 ### Will it run on my PC?
 Open Task Manager → Performance → GPU and read “Dedicated GPU memory”. That number is your graphics card's memory.
 App · System · Graphics card · Download · Room on the drive · Latest version
-Episode Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 20 MB · About 25 GB, plus about 55 GB free while a film renders · 3.8.6 · 15 December 2026
-Voice Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 16 MB · About 18 GB · 1.6.9 · 14 December 2026
-Photo Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 8 MB · About 45 to 55 GB · 1.0.7 · 15 December 2026
+Episode Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 20 MB · About 25 GB, plus about 55 GB free while a film renders · 3.8.7 · 15 December 2026
+Voice Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 16 MB · About 18 GB · 1.7.0 · 15 December 2026
+Photo Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 9 MB · About 45 to 55 GB · 1.0.8 · 16 December 2026
 Promo Factory · Chrome or Edge on an Android phone or on any computer. Nothing to install.
 The Windows apps do not run on a Mac.
 
@@ -764,7 +764,7 @@ How much graphics-card memory each step of Episode Factory, Voice Factory and Ph
 - Results on other PCs differ: another card, its driver and the programs open beside the app all play a part.
 
 ### Episode Factory
-Episode Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 3.8.6).
+Episode Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 3.8.7).
 Step · Card sizes · Card memory used, at most · Measured
 Planning and checking the footage, part of it in the PC's memory · 6 GB · 5,127 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
 Narration, loaded part by part, with its word check beside it · 6 GB; 12 GB, in a PC with 16 GB of memory · 3,074 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
@@ -783,7 +783,7 @@ Not measured yet on these card sizes:
 A 1 h 54 min 19 s film in 4K took 3 h 07 min: one film, first run, press to finished 4K file – 30 Sep 2026, version 3.4.0, on our own laptop with a 24 GB NVIDIA card. It is one run, not a speed figure for other films or other PCs. Watch the video of that run.
 
 ### Voice Factory
-Voice Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.6.9).
+Voice Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there.
 Step · Card sizes · Card memory used, at most · Measured
 Narration – Text to audio, Audio to audio and a dub's voice – loaded part by part, with its word check beside it · 6 and 8 GB · 3,086 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
 Audio to text, and a dub's listening step · 6, 8, 12, 16 and 20 GB · 2,465 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
@@ -806,7 +806,7 @@ Not measured yet on these card sizes:
 - One whole dub from start to finish with the settings for 6 GB and larger cards
 
 ### Photo Factory
-Photo Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.0.7).
+Photo Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.0.8).
 Step · Card sizes · Card memory used, at most · Measured
 Animate: one short clip · 6 GB · 3,855 MiB, our card held to 5,400 MiB – below the 5,400 MiB a 6 GB card leaves · 14 Dec 2026
 Animate: one short clip · 8 GB · 5,807 MiB, our card held to 7,400 MiB – below the 7,400 MiB an 8 GB card leaves · 14 Dec 2026
