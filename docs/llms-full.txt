@@ -28,7 +28,7 @@ Which app for which job →
 - Episode Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM; about 25 GB on the drive, plus about 55 GB free while a film renders.
 - Voice Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM; about 18 GB on the drive.
 - Promo Factory: Chrome or Edge on an Android phone or on any computer.
-- Photo Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM; about 45 to 55 GB on the drive.
+- Photo Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM; about 40 to 55 GB on the drive.
 The Windows apps do not run on a Mac. To see your card's memory: Task Manager → Performance → GPU → “Dedicated GPU memory”.
 
 #### What the free week includes
@@ -518,11 +518,11 @@ Hardware you own.
 Computer
 Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM. It reads your card and sets itself up to fit it – nothing to choose. How much of the card each step used, as we measured it: Measured on real hardware.
 Download and install
-The download is a zip of about 9 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs – about 45 to 55 GB on the drive, Animate included – and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. A Microsoft Store version is coming: from there it installs with one click.
+The download is a zip of about 9 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs – about 40 to 55 GB on the drive, Animate included – and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. A Microsoft Store version is coming: from there it installs with one click.
 Internet
 For the install and to check your plan.
 Latest version
-Photo Factory 1.0.8, 16 December 2026. Updates arrive inside the app; your work and settings are kept.
+Photo Factory 1.0.9, 17 December 2026. Updates arrive inside the app; your work and settings are kept.
 One plan
 
 ### Price
@@ -726,7 +726,7 @@ Open Task Manager → Performance → GPU and read “Dedicated GPU memory”. T
 App · System · Graphics card · Download · Room on the drive · Latest version
 Episode Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 20 MB · About 25 GB, plus about 55 GB free while a film renders · 3.8.7 · 15 December 2026
 Voice Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 16 MB · About 18 GB · 1.7.0 · 15 December 2026
-Photo Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 9 MB · About 45 to 55 GB · 1.0.8 · 16 December 2026
+Photo Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 9 MB · About 40 to 55 GB · 1.0.9 · 17 December 2026
 Promo Factory · Chrome or Edge on an Android phone or on any computer. Nothing to install.
 The Windows apps do not run on a Mac.
 
@@ -785,7 +785,7 @@ A 1 h 54 min 19 s film in 4K took 3 h 07 min: one film, first run, press to fini
 ### Voice Factory
 Voice Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there.
 Step · Card sizes · Card memory used, at most · Measured
-Narration – Text to audio, Audio to audio and a dub's voice – loaded part by part, with its word check beside it · 6 and 8 GB · 3,086 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
+Narration – Text to audio, Audio to audio and a dub's voice – loaded part by part, with its word check beside it · 6 GB · 3,086 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
 Audio to text, and a dub's listening step · 6, 8, 12, 16 and 20 GB · 2,465 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
 Clean audio, and a dub's step that lifts the voices off the music · 6, 8, 12, 16 and 20 GB · 2,628 MiB of the 5,400 MiB a 6 GB card leaves · 15 Dec 2026
 Translation, and a dub's translating step · 6, 8, 12, 16 and 20 GB · 1,355 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
@@ -795,8 +795,9 @@ A dub's editing step, nearly all on the card · 6 GB · 4,887 MiB of the 5,400 M
 A dub's step that finds who says each line by the lips, part of it in the PC's memory · 6 GB · 5,088 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
 Make music: a song written, made into sound and checked · 6, 8, 12, 16 and 20 GB · 4,597 MiB of the 5,400 MiB a 6 GB card leaves · 15 Dec 2026
 Design a voice · 6, 8, 12, 16 and 20 GB · 4,846 MiB of the 5,400 MiB a 6 GB card leaves · 29 Nov 2026
+Narration – Text to audio, Audio to audio and a dub's voice – loaded part by part, with its word check beside it · 8 GB · 2,945 MiB, our card held to 7,114 MiB – below the 7,400 MiB an 8 GB card leaves Measured in another of our apps, which runs this same step. · 16 Dec 2026
 Narration – Text to audio, Audio to audio – then its word check, never both on the card at once · 8 GB, in a PC with less than 16 GB of memory · 6,819 MiB of the 7,400 MiB an 8 GB card leaves Measured in Episode Factory, which runs this same step. · 9 Dec 2026
-Narration – Text to audio, Audio to audio and a dub's voice – with its word check beside it · 12, 16 and 20 GB · 9,470 MiB of the 11,400 MiB a 12 GB card leaves Measured in Episode Factory, which runs this same step. · 9 Dec 2026
+Narration – Text to audio, Audio to audio and a dub's voice – with its word check beside it · 12, 16 and 20 GB · 9,208 MiB, our card held to 11,114 MiB – below the 11,400 MiB a 12 GB card leaves Measured in another of our apps, which runs this same step. · 16 Dec 2026
 Not measured yet on these card sizes:
 - Narration on RTX 20 and GTX 16 series cards
 - Audio to text in English
@@ -806,7 +807,7 @@ Not measured yet on these card sizes:
 - One whole dub from start to finish with the settings for 6 GB and larger cards
 
 ### Photo Factory
-Photo Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.0.8).
+Photo Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.0.9).
 Step · Card sizes · Card memory used, at most · Measured
 Animate: one short clip · 6 GB · 3,855 MiB, our card held to 5,400 MiB – below the 5,400 MiB a 6 GB card leaves · 14 Dec 2026
 Animate: one short clip · 8 GB · 5,807 MiB, our card held to 7,400 MiB – below the 7,400 MiB an 8 GB card leaves · 14 Dec 2026
