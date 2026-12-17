@@ -1,18 +1,18 @@
 {
   "product": "EpisodeFactory",
-  "version": "3.8.7",
-  "date": "2026-12-15",
+  "version": "3.8.8",
+  "date": "2026-12-17",
   "applies_from": "",
-  "file": "EpisodeFactory_update_3.8.7_2026-12-15.7z",
+  "file": "EpisodeFactory_update_3.8.8_2026-12-17.7z",
   "format": "7z",
-  "zip": "EpisodeFactory_3.8.7_2026-12-15.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.8.7_2026-12-15.7z",
-  "size": 20164099,
-  "sha256": "57821cb5fb0bbe4482c85de80408ead19dfa6375d37e14d261c72601c0be3fad",
-  "notes": "Making the film uses less of the graphics card at once on smaller cards, so it stays fast on 8 GB.",
+  "zip": "EpisodeFactory_3.8.8_2026-12-17.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.8.8_2026-12-17.7z",
+  "size": 20388387,
+  "sha256": "f90d9744c2fdc1f043a699c673869c892020c11ab09260e84843d3449a011413",
+  "notes": "The narrator's sample is cleaned by itself: hiss and hum go, and the level is set right. New moods: Enthusiastic, Sad and Horror. Every part starts 10 to 25 seconds sooner. Long scripts are split into shorter pieces, so no sentence is rushed. Chinese and Arabic readings are checked more fairly.",
   "python": [
     "3.12",
     "3.14"
   ],
-  "signature": "710a1460ab0f35d87beddb08b9d81995c3f710c8d0e0f3d626a7ce4b1f318beea37fdf6888fe7fe9f5052ffb32b677556ba650a58edc725547a58e77caa3d283c41f5fde35d59330f8945f14f4f5d1f6c5ba5037792cc15593604adb5ff094a40d2c6e6facba69b1dab0f3e1c3a6178db8ead4f318abef1d1c73cce6425712b005724d20cdee21007545605695f9b441a91c1f80b47a0c02c2b036c111a1683d6f9df32fddb311a4766548d0071a96892d342a8845e35680bd6785c45c5346d8154a72d2372b1e62ed0f27faed3acf743a3c0aa9f1f1ffe2d48e6136051df03d23d0b6163d580dec1d713eea7e824ed339a9c36666c4fcbe715c8148bcf8af06"
+  "signature": "7cda67b3a4b6946530a4d79dfe2eee6e1058b6bb4a402da0fec2f3050510ee3b828c46a096fc20de4871e8da6bf343b2030437431a1637d4f2e81ee2da21d4a3d14c08545889c9899b16b26e6eef268f0cae86fbca678c01ea01c84c9f82a319a855d9d89a815b070b89474941020e1362718a4866f73c06bd4a1843c8e341c66239733f77669af89a70c7260849233d369e2cdedb2ec224a4cfaf2fac1b4b476bbcb1bf1d9e2fc205caf2b23bbee2891fc9d44810d52bb106015152c52a052e34ee3967f89cdd7de698cafbc3d0af7b4f774f2d3b9257b47e85a400582e114ae88aa5a9eb33bdd24dabff467f9925926390516dab42613e1832e83741651f96"
 }
