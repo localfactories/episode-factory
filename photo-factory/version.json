@@ -1,18 +1,18 @@
 {
   "applies_from": "",
-  "date": "2026-12-16",
-  "file": "PhotoFactory_update_1.0.8_2026-12-16.7z",
+  "date": "2026-12-17",
+  "file": "PhotoFactory_update_1.0.9_2026-12-17.7z",
   "format": "7z",
-  "notes": "Stories are truer to your words: the right people in every picture, also after Make another; a place keeps its own light and weather in each scene; lamps, lighthouses and snow are no longer drawn as people.",
+  "notes": "Stories stay closer to your words: the right people in every picture, animals in their true size, the right place and weather. The first picture comes sooner.",
   "product": "PhotoFactory",
   "python": [
     "3.12",
     "3.14"
   ],
-  "sha256": "2c66707eb2c43ee076f54bcdb5e443e0133998545e060f7309fdf28206b04035",
-  "signature": "4c8922d923c933d4f035c9556dc940185fefb1c410a4a2b1bab078224addc5cbe5f2ea8c217e190799bac158e6639cc02bbb7ef4160003e38a149d63090da3bfb44531f1fa4f6ac202a55c99b8eb48bf08b3e95fb65b252813d096072d42ff15dd9f7bf126c163797e2b6b35a683839042cf302d842759dbad5a29f60e5ab8ca5c80adbf59a12012bfbcbeccbd29f14b025036ef0634e8ef7df1519ba0fd218d4361ddf8959ac9789fc9d91cf07c9aedd4272ceeb113530fc0f2199f0790cde35c0748d0c85fafb222d5cd2302e7201131bca6f34a53acaa56ef4420b303596248ec896b7b3c6baef4f0399abe451aceb0d7653f36e7749588b7836e3ca74c59",
-  "size": 8468099,
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/photo-factory/releases/PhotoFactory_update_1.0.8_2026-12-16.7z",
-  "version": "1.0.8",
-  "zip": "PhotoFactory_1.0.8_2026-12-16.zip"
+  "sha256": "b3804df5432e8cdcc8041210043514a755abb9af5d29b6222dc9031dee140eb4",
+  "signature": "200e863bc5d4b4af8fa8c71a1ab45c958e9317c708e89e27da5c612a7887dc8c1b5ebeb252417e452c98bbbe5bdfdf5994558d540a992356ce271f8d5b058a7fb1ecf96fe557da7d9ab0f4d5966513903050c8dfbd193b91927fa73713a8dce8fb3c7414df592c0e41b213f97e2fe0d2fe0796d231b687a3e04bab539247c69256a95c3e1676035b09d23f13f1e59b908334ea4bf1d8568b24438ac05a64457b348a7154c326d8fbb60a2890de5d1b7dc0773b987957f6a4e9b150ea4e03c35b75599ba1851550841eade851607bb1074bbb83c3222b8905c0fae180c322eae1b5991912f17efc565abf4be88d111db67decc83a14a25bbe7f824ce22e6a257e",
+  "size": 8800003,
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/photo-factory/releases/PhotoFactory_update_1.0.9_2026-12-17.7z",
+  "version": "1.0.9",
+  "zip": "PhotoFactory_1.0.9_2026-12-17.zip"
 }
