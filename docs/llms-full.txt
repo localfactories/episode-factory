@@ -439,7 +439,7 @@ Photo Factory plans the whole set before it paints a single picture.
 Paste a story and every character is made first – face, hair, clothes – then kept the same in every picture.
 
 #### Background lock
-Every place in your story is found and painted once. Each scene set there is the same place, seen from a new angle.
+Every place in your story is found and painted once. Each scene set there is the same place, seen from a new angle. Or bring a photo of your own place.
 
 #### Words spelled right
 The story's words go on the pictures in boxes and speech bubbles – letter for letter, in any language, Arabic too.
@@ -448,7 +448,7 @@ The story's words go on the pictures in boxes and speech bubbles – letter for 
 Your still pictures, moving – ready as a video or a GIF.
 
 #### Every picture looked at
-When your pictures are done, the app looks at each one. One with a wrong arm, leg or face is painted again by itself. It is on from the start; one switch turns it off.
+When your pictures are done, the app looks at each one. One with a wrong arm, leg or face, or somebody painted twice, is painted again by itself. It is on from the start; one switch turns it off.
 
 #### Your pictures stay with you
 Your words, photos and characters never leave your PC. Every set is kept in its own folder.
@@ -526,7 +526,7 @@ The download is a zip of about 9 MB. Right-click the zip, choose Extract All, th
 Internet
 For the install and to check your plan.
 Latest version
-Photo Factory 1.1.0, 17 December 2026. Updates arrive inside the app; your work and settings are kept.
+Photo Factory 1.1.1, 17 December 2026. Updates arrive inside the app; your work and settings are kept.
 One plan
 
 ### Price
@@ -731,7 +731,7 @@ Open Task Manager → Performance → GPU and read “Dedicated GPU memory”. T
 App · System · Graphics card · Download · Room on the drive · Latest version
 Episode Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 21 MB · About 25 GB, plus about 55 GB free while a film renders · 3.8.9 · 17 December 2026
 Voice Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 15 MB · About 18 GB · 1.7.2 · 17 December 2026
-Photo Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 9 MB · About 45 to 65 GB · 1.1.0 · 17 December 2026
+Photo Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 9 MB · About 45 to 65 GB · 1.1.1 · 17 December 2026
 Promo Factory · Chrome or Edge on an Android phone or on any computer. Nothing to install.
 The Windows apps do not run on a Mac.
 
@@ -812,7 +812,7 @@ Not measured yet on these card sizes:
 - One whole dub from start to finish with the settings for 6 GB and larger cards
 
 ### Photo Factory
-Photo Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.1.0).
+Photo Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.1.1).
 Step · Card sizes · Card memory used, at most · Measured
 Animate: one short clip · 6 GB · 3,855 MiB, our card held to 5,400 MiB – below the 5,400 MiB a 6 GB card leaves · 14 Dec 2026
 Animate: one short clip · 8 GB · 5,807 MiB, our card held to 7,400 MiB – below the 7,400 MiB an 8 GB card leaves · 14 Dec 2026
