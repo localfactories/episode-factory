@@ -1,18 +1,18 @@
 {
   "applies_from": "",
   "date": "2026-12-17",
-  "file": "PhotoFactory_update_1.1.0_2026-12-17.7z",
+  "file": "PhotoFactory_update_1.1.1_2026-12-17.7z",
   "format": "7z",
-  "notes": "New: Auto check and regenerate. Every finished picture is looked at, and one with a wrong arm, leg or face is painted again by itself. It is on from the start and needs one more download: 4 GB on a 6 GB card, about 7 GB from 8 GB up.",
+  "notes": "Story pictures can now happen in a photo of your own place (My own background). The auto check also finds a person painted twice, and a new install brings it with it. Animate no longer makes a good clip again for nothing.",
   "product": "PhotoFactory",
   "python": [
     "3.12",
     "3.14"
   ],
-  "sha256": "5f9cab70777bc8b74be35dc281df5c7e748125251049d9723cf0a0de55be2da6",
-  "signature": "d21323de909440b8859052591b0afd263390d73904b1f758cf069869960be03e95e30419d62a7263516b5e6f35c7137eff300fa63b59bf48ec1269ca3151c6b0f7dc4746187fc576e56a5c7baa9c346025e5bad5380a124af16d7b8600ae4f5f22439a05910e4f2c429e707e2fa5cc3878f1e8de4a1d061989f14fb0324e9917820a8ca00397dc59785ed6647a6069c10238db323e7fc25b15320b082ec7d33fdb9cd278c809a69f6ba5dd3cc8adf299a11699ebcae2982942abe794f8aa2ee0d6eb9fb8c9b10a46d287c6a5d77b39e481b435a639e0dcfbc8e1a6c379cd6d1e4296a2ebf789a56faf685a56cd78434f0796879d422fe6f900dd6f5dceafeeb",
-  "size": 8890243,
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/photo-factory/releases/PhotoFactory_update_1.1.0_2026-12-17.7z",
-  "version": "1.1.0",
-  "zip": "PhotoFactory_1.1.0_2026-12-17.zip"
+  "sha256": "0d346608a3e11d100118f0ac5ac72aeb237c00d0053f29317bbfafc65946274e",
+  "signature": "5f2a9380433ecf4ffcbc7f6f273311df5cffa18a22866a0dc7e1f80096386a6802ca59527e78a5feb4cd05648a7adf635289a4ac8646ea3320b94720a8dd0fecd4a89e9d4ade90a6254d872248cd07db3cbad9f6b2b53d3f16a54dc2307ab554a4adcbc39d0d2384b41f7c1e21e5d928403a4662f3910a24e23f98574c44f9436b42054b962df9fd15923335261fb8a96b7cf1ee47f9ad698d67d0d833840a208de93ed0ae6138d133eba465c7bc940d6404a6c0fb35de8e75944b2c835c553111692bcc9873008f73ec121b3168f1b084236d5dfa4c176f94df43fe6e3768a0149a0aea8872cdcdc7098302125eef9a2fbc5bec51e5ec1f48cedba65c05ef3f",
+  "size": 8937475,
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/photo-factory/releases/PhotoFactory_update_1.1.1_2026-12-17.7z",
+  "version": "1.1.1",
+  "zip": "PhotoFactory_1.1.1_2026-12-17.zip"
 }
