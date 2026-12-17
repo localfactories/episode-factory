@@ -9,7 +9,7 @@
   "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.8.8_2026-12-17.7z",
   "size": 20388387,
   "sha256": "f90d9744c2fdc1f043a699c673869c892020c11ab09260e84843d3449a011413",
-  "notes": "The narrator's sample is cleaned by itself: hiss and hum go, and the level is set right. New moods: Enthusiastic, Sad and Horror. Every part starts 10 to 25 seconds sooner. Long scripts are split into shorter pieces, so no sentence is rushed. Chinese and Arabic readings are checked more fairly.",
+  "notes": "The narrator's sample is cleaned by itself: hiss and hum go, and the level is set right. Every part starts 10 to 25 seconds sooner. Long scripts are split into shorter pieces, so no sentence is rushed. Chinese and Arabic readings are checked more fairly.",
   "python": [
     "3.12",
     "3.14"

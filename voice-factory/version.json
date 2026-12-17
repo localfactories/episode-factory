@@ -9,7 +9,7 @@
   "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.7.1_2026-12-17.7z",
   "size": 15322547,
   "sha256": "d2705f71cb5dc783c1185f9fed4d5d26612b0acc13d99cae40777a70a5543132",
-  "notes": "Your voice sample is cleaned by itself: hiss and hum go, and the level is set right. New moods: Enthusiastic, Sad and Horror. Every voice starts 10 to 25 seconds sooner. Long texts are split into shorter pieces, so no sentence is rushed. The rules for songs are shown once before your first song.",
+  "notes": "Your voice sample is cleaned by itself: hiss and hum go, and the level is set right. Every voice starts 10 to 25 seconds sooner. Long texts are split into shorter pieces, so no sentence is rushed. The rules for songs are shown once before your first song.",
   "python": [
     "3.12",
     "3.14"
