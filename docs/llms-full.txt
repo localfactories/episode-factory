@@ -28,7 +28,7 @@ Which app for which job →
 - Episode Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM; about 25 GB on the drive, plus about 55 GB free while a film renders.
 - Voice Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM; about 18 GB on the drive.
 - Promo Factory: Chrome or Edge on an Android phone or on any computer.
-- Photo Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM; about 40 to 55 GB on the drive.
+- Photo Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM; about 45 to 65 GB on the drive.
 The Windows apps do not run on a Mac. To see your card's memory: Task Manager → Performance → GPU → “Dedicated GPU memory”.
 
 #### What the free week includes
@@ -443,8 +443,8 @@ The story's words go on the pictures in boxes and speech bubbles – letter for 
 #### Animate: photos that come alive
 Your still pictures, moving – ready as a video or a GIF.
 
-#### Unlimited, no credits
-A hundred pictures cost the same as one – there is no daily allowance.
+#### Every picture looked at
+When your pictures are done, the app looks at each one. One with a wrong arm, leg or face is painted again by itself. It is on from the start; one switch turns it off.
 
 #### Your pictures stay with you
 Your words, photos and characters never leave your PC. Every set is kept in its own folder.
@@ -518,11 +518,11 @@ Hardware you own.
 Computer
 Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM. It reads your card and sets itself up to fit it – nothing to choose. How much of the card each step used, as we measured it: Measured on real hardware.
 Download and install
-The download is a zip of about 9 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs – about 40 to 55 GB on the drive, Animate included – and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. A Microsoft Store version is coming: from there it installs with one click.
+The download is a zip of about 9 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs – about 45 to 65 GB on the drive, Animate and the auto check included – and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. A Microsoft Store version is coming: from there it installs with one click.
 Internet
 For the install and to check your plan.
 Latest version
-Photo Factory 1.0.9, 17 December 2026. Updates arrive inside the app; your work and settings are kept.
+Photo Factory 1.1.0, 17 December 2026. Updates arrive inside the app; your work and settings are kept.
 One plan
 
 ### Price
@@ -534,6 +534,7 @@ Yearly £29.99 a year, tax included – equal to £2.50 a month
 Already using it? Subscribe from inside the app – the button with your free days, at the top of the window. Your pictures and settings are kept.
 - Unlimited pictures, every tool included
 - Animate: photos that come alive
+- Auto check: wrong arms and faces painted again
 - Every update included
 - One machine at a time
 - Support by email
@@ -632,7 +633,7 @@ Our Windows apps do their work on your own computer; many tools of this kind do 
 - One price, no usage meter. You pay for the software, not for AI usage. Many cloud tools charge for use instead – by the minute, the character, the picture or in credits.
 - Your files stay at home. Your scripts, voices, photos and finished work stay on your computer. What does go online – to install, to check your plan, and in Episode Factory to fetch footage – is on our Privacy page.
 - It needs an NVIDIA graphics card. The work runs on your own card: Windows 10 or 11 and an NVIDIA card with 6 GB of memory or more, depending on the app (what each app needs). A cloud tool runs on almost any laptop or phone.
-- The first setup is a big download. Before the first use, the install fetches what the app needs for your card – about 18 to 55 GB on the drive, depending on the app and the card. A cloud tool has nothing to install.
+- The first setup is a big download. Before the first use, the install fetches what the app needs for your card – about 18 to 65 GB on the drive, depending on the app and the card. A cloud tool has nothing to install.
 - How long a job takes depends on your card. A cloud tool's time depends on its servers and its queue; ours on the graphics card you have.
 
 ### When a cloud tool may suit you better
@@ -726,7 +727,7 @@ Open Task Manager → Performance → GPU and read “Dedicated GPU memory”. T
 App · System · Graphics card · Download · Room on the drive · Latest version
 Episode Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 20 MB · About 25 GB, plus about 55 GB free while a film renders · 3.8.7 · 15 December 2026
 Voice Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 16 MB · About 18 GB · 1.7.0 · 15 December 2026
-Photo Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 9 MB · About 40 to 55 GB · 1.0.9 · 17 December 2026
+Photo Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 9 MB · About 45 to 65 GB · 1.1.0 · 17 December 2026
 Promo Factory · Chrome or Edge on an Android phone or on any computer. Nothing to install.
 The Windows apps do not run on a Mac.
 
@@ -807,7 +808,7 @@ Not measured yet on these card sizes:
 - One whole dub from start to finish with the settings for 6 GB and larger cards
 
 ### Photo Factory
-Photo Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.0.9).
+Photo Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.1.0).
 Step · Card sizes · Card memory used, at most · Measured
 Animate: one short clip · 6 GB · 3,855 MiB, our card held to 5,400 MiB – below the 5,400 MiB a 6 GB card leaves · 14 Dec 2026
 Animate: one short clip · 8 GB · 5,807 MiB, our card held to 7,400 MiB – below the 7,400 MiB an 8 GB card leaves · 14 Dec 2026
