@@ -1,0 +1,17 @@
+{
+  "applies_from": "",
+  "date": "2026-12-18",
+  "file": "",
+  "format": "",
+  "notes": "The first release: a story becomes a film, with your voice or ours, your photos or ours.",
+  "product": "LegendFactory",
+  "python": [
+    "3.12",
+    "3.14"
+  ],
+  "sha256": "",
+  "size": 0,
+  "url": "",
+  "version": "0.1.0",
+  "zip": "LegendFactory_0.1.0_2026-12-18.zip"
+}
