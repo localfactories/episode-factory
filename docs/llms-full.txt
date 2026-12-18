@@ -22,6 +22,7 @@ Local apps vs cloud tools →
 - Voice Factory – narration, dubbing and speech to text
 - Promo Factory – video ads for a shop
 - Photo Factory – pictures and photo edits
+- Legend Factory – films from a story
 Which app for which job →
 
 #### What you need
@@ -29,10 +30,11 @@ Which app for which job →
 - Voice Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM; about 18 GB on the drive.
 - Promo Factory: Chrome or Edge on an Android phone or on any computer.
 - Photo Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM; about 45 to 65 GB on the drive.
+- Legend Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM.
 The Windows apps do not run on a Mac. To see your card's memory: Task Manager → Performance → GPU → “Dedicated GPU memory”.
 
 #### What the free week includes
-Episode Factory, Voice Factory and Photo Factory: the whole app, unlimited, for 7 days – no email, no payment card. The days start the first time the app opens. When they end, subscribe from inside the app, or simply stop: nothing is ever charged.
+Episode Factory, Voice Factory, Photo Factory and Legend Factory: the whole app, unlimited, for 7 days – no email, no payment card. The days start the first time the app opens. When they end, subscribe from inside the app (Legend Factory: once buying opens – the app tells you the day), or simply stop: nothing is ever charged.
 Making ads in Promo Factory is free, and Pro can be tried free for 7 days with no payment card.
 Prices and plans →
 For faceless YouTube channels
@@ -83,19 +85,31 @@ Photo Factory turns a few words, a story or an attached file into pictures with 
 - Animate: a photo comes alive
 Needs: a Windows PC · NVIDIA RTX card (20 series or newer) · 6 GB of VRAM or higher · 16 GB of RAM
 £4.99 a month £29.99 a year 7 days free, no card. Tax included, unlimited.
+For storytellers, parents and creators
+
+#### Legend Factory
+Legend Factory turns a written story or your own recording into a finished film, with a narrator or every character in their own voice and pictures that move, on your own Windows PC.
+- A narrator or a conversation
+- The same faces in every scene
+- Effects the story asks for
+- Your own voice, or ours
+- Five languages
+- Wide or tall for a phone
+Needs: a Windows PC · NVIDIA RTX card (20 series or newer) · 6 GB of VRAM or higher · 16 GB of RAM
+£18.99 a month £149 a year 7 days free, no card. Tax included. Buying opens soon.
 Questions
 
 ### Before you choose
 Anything else: support@local-factories.com · Help and install
 
 #### Is it one plan for every app?
-No – each app is its own plan. Episode Factory is £18.99 a month or £149 a year; Voice Factory is £8.99 a month or £69 a year; Promo Factory is free to make ads, and its Pro plan is £4.99 a month or £29.99 a year after a free week; Photo Factory is £4.99 a month or £29.99 a year. Every price includes tax, and each plan can be cancelled at any time. Every plan side by side.
+No – each app is its own plan. Episode Factory is £18.99 a month or £149 a year; Voice Factory is £8.99 a month or £69 a year; Promo Factory is free to make ads, and its Pro plan is £4.99 a month or £29.99 a year after a free week; Photo Factory is £4.99 a month or £29.99 a year; Legend Factory is free to try now, and can be bought soon. Every price includes tax, and each plan can be cancelled at any time. Every plan side by side.
 
 #### What goes online?
-Episode Factory, Voice Factory and Photo Factory go online to install, to fetch their updates and to check your plan. Episode Factory also searches the footage libraries with a few words from your script (never the script) and downloads the clips. Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer. Captions are written on your device too. It fetches only the music you choose, the part that writes captions (downloaded once, the first time you add them) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether this device's free Pro week was used, with a scrambled code of the device – never your photos, voice or ads. Privacy says what we keep, and for how long.
+Episode Factory, Voice Factory, Photo Factory and Legend Factory go online to install, to fetch their updates and to check your plan. Episode Factory also searches the footage libraries with a few words from your script (never the script) and downloads the clips. Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer. Captions are written on your device too. It fetches only the music you choose, the part that writes captions (downloaded once, the first time you add them) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether this device's free Pro week was used, with a scrambled code of the device – never your photos, voice or ads. Privacy says what we keep, and for how long.
 
 #### How do I install a Windows app?
-Press Download free on your Windows PC: Episode Factory is a zip of about 21 MB; Voice Factory is a zip of about 15 MB; Photo Factory is a zip of about 9 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs (the room each app takes is above) and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. Windows shows it for a new app it does not know yet: ours come from a small maker and are not in the Microsoft Store yet. Episode Factory, Voice Factory and Photo Factory are coming to the Microsoft Store: from there each installs with one click, with no zip to unpack and no blue box. The first start still fetches what your card needs. More on Help and install.
+Press Download free on your Windows PC: Episode Factory is a zip of about 21 MB; Voice Factory is a zip of about 15 MB; Photo Factory is a zip of about 9 MB; Legend Factory is a zip of about 63 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs (the room each app takes is above) and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. Windows shows it for a new app it does not know yet: ours come from a small maker and are not in the Microsoft Store yet. Episode Factory, Voice Factory, Photo Factory and Legend Factory are coming to the Microsoft Store: from there each installs with one click, with no zip to unpack and no blue box. The first start still fetches what your card needs. More on Help and install.
 
 ---
 
@@ -242,6 +256,11 @@ For shops, creators and families
 #### Photo Factory
 A few words in. Every picture out – and a photo brought to life.
 £4.99 a month £29.99 a year 7 days free, no card. Tax included, unlimited.
+For storytellers, parents and creators
+
+#### Legend Factory
+Your story in. A finished film out.
+£18.99 a month £149 a year 7 days free, no card. Tax included. Buying opens soon.
 
 ### See it on your own script.
 Free for 7 days, no card. Then £18.99 a month or £149 a year, tax included, unlimited.
@@ -405,6 +424,11 @@ For shops, creators and families
 #### Photo Factory
 A few words in. Every picture out – and a photo brought to life.
 £4.99 a month £29.99 a year 7 days free, no card. Tax included, unlimited.
+For storytellers, parents and creators
+
+#### Legend Factory
+Your story in. A finished film out.
+£18.99 a month £149 a year 7 days free, no card. Tax included. Buying opens soon.
 
 ### Hear it read your own text.
 Free for 7 days, no card. Then £8.99 a month or £69 a year, tax included, unlimited.
@@ -581,9 +605,182 @@ For small shops
 #### Promo Factory
 Your photos or your website in. A video ad out.
 £4.99 a month £29.99 a year Making ads is free. Pro: 7 days free, no card. Tax included.
+For storytellers, parents and creators
+
+#### Legend Factory
+Your story in. A finished film out.
+£18.99 a month £149 a year 7 days free, no card. Tax included. Buying opens soon.
 
 ### Make your whole story tonight.
 Free for 7 days, no card. Then £4.99 a month or £29.99 a year, tax included, unlimited.
+
+---
+
+# Legend Factory — your story in, a finished film out
+
+Address: https://local-factories.com/legend-factory
+
+For storytellers, parents and creators
+
+## Your story in.
+A finished film out.
+Legend Factory turns a written story or your own recording into a finished film, with a narrator or every character in their own voice and pictures that move, on your own Windows PC.
+- A narrator, or every character in their own voice
+- Pictures that move, with the same faces
+- Effects and sounds the story asks for
+It downloads straight away – no email, no payment card. Buying opens soon: £18.99 a month or £149 a year, tax included.
+Some of the effects it adds by itself, each from the story's own words, with its sound.
+Needs: a Windows PC with an NVIDIA RTX card (20 series or newer), 6 GB of VRAM or higher, and 16 GB of RAM – details below. It does not run on a Mac. Not sure? Open Task Manager → Performance → GPU and read “Dedicated GPU memory”.
+Any story written, pasted, attached - or your own recording
+5 languages: English, Arabic, Spanish, Chinese and Japanese
+4 looks real, storybook, animated or comic
+Wide or tall for YouTube, or for a phone - subtitles if you want them
+Made for you
+
+### What it does
+Write, paste or attach a story - or read it aloud. Legend Factory voices it, paints it, moves it and puts the film together.
+
+#### A narrator, or a conversation
+One storyteller for the whole story, or every character speaking in a voice of their own.
+
+#### Voices with feeling
+Ready narrators in moods - natural, excited, enthusiastic, sad or horror - or your own voice from a ten-second recording, cleaned by itself.
+
+#### The same faces in every scene
+The characters are made once and stay the same from the first picture to the last. Or bring your own character and your own background.
+
+#### Pictures that move
+Every picture moves like a camera, the people breathe gently, and one scene melts softly into the next.
+
+#### Effects the story asks for
+Fire, snow, storms, magic and the sounds that go with them come by themselves, where the words say so.
+
+#### Checked, and easy to change
+Each picture is checked before it goes into the film, and a wrong one is painted again. Change a line later and only that part is made again.
+See it
+
+### Effects the story asks for
+Every picture below is a frame of a real film Legend Factory made: each effect, and its sound, chosen by the app from the story's own words.
+
+#### Fire
+"The dragon breathed fire over the valley." The flames, the sparks and the roar come with the sentence.
+- Fire
+- Sparks
+- Its sound
+
+#### Snow and ice
+"The snow queen hurled ice at the gate." Snow falls, ice flies, the wind blows.
+- Snow
+- Ice
+- Wind
+
+#### Rain and light
+"Rain fell softly on the old street." Rain, storms, lightning and the light of a lamp at night.
+- Rain
+- Storm
+- Night light
+
+#### Small things too
+"Butterflies fluttered over the meadow." Butterflies, fireflies, birds, falling leaves and petals.
+- Butterflies
+- Fireflies
+- Petals
+Four steps
+
+### How it works
+One window. Every step runs on your machine.
+01 · STORY
+
+#### Write it, paste it or attach it
+A Word, PDF or text file - or start from your own recording.
+02 · VOICE
+
+#### A narrator or a conversation
+Choose one voice, or a voice for every character.
+03 · MAKE
+
+#### Press Make my film
+The voice, the pictures and the film are made one after the other.
+04 · FILM
+
+#### Ready to share
+Your film is in My films, wide or tall.
+Requirements
+
+### What you need
+Hardware you own.
+Computer
+Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM. It reads your card and sets itself up to fit it – nothing to choose. How much of the card each step used, as we measured it: Measured on real hardware.
+Download and install
+The download is a zip of about 63 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. A Microsoft Store version is coming: from there it installs with one click. Already have Photo Factory or Voice Factory? Legend Factory downloads much less.
+Internet
+For the install and to check your plan. Your stories, your voice and your photos never leave your machine.
+Latest version
+Legend Factory 0.1.0, 18 December 2026. Updates arrive inside the app; your work and settings are kept.
+One plan
+
+### Price
+One plan with everything in it. No film counts, no tiers.
+
+#### Legend Factory — unlimited
+£18.99 a month £149 a year
+Buying opens soon. Until then Legend Factory is free to try for 7 days, and nothing is ever charged. News of every app comes first on our YouTube channel – no email needed.
+Already using it? The app tells you the day buying opens – your pictures and settings are kept.
+- Unlimited films
+- A narrator or every character's own voice
+- Your own photos and voice
+- Every update included
+- One machine at a time
+- Support by email
+Prices in GBP, tax included. Legend Factory will be a separate subscription from our other apps. Every app's plans side by side.
+Good to know
+
+### Questions
+Something else? Write to support@local-factories.com.
+
+#### How does the free trial work?
+Download it free on your Windows PC and install it as What you need shows. You agree to the terms once, on the install's first screen, and the 7 days start the first time it opens – everything in it, unlimited.
+
+#### Whose voice and photos can I use?
+Your own, or ones you have the person's permission to use. Legend Factory asks you to confirm this each time you bring in a voice or a photo of a person. Never use them to pretend to be someone.
+
+#### Can I write the story in my own language?
+Yes: English, Arabic, Spanish, Chinese or Japanese. The voice and the subtitles follow the story's language, and the window comes in the same five languages.
+
+#### Can I change the film after it is made?
+Yes. Change a line of the story and only that part is said, painted or joined again; press Look again on a picture you do not like and only that picture is made again.
+
+#### Can I use my own pictures?
+Yes: your own photos in your own order, your own character, or your own background for every scene. Or let Legend Factory make them all.
+
+#### Where are my films?
+In My films, inside the app, and as files on your PC. Nothing is uploaded anywhere.
+Also from Local Factories
+
+### The other factories
+Each app is its own plan, made the same way: on your own device, free to try first.
+For faceless YouTube channels
+
+#### Episode Factory
+A written script in. A narrated 4K film out.
+£18.99 a month £149 a year 7 days free, no card. Tax included, unlimited.
+For narrators, audiobooks and dubbing
+
+#### Voice Factory
+Any text in. A checked narration out.
+£8.99 a month £69 a year 7 days free, no card. Tax included, unlimited.
+For small shops
+
+#### Promo Factory
+Your photos or your website in. A video ad out.
+£4.99 a month £29.99 a year Making ads is free. Pro: 7 days free, no card. Tax included.
+For shops, creators and families
+
+#### Photo Factory
+A few words in. Every picture out – and a photo brought to life.
+£4.99 a month £29.99 a year 7 days free, no card. Tax included, unlimited.
+
+### Tell it a story.
 
 ---
 
@@ -615,9 +812,9 @@ Episode Factory makes the whole film: narration, footage and render. Voice Facto
 
 ### Which apps run on my PC?
 What you have · What runs on it
-An NVIDIA RTX card, 6 GB of VRAM or higher · Episode Factory, Voice Factory, Photo Factory, Promo Factory
+An NVIDIA RTX card, 6 GB of VRAM or higher · Episode Factory, Voice Factory, Photo Factory, Legend Factory, Promo Factory
 No NVIDIA card, a Mac, or an Android phone · Promo Factory
-Episode Factory, Voice Factory and Photo Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM. Promo Factory runs in Chrome or Edge on an Android phone or on any computer. What each app needs, in full. What was measured on which card: Measured performance.
+Episode Factory, Voice Factory, Photo Factory and Legend Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM. Promo Factory runs in Chrome or Edge on an Android phone or on any computer. What each app needs, in full. What was measured on which card: Measured performance.
 
 ### Not sure?
 Write to support@local-factories.com: tell us what you want to make, and we tell you which app does it – or that none of them does.
@@ -664,7 +861,7 @@ Pricing
 
 ## One plan for each app.
 Nothing metered.
-Every price includes tax. Try each app free first, then subscribe from inside the app when you want to keep going.
+Every price includes tax. Try each app free first, then subscribe from inside the app when you want to keep going (Legend Factory: once buying opens – the app tells you the day).
 
 ### Episode Factory
 A written script in. A narrated 4K film out.
@@ -693,8 +890,15 @@ Monthly £4.99 a month, tax included
 Yearly £29.99 a year, tax included – equal to £2.50 a month
 - Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM.
 
+### Legend Factory
+Your story in. A finished film out.
+Monthly £18.99 a month, tax included
+Yearly £149 a year, tax included – equal to £12.42 a month
+- Buying opens soon – these will be its prices. Nothing can be bought yet.
+- Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM.
+
 #### Free first, then unlimited
-Episode Factory, Voice Factory and Photo Factory are free for 7 days first, with no email and no payment card. Then each is unlimited – nothing counted per film, word or picture – on one computer at a time, which you can move to a new one.
+Episode Factory, Voice Factory, Photo Factory and Legend Factory are free for 7 days first, with no email and no payment card. Then each is unlimited – nothing counted per film, word or picture – on one computer at a time, which you can move to a new one.
 
 #### Monthly or yearly
 A monthly plan renews each month, a yearly plan each year, until you cancel. We email you before each yearly renewal.
@@ -724,7 +928,7 @@ Today a Windows app comes as a zip: you unpack it, then start its install. Four 
 - Double-click INSTALL.bat in the folder it makes. Its first screen says how much room it needs for your PC and asks you to agree to the terms – once. Then it fetches what your card needs.
 - Open the app. The 7 free days start by themselves the first time it opens. Nothing to type.
 If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. Windows shows it for a new app it does not know yet: ours come from a small maker and are not in the Microsoft Store yet.
-Episode Factory, Voice Factory and Photo Factory are coming to the Microsoft Store: from there each installs with one click, with no zip to unpack and no blue box. The first start still fetches what your card needs.
+Episode Factory, Voice Factory, Photo Factory and Legend Factory are coming to the Microsoft Store: from there each installs with one click, with no zip to unpack and no blue box. The first start still fetches what your card needs.
 
 ### Will it run on my PC?
 Open Task Manager → Performance → GPU and read “Dedicated GPU memory”. That number is your graphics card's memory.
@@ -732,17 +936,18 @@ App · System · Graphics card · Download · Room on the drive · Latest versio
 Episode Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 21 MB · About 25 GB, plus about 55 GB free while a film renders · 3.8.9 · 17 December 2026
 Voice Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 15 MB · About 18 GB · 1.7.2 · 17 December 2026
 Photo Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 9 MB · About 45 to 65 GB · 1.1.1 · 17 December 2026
+Legend Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 63 MB · – · 0.1.0 · 18 December 2026
 Promo Factory · Chrome or Edge on an Android phone or on any computer. Nothing to install.
 The Windows apps do not run on a Mac.
 
 ### Measured on real hardware
-How much graphics-card memory each step of Episode Factory, Voice Factory and Photo Factory used, measured on our own 24 GB card against the room a smaller card leaves – and what is not measured yet: Measured on real hardware. Results on other PCs differ.
+How much graphics-card memory each step of Episode Factory, Voice Factory, Photo Factory and Legend Factory used, measured on our own 24 GB card against the room a smaller card leaves – and what is not measured yet: Measured on real hardware. Results on other PCs differ.
 
 ### Updates
 Every update is included. Updates arrive inside the app: open it and it offers the newer version. Your work and your settings are kept.
 
 ### Your plan
-- Subscribe from inside the app when the free days end – it unlocks by itself after paying.
+- Subscribe from inside the app when the free days end (Legend Factory: once buying opens – the app tells you the day) – it unlocks by itself after paying.
 - See your plan and the computer it runs on at My plan, with a code sent to the email you paid with.
 - Move to a new computer: open the app there and choose “Move your plan here”.
 - Change your card or cancel at local-factories.com/manage.
@@ -759,7 +964,7 @@ Address: https://local-factories.com/measured
 Help
 
 ## Measured on real hardware
-How much graphics-card memory each step of Episode Factory, Voice Factory and Photo Factory used when we measured it – and what is not measured yet.
+How much graphics-card memory each step of Episode Factory, Voice Factory, Photo Factory and Legend Factory used when we measured it – and what is not measured yet.
 
 ### How these were measured
 - Each figure is the most graphics-card memory one step of an app used: its own use of the card, read while it ran on our own laptop's 24 GB NVIDIA graphics card.
@@ -800,9 +1005,9 @@ A dub's editing step, nearly all on the card · 6 GB · 4,887 MiB of the 5,400 M
 A dub's step that finds who says each line by the lips, part of it in the PC's memory · 6 GB · 5,088 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
 Make music: a song written, made into sound and checked · 6, 8, 12, 16 and 20 GB · 4,597 MiB of the 5,400 MiB a 6 GB card leaves · 15 Dec 2026
 Design a voice · 6, 8, 12, 16 and 20 GB · 4,846 MiB of the 5,400 MiB a 6 GB card leaves · 29 Nov 2026
-Narration – Text to audio, Audio to audio and a dub's voice – loaded part by part, with its word check beside it · 8 GB · 2,945 MiB, our card held to 7,114 MiB – below the 7,400 MiB an 8 GB card leaves Measured in another of our apps, which runs this same step. · 16 Dec 2026
+Narration – Text to audio, Audio to audio and a dub's voice – loaded part by part, with its word check beside it · 8 GB · 2,945 MiB, our card held to 7,114 MiB – below the 7,400 MiB an 8 GB card leaves Measured in Legend Factory, which runs this same step. · 16 Dec 2026
 Narration – Text to audio, Audio to audio – then its word check, never both on the card at once · 8 GB, in a PC with less than 16 GB of memory · 6,819 MiB of the 7,400 MiB an 8 GB card leaves Measured in Episode Factory, which runs this same step. · 9 Dec 2026
-Narration – Text to audio, Audio to audio and a dub's voice – with its word check beside it · 12, 16 and 20 GB · 9,208 MiB, our card held to 11,114 MiB – below the 11,400 MiB a 12 GB card leaves Measured in another of our apps, which runs this same step. · 16 Dec 2026
+Narration – Text to audio, Audio to audio and a dub's voice – with its word check beside it · 12, 16 and 20 GB · 9,208 MiB, our card held to 11,114 MiB – below the 11,400 MiB a 12 GB card leaves Measured in Legend Factory, which runs this same step. · 16 Dec 2026
 Not measured yet on these card sizes:
 - Narration on RTX 20 and GTX 16 series cards
 - Audio to text in English
@@ -819,6 +1024,16 @@ Animate: one short clip · 8 GB · 5,807 MiB, our card held to 7,400 MiB – bel
 Animate: one short clip · 12 GB · 8,752 MiB, our card held to 11,400 MiB – below the 11,400 MiB a 12 GB card leaves · 14 Dec 2026
 Not measured yet on these card sizes:
 - Animate (16 GB and above)
+
+### Legend Factory
+Legend Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there.
+Step · Card sizes · Card memory used, at most · Measured
+Narration – Text to audio, Audio to audio and a dub's voice – loaded part by part, with its word check beside it · 6 GB · 3,086 MiB of the 5,400 MiB a 6 GB card leaves Measured in Voice Factory, which runs this same step. · 9 Dec 2026
+Audio to text, and a dub's listening step · 6 GB, 8 GB, 12 GB, 16 GB and above · 2,465 MiB of the 5,400 MiB a 6 GB card leaves Measured in Voice Factory, which runs this same step. · 9 Dec 2026
+Narration – Text to audio, Audio to audio and a dub's voice – loaded part by part, with its word check beside it · 8 GB · 2,945 MiB, our card held to 7,114 MiB – below the 7,400 MiB an 8 GB card leaves · 16 Dec 2026
+Narration – Text to audio, Audio to audio and a dub's voice – with its word check beside it · 12 GB, 16 GB and above · 9,208 MiB, our card held to 11,114 MiB – below the 11,400 MiB a 12 GB card leaves · 16 Dec 2026
+Not measured yet on these card sizes:
+- Narration on RTX 20 and GTX 16 series cards
 Not sure about your own PC? What each app needs, or write to support@local-factories.com.
 
 ---
@@ -830,7 +1045,7 @@ Address: https://local-factories.com/about
 Company
 
 ## About Local Factories
-Local Factories makes apps that do a studio's work on your own device. Episode Factory turns a written script into a finished, narrated long-form 4K film for your YouTube channel, with footage matched to the words, on your own Windows PC. Voice Factory turns any text into a checked narration with subtitles, and dubs videos into another language in the speakers' own voices, on your own Windows PC. Promo Factory turns your shop's photos, video clips or website into a finished video ad with music, made in the browser on your phone or computer. Photo Factory turns a few words, a story or an attached file into pictures with the same characters, edits your own photos and brings them to life, on your own Windows PC.
+Local Factories makes apps that do a studio's work on your own device. Episode Factory turns a written script into a finished, narrated long-form 4K film for your YouTube channel, with footage matched to the words, on your own Windows PC. Voice Factory turns any text into a checked narration with subtitles, and dubs videos into another language in the speakers' own voices, on your own Windows PC. Promo Factory turns your shop's photos, video clips or website into a finished video ad with music, made in the browser on your phone or computer. Photo Factory turns a few words, a story or an attached file into pictures with the same characters, edits your own photos and brings them to life, on your own Windows PC. Legend Factory turns a written story or your own recording into a finished film, with a narrator or every character in their own voice and pictures that move, on your own Windows PC.
 
 ### Who we are
 Local Factories is an independent software maker in the United Kingdom. Every app is designed, built and tested
@@ -842,7 +1057,7 @@ and a first answer arrives straight away.
 photos and files stay with you.
 - Nothing metered. Nothing per minute, per word or per picture. One plan for each app,
 monthly or yearly, unlimited.
-- Free to try first. Episode Factory, Voice Factory and Photo Factory are free for 7 days, with no email and no payment card. Making ads in Promo Factory is free, and Pro can be tried free for 7 days with no payment card.
+- Free to try first. Episode Factory, Voice Factory, Photo Factory and Legend Factory are free for 7 days, with no email and no payment card. Making ads in Promo Factory is free, and Pro can be tried free for 7 days with no payment card.
 - Your work stays yours. What you make is yours to publish, and we keep almost nothing about
 you.
 
