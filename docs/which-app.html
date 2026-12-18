@@ -6,7 +6,7 @@
 <script>/* the padlock for everyone: a visitor who arrives on the plain address is moved to the secure one, with the same campaign tags */
 if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location.hostname)) location.replace("https://local-factories.com" + location.pathname + location.search + location.hash);</script>
 <title>Which app for which job — Local Factories</title>
-<meta name="description" content="Which Local Factories app does which job: films from a script, narration and dubbing, pictures and photo edits, video ads for a shop.">
+<meta name="description" content="Which Local Factories app does which job: films from a script; narration, dubbing and speech to text; video ads for a shop; pictures and photo edits; films from a story.">
 <meta name="theme-color" content="#0a0c0f">
 <link rel="canonical" href="https://local-factories.com/which-app">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -16,7 +16,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
 <meta property="og:site_name" content="Local Factories">
 <meta property="og:url" content="https://local-factories.com/which-app">
 <meta property="og:title" content="Which app for which job — Local Factories">
-<meta property="og:description" content="Which Local Factories app does which job: films from a script, narration and dubbing, pictures and photo edits, video ads for a shop.">
+<meta property="og:description" content="Which Local Factories app does which job: films from a script; narration, dubbing and speech to text; video ads for a shop; pictures and photo edits; films from a story.">
 <meta property="og:image" content="https://local-factories.com/img/home-og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -93,7 +93,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   .sheet { display: none; border-top: 1px solid var(--line); background: #0d1014; max-height: calc(100vh - var(--bar)); overflow: auto; }
   .top.open .sheet { display: block; }
   .sheet .wrap { padding-top: 14px; padding-bottom: 22px; }
-  .sheet h4 { margin: 10px 12px 6px; color: var(--dim); font: 650 12px/1 var(--font); letter-spacing: .12em; text-transform: uppercase; }
+  .sheet .sheet-h { margin: 10px 12px 6px; color: var(--dim); font: 650 12px/1 var(--font); letter-spacing: .12em; text-transform: uppercase; }
   .sheet .rows { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 12px; }
   .sheet .plain { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 12px 0; }
   @media (max-width: 1180px) { .menu { display: none; } .menu-open { display: inline-flex; } }
@@ -331,7 +331,9 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   /* ---- the footer: the same on every page ---- */
   .site-foot { border-top: 1px solid var(--line); padding: 56px 0 46px; color: var(--muted); font-size: 14.5px; background: linear-gradient(180deg, rgba(255, 255, 255, .015), transparent 200px); }
   .foot { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 40px; }
-  .foot h4 { margin: 4px 0 14px; color: var(--text); font: 650 12.5px/1 var(--font); letter-spacing: .12em; text-transform: uppercase; }
+  .foot h2 { margin: 4px 0 14px; color: var(--text); font: 650 12.5px/1 var(--font); letter-spacing: .12em; text-transform: uppercase; text-wrap: wrap; }
+  /* (18 Dec 2026, the website check: headings jumped h1 -> h3 and h2 -> h4) a heading only a screen reader needs */
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
   .foot p { margin: 0 0 9px; }
   .foot .brand { margin-bottom: 14px; }
   .foot ul { list-style: none; margin: 0; padding: 0; }
@@ -539,7 +541,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   </div>
   <div class="sheet" id="menu-sheet">
     <div class="wrap">
-      <h4>Apps</h4>
+      <p class="sheet-h">Apps</p>
       <div class="rows">
 <a class="app-link" href="/episode-factory" data-goatcounter-click="menu-ef"><img src="/img/ef-icon.png" alt="" width="38" height="38"><span><b>Episode Factory</b><small>A script in, a narrated 4K film out</small></span></a>
 <a class="app-link" href="/voice-factory" data-goatcounter-click="menu-vf"><img src="/img/vf-icon.png" alt="" width="38" height="38"><span><b>Voice Factory</b><small>Any text in, a checked narration out</small></span></a>
@@ -561,11 +563,14 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   <p class="lead">Each app does one kind of work, start to finish. Find your job below.</p>
   <table class="need-table jobs-table">
     <thead><tr><th>You want</th><th>The app</th><th>You give it</th><th>You get</th></tr></thead>
-    <tbody><tr><th>A long narrated film for a YouTube channel</th><td data-label="The app"><a href="/episode-factory"><b>Episode Factory</b></a></td><td data-label="You give it">A script, a short clip of a voice and a free footage key</td><td data-label="You get">A finished 4K film with subtitles, chapters and the upload text</td></tr><tr><th>A narration or an audiobook</th><td data-label="The app"><a href="/voice-factory"><b>Voice Factory</b></a></td><td data-label="You give it">Your text or a book file, and a short clip of a voice</td><td data-label="You get">A checked narration with subtitles</td></tr><tr><th>A video in another language, in the same voices</th><td data-label="The app"><a href="/voice-factory"><b>Voice Factory</b></a></td><td data-label="You give it">The video, or a recording</td><td data-label="You get">The video dubbed line by line, over the same music</td></tr><tr><th>An interview or a podcast written out</th><td data-label="The app"><a href="/voice-factory"><b>Voice Factory</b></a></td><td data-label="You give it">The recording</td><td data-label="You get">The text, each line marked with who said it &ndash; as subtitles, Word or PDF</td></tr><tr><th>A voice without the music and the noise</th><td data-label="The app"><a href="/voice-factory"><b>Voice Factory</b></a></td><td data-label="You give it">A recording or a video</td><td data-label="You get">The voice alone, and the background</td></tr><tr><th>A song from your words</th><td data-label="The app"><a href="/voice-factory"><b>Voice Factory</b></a></td><td data-label="You give it">Your words and a few sentences about the music</td><td data-label="You get">Takes to choose from</td></tr><tr><th>Pictures for a story, with the same characters</th><td data-label="The app"><a href="/photo-factory"><b>Photo Factory</b></a></td><td data-label="You give it">A few words or the whole story</td><td data-label="You get">One picture for every paragraph, the same faces and places in each</td></tr><tr><th>Many pictures in one go</th><td data-label="The app"><a href="/photo-factory"><b>Photo Factory</b></a></td><td data-label="You give it">A plain file, one idea on each line</td><td data-label="You get">A picture for every line, in one set</td></tr><tr><th>A photo changed: something removed, replaced, expanded or cut out</th><td data-label="The app"><a href="/photo-factory"><b>Photo Factory</b></a></td><td data-label="You give it">The photo</td><td data-label="You get">The same photo with only that changed</td></tr><tr><th>Product photos without a studio</th><td data-label="The app"><a href="/photo-factory"><b>Photo Factory</b></a></td><td data-label="You give it">One photo of the product</td><td data-label="You get">Six scenes, the product kept as it is</td></tr><tr><th>An old family photo restored</th><td data-label="The app"><a href="/photo-factory"><b>Photo Factory</b></a></td><td data-label="You give it">The photo</td><td data-label="You get">The same photo restored &ndash; your original never changes</td></tr><tr><th>A photo that comes alive</th><td data-label="The app"><a href="/photo-factory"><b>Photo Factory</b></a></td><td data-label="You give it">A photo</td><td data-label="You get">A short, seamless loop, as a video or a GIF</td></tr><tr><th>A video ad for your shop</th><td data-label="The app"><a href="/promo-factory/"><b>Promo Factory</b></a></td><td data-label="You give it">Your shop's photos or video clips, or its web address</td><td data-label="You get">A video ad, made in your browser</td></tr></tbody>
+    <tbody><tr><th>A long narrated film for a YouTube channel</th><td data-label="The app"><a href="/episode-factory"><b>Episode Factory</b></a></td><td data-label="You give it">A script, a short clip of a voice and a free footage key</td><td data-label="You get">A finished 4K film with subtitles, chapters and the upload text</td></tr><tr><th>A film from a story, with a narrator or a voice for every character</th><td data-label="The app"><a href="/legend-factory"><b>Legend Factory</b></a></td><td data-label="You give it">The story &ndash; written, pasted or attached &ndash; or your own recording of it</td><td data-label="You get">A finished film with pictures that move and the same faces in every scene, wide or tall</td></tr><tr><th>A narration or an audiobook</th><td data-label="The app"><a href="/voice-factory"><b>Voice Factory</b></a></td><td data-label="You give it">Your text or a book file, and a short clip of a voice</td><td data-label="You get">A checked narration with subtitles</td></tr><tr><th>A video in another language, in the same voices</th><td data-label="The app"><a href="/voice-factory"><b>Voice Factory</b></a></td><td data-label="You give it">The video, or a recording</td><td data-label="You get">The video dubbed line by line, over the same music</td></tr><tr><th>An interview or a podcast written out</th><td data-label="The app"><a href="/voice-factory"><b>Voice Factory</b></a></td><td data-label="You give it">The recording</td><td data-label="You get">The text, each line marked with who said it &ndash; as subtitles, Word or PDF</td></tr><tr><th>A voice without the music and the noise</th><td data-label="The app"><a href="/voice-factory"><b>Voice Factory</b></a></td><td data-label="You give it">A recording or a video</td><td data-label="You get">The voice alone, and the background</td></tr><tr><th>A song from your words</th><td data-label="The app"><a href="/voice-factory"><b>Voice Factory</b></a></td><td data-label="You give it">Your words and a few sentences about the music</td><td data-label="You get">Takes to choose from</td></tr><tr><th>Pictures for a story, with the same characters</th><td data-label="The app"><a href="/photo-factory"><b>Photo Factory</b></a></td><td data-label="You give it">A few words or the whole story</td><td data-label="You get">One picture for every paragraph, the same faces and places in each</td></tr><tr><th>Many pictures in one go</th><td data-label="The app"><a href="/photo-factory"><b>Photo Factory</b></a></td><td data-label="You give it">A plain file, one idea on each line</td><td data-label="You get">A picture for every line, in one set</td></tr><tr><th>A photo changed: something removed, replaced, expanded or cut out</th><td data-label="The app"><a href="/photo-factory"><b>Photo Factory</b></a></td><td data-label="You give it">The photo</td><td data-label="You get">The same photo with only that changed</td></tr><tr><th>Product photos without a studio</th><td data-label="The app"><a href="/photo-factory"><b>Photo Factory</b></a></td><td data-label="You give it">One photo of the product</td><td data-label="You get">Six scenes, the product kept as it is</td></tr><tr><th>An old family photo restored</th><td data-label="The app"><a href="/photo-factory"><b>Photo Factory</b></a></td><td data-label="You give it">The photo</td><td data-label="You get">The same photo restored &ndash; your original never changes</td></tr><tr><th>A photo that comes alive</th><td data-label="The app"><a href="/photo-factory"><b>Photo Factory</b></a></td><td data-label="You give it">A photo</td><td data-label="You get">A short, seamless loop, as a video or a GIF</td></tr><tr><th>A video ad for your shop</th><td data-label="The app"><a href="/promo-factory/"><b>Promo Factory</b></a></td><td data-label="You give it">Your shop's photos or video clips, or its web address</td><td data-label="You get">A video ad, made in your browser</td></tr></tbody>
   </table>
 
   <h2 id="film-or-narration">A finished film, or only its narration?</h2>
   <p>Episode Factory makes the whole film: narration, footage and render. Voice Factory makes the narration on its own &ndash; for a film you edit yourself, a podcast, a book or a course &ndash; plus dubbing, speech to text and music. They are separate plans.</p>
+
+  <h2 id="script-or-story">A film from a script, or from a story?</h2>
+  <p>Episode Factory makes a long narrated film from a script, with real footage matched to the words &ndash; for a YouTube channel. Legend Factory makes a film from a story, with pictures painted for it that move, the same faces in every scene, and a narrator or every character in their own voice. They are separate plans.</p>
 
   <h2 id="needs">Which apps run on my PC?</h2>
   <table class="need-table mine-table">
@@ -585,7 +590,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
       <p><a href="mailto:support@local-factories.com">support@local-factories.com</a></p>
     </div>
     <div>
-      <h4>Apps</h4>
+      <h2>Apps</h2>
       <ul>
         <li><a href="/episode-factory">Episode Factory</a></li>
         <li><a href="/voice-factory">Voice Factory</a></li>
@@ -597,7 +602,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
       </ul>
     </div>
     <div>
-      <h4>Help</h4>
+      <h2>Help</h2>
       <ul>
         <li><a href="/pricing">Pricing</a></li>
         <li><a href="/help">Help and install</a></li>
@@ -607,7 +612,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
       </ul>
     </div>
     <div>
-      <h4>Company</h4>
+      <h2>Company</h2>
       <ul>
         <li><a href="/about">About</a></li>
         <li><a href="/terms">Terms and refunds</a></li>
