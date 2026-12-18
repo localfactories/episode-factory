@@ -106,7 +106,7 @@ Anything else: support@local-factories.com · Help and install
 No – each app is its own plan. Episode Factory is £18.99 a month or £149 a year; Voice Factory is £8.99 a month or £69 a year; Promo Factory is free to make ads, and its Pro plan is £4.99 a month or £29.99 a year after a free week; Photo Factory is £4.99 a month or £29.99 a year; Legend Factory will be £18.99 a month or £149 a year once buying opens. Every price includes tax, and each plan can be cancelled at any time. Every plan side by side.
 
 #### What goes online?
-Episode Factory, Voice Factory, Photo Factory and Legend Factory go online to install, to fetch their updates and to check your plan. Episode Factory also searches the footage libraries with a few words from your script (never the script) and downloads the clips. Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer. Captions are written on your device too. It fetches only the music you choose, the part that writes captions (downloaded once, the first time you add them) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether this device's free Pro week was used, with a scrambled code of the device – never your photos, voice or ads. Privacy says what we keep, and for how long.
+Episode Factory, Voice Factory, Photo Factory and Legend Factory go online to install, to fetch their updates and to check your plan. Episode Factory also searches the footage libraries with a few words from your script (never the script) and downloads the clips. Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer. Captions are written on your device too. It fetches only the music you choose, the part that writes captions (downloaded once, the first time you add them) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether your free Pro week was used – never your photos, voice or ads. Privacy says what we keep, and for how long.
 
 #### How do I install a Windows app?
 Press Download free on your Windows PC: Episode Factory is a zip of about 21 MB; Voice Factory is a zip of about 15 MB; Photo Factory is a zip of about 9 MB; Legend Factory is a zip of about 63 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs (the room each app takes is above) and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. Windows shows it for a new app it does not know yet: ours come from a small maker and are not in the Microsoft Store yet. Episode Factory, Voice Factory, Photo Factory and Legend Factory are coming to the Microsoft Store: from there each installs with one click, with no zip to unpack and no blue box. The first start still fetches what your card needs. More on Help and install.
@@ -716,7 +716,7 @@ The download is a zip of about 63 MB. Right-click the zip, choose Extract All, t
 Internet
 For the install and to check your plan. Your stories, your voice and your photos never leave your machine.
 Latest version
-Legend Factory 1.0.0, 18 December 2026. Updates arrive inside the app; your work and settings are kept.
+Legend Factory 1.0.1, 18 December 2026. Updates arrive inside the app; your work and settings are kept.
 One plan
 
 ### Price
@@ -848,7 +848,7 @@ Our Windows apps do their work on your own computer; many tools of this kind do 
 - Your scripts, voices or photos should stay on your own computer.
 
 ### Promo Factory: in between
-Promo Factory works in Chrome or Edge on an Android phone or on any computer: nothing to install and no graphics card needed. Even so, your photos, your voice and the ads you make stay on your phone or computer. Captions are written on your device too. It fetches only the music you choose, the part that writes captions (downloaded once, the first time you add them) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether this device's free Pro week was used, with a scrambled code of the device – never your photos, voice or ads.
+Promo Factory works in Chrome or Edge on an Android phone or on any computer: nothing to install and no graphics card needed. Even so, your photos, your voice and the ads you make stay on your phone or computer. Captions are written on your device too. It fetches only the music you choose, the part that writes captions (downloaded once, the first time you add them) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether your free Pro week was used – never your photos, voice or ads.
 Every app can be tried free first: which app for which job · prices.
 
 ---
@@ -936,7 +936,7 @@ App · System · Graphics card · Download · Room on the drive · Latest versio
 Episode Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 21 MB · About 25 GB, plus about 55 GB free while a film renders · 3.8.9 · 17 December 2026
 Voice Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 15 MB · About 18 GB · 1.7.2 · 17 December 2026
 Photo Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 9 MB · About 45 to 65 GB · 1.1.1 · 17 December 2026
-Legend Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 63 MB · – · 1.0.0 · 18 December 2026
+Legend Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 63 MB · – · 1.0.1 · 18 December 2026
 Promo Factory · Chrome or Edge on an Android phone or on any computer. Nothing to install.
 The Windows apps do not run on a Mac.
 
@@ -1026,7 +1026,7 @@ Not measured yet on these card sizes:
 - Animate (16 GB and above)
 
 ### Legend Factory
-Legend Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.0.0).
+Legend Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.0.1).
 Step · Card sizes · Card memory used, at most · Measured
 Narration – Text to audio, Audio to audio and a dub's voice – loaded part by part, with its word check beside it · 6 GB · 3,086 MiB of the 5,400 MiB a 6 GB card leaves Measured in Voice Factory, which runs this same step. · 9 Dec 2026
 Audio to text, and a dub's listening step · 6 GB, 8 GB, 12 GB, 16 GB and above · 2,465 MiB of the 5,400 MiB a 6 GB card leaves Measured in Voice Factory, which runs this same step. · 9 Dec 2026
@@ -1084,16 +1084,16 @@ Address: https://local-factories.com/privacy
 Company
 
 ## Privacy
-Last updated 15 December 2026
-We keep almost nothing about you. Our apps do their work on your own device: your scripts, voices,
-photos, recordings and finished work stay with you and never come to us.
+Last updated 18 December 2026
+We keep almost nothing about you. Our apps do their work on your own device: your scripts, stories,
+voices, photos, recordings and finished work stay with you and never come to us.
 For the work itself, Episode Factory searches the footage libraries with a few words from your script (never the
-script). Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer. Captions are written on your device too. It fetches only the music you choose, the part that writes captions (downloaded once, the first time you add them) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether this device's free Pro week was used, with a scrambled code of the device – never your photos, voice or ads. Your shop's page is read for you and handed straight back – we keep nothing of it.
+script). Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer. Captions are written on your device too. It fetches only the music you choose, the part that writes captions (downloaded once, the first time you add them) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether your free Pro week was used – never your photos, voice or ads. Your shop's page is read for you and handed straight back – we keep nothing of it. Voice Factory, Photo Factory and Legend Factory send nothing of your work anywhere: your words,
+stories, voices, photos, songs and films are made and kept on your PC.
 
 ### What we keep, and why
-- If you only try our apps – nothing with your name or email in it: only a scrambled code
-made from your computer or device, which cannot be turned back into anything about you, so each free week is given
-once.
+- If you only try our apps – nothing that tells us who you are; only what keeps each free
+trial fair.
 - If you subscribe – the email you paid with and your plan's details, so your plan works
 and your payment is right.
 - When you agree to our terms – which version you agreed to and when. It is kept with your
@@ -1102,10 +1102,10 @@ free trial or your plan, and removed with it.
 price and whether it is monthly or yearly; and which emails about your plan we sent you (what you bought,
 reminders that it is running, that it has ended) and on which day. It is kept with your plan and removed with
 it.
-- When you ask for a 6-digit code – on My plan or with Move your plan here: the code, kept
-scrambled, only until it is used or runs out.
-- To stop misuse – counts of the requests that come from each internet address, kept only
-as a scrambled code that cannot be turned back into the address.
+- When you ask for a 6-digit code – on My plan or with Move your plan here: the code, only
+until it is used or runs out.
+- To stop misuse – only what keeps the service safe and fair for everyone, and nothing that
+tells us who you are.
 - If you write to us – your message, so we can answer you. An automatic assistant sends a
 first answer straight away, and a person reads every message.
 That is all. It is used only to make sure payments are correct, to keep your plan working and to
@@ -1120,10 +1120,8 @@ reach us. Change your card or cancel any time at local-factories.com/manage.
 - Your plan's details: while it runs. 180 days after it ends, your email and details are removed by
 themselves.
 - The amounts you paid: six years, because the law asks us to keep our accounts.
-- The scrambled code that keeps a free trial fair: two years, then it is forgotten.
+- What keeps free trials fair and stops misuse: two years at most, then it is forgotten.
 - A 6-digit code: 15 minutes at most. A visit to My plan: 30 minutes.
-- The counts of requests from an internet address: forgotten by themselves within a day; the count of free
-weeks started from one address, after 40 days.
 - Your messages to us: the automatic assistant keeps nothing of a question once it has answered it. The email
 itself stays in our mailbox only while we need it to help you.
 - A problem you report: your own words and your email address are kept with it, only so we can fix it and tell
@@ -1161,17 +1159,17 @@ Address: https://local-factories.com/terms
 Company
 
 ## Terms and refunds
-Last updated 15 December 2026
+Last updated 18 December 2026
 The short version: try every app free first, pay monthly or yearly if you keep it, and cancel any
 time. We do not refund a change of mind or time you did not use – the free trial is there so you know before
 you pay. If something is faulty, we put it right or refund you.
 
 ### Agreeing to these terms
 Every app shows these points before you start and asks you to agree. If the terms change in a way that matters, the
-app asks again. These are the terms of 7 December 2026. Photo Factory, the yearly plans, what your PC needs and the rules for songs were added on 15 December 2026.
+app asks again. These are the terms of 7 December 2026. Photo Factory, Legend Factory, the yearly plans, what your PC needs and the rules for songs were added on 18 December 2026.
 
 ### The free trial
-- Episode Factory, Voice Factory and Photo Factory: 7 days free, with no payment card and no email. The days
+- Episode Factory, Voice Factory, Photo Factory and Legend Factory: 7 days free, with no payment card and no email. The days
 start by themselves the first time you open the program on your PC. When they end, the program tells you, and you
 can subscribe from inside it.
 - Promo Factory: making ads is free. Pro can be tried free for 7 days, once per device and per person, with no payment card. To keep Pro after the 7 days, add a card from the email you get when they start; without one, Pro simply stops and nothing is charged.
@@ -1209,14 +1207,14 @@ country where you live – we refund you as that law requires.
 Write to support@local-factories.com and we answer directly.
 
 ### One device at a time
-Each subscription runs on one computer (Episode Factory, Voice Factory, Photo Factory) or one device (Promo Factory Pro) at a time.
+Each subscription runs on one computer (Episode Factory, Voice Factory, Photo Factory, Legend Factory) or one device (Promo Factory Pro) at a time.
 Setting a program up again on the same computer needs nothing – it carries on by itself. To move to a different
 computer or device, open the app there and choose Move your plan here: type the email you paid with,
 then the 6-digit code that arrives (it works for 15 minutes). A plan can move three times a month; for anything more,
 write to support@local-factories.com.
 
 ### What you need
-- Episode Factory, Voice Factory and Photo Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM. They do not run on a Mac.
+- Episode Factory, Voice Factory, Photo Factory and Legend Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM. They do not run on a Mac.
 - Promo Factory: Chrome or Edge on an Android phone or on any computer.
 
 ### Using the apps fairly
@@ -1300,4 +1298,4 @@ Address: https://local-factories.com/promo-factory/
 
 (Its page is the app itself, in the browser.)
 
-Promo Factory turns your shop's photos, video clips or website into a finished video ad with music, made in the browser on your phone or computer. Runs in Chrome or Edge on an Android phone or on any computer. Nothing to install. Making ads is free; Promo Factory Pro is £4.99 a month or £29.99 a year, tax included, and can be tried free for 7 days with no payment card (£1.99 a month or £11.99 a year in countries the World Bank does not class as high income). Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer. Captions are written on your device too. It fetches only the music you choose, the part that writes captions (downloaded once, the first time you add them) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether this device's free Pro week was used, with a scrambled code of the device – never your photos, voice or ads.
+Promo Factory turns your shop's photos, video clips or website into a finished video ad with music, made in the browser on your phone or computer. Runs in Chrome or Edge on an Android phone or on any computer. Nothing to install. Making ads is free; Promo Factory Pro is £4.99 a month or £29.99 a year, tax included, and can be tried free for 7 days with no payment card (£1.99 a month or £11.99 a year in countries the World Bank does not class as high income). Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer. Captions are written on your device too. It fetches only the music you choose, the part that writes captions (downloaded once, the first time you add them) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether your free Pro week was used – never your photos, voice or ads.
