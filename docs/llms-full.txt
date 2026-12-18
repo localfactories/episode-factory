@@ -203,7 +203,7 @@ Clean speech in the voice you want – yours, or one you have the rights to.
 Internet
 For the install, for fetching clips and for a short check of your plan when you press Run. The narration and the render never leave your machine.
 Latest version
-Episode Factory 3.8.9, 17 December 2026. Updates arrive inside the app; your work and settings are kept.
+Episode Factory 3.9.0, 18 December 2026. Updates arrive inside the app; your work and settings are kept.
 One plan
 
 ### Price
@@ -316,6 +316,14 @@ See it
 ### More tools in the same studio
 Every picture below is Voice Factory's own window, after a real run.
 
+#### Edit your voice – the last take kept
+Drop your own recording. Every sentence you said again keeps only its last take; slips, “um” and long pauses go; noise, hum and the room go, and the voice is levelled for YouTube, a podcast or an audiobook. Auto does it all – Manual shows every cut, and each one can be put back with one click.
+- Auto · Manual
+- Last take kept
+- Audiobook check
+- Undo · Redo
+- WAV · FLAC · MP3 · SRT
+
 #### Dub a video – in the same voices
 Drop a video. Every line is heard, translated and said again in the voice of the person who said it, at the moment they said it, over the same music. A recording with no video works too.
 - Every line checked
@@ -381,6 +389,7 @@ Already using it? Subscribe from inside the app – Setup, “Your plan”. Your
 - Every tool in the studio included
 - Moods: excited, enthusiastic, sad, horror and more
 - Your voice sample cleaned of hiss and hum by itself
+- Edit your voice: retakes, um and long pauses cut by themselves
 - Every update included
 - One machine at a time
 - Support by email
@@ -552,7 +561,7 @@ The download is a zip of about 9 MB. Right-click the zip, choose Extract All, th
 Internet
 For the install and to check your plan.
 Latest version
-Photo Factory 1.1.1, 17 December 2026. Updates arrive inside the app; your work and settings are kept.
+Photo Factory 1.1.2, 18 December 2026. Updates arrive inside the app; your work and settings are kept.
 One plan
 
 ### Price
@@ -954,15 +963,15 @@ Episode Factory, Voice Factory, Photo Factory and Legend Factory are coming to t
 ### Will it run on my PC?
 Open Task Manager → Performance → GPU and read “Dedicated GPU memory”. That number is your graphics card's memory.
 App · System · Graphics card · Download · Room on the drive · Latest version
-Episode Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 21 MB · About 25 GB, plus about 55 GB free while a film renders · 3.8.9 · 17 December 2026
+Episode Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 21 MB · About 25 GB, plus about 55 GB free while a film renders · 3.9.0 · 18 December 2026
 Voice Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 15 MB · About 18 GB · 1.7.2 · 17 December 2026
-Photo Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 9 MB · About 45 to 65 GB · 1.1.1 · 17 December 2026
+Photo Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 9 MB · About 45 to 65 GB · 1.1.2 · 18 December 2026
 Legend Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 64 MB · About 55 GB · 1.0.4 · 18 December 2026
 Promo Factory · Chrome or Edge on an Android phone or on any computer. Nothing to install.
 The Windows apps do not run on a Mac.
 
 ### Measured on real hardware
-How much graphics-card memory each step of Episode Factory, Voice Factory, Photo Factory and Legend Factory used, measured on our own 24 GB card against the room a smaller card leaves – and what is not measured yet: Measured on real hardware. Results on other PCs differ.
+How much graphics-card memory each step of Episode Factory, Voice Factory, Photo Factory and Legend Factory used, measured on our own card against the room a smaller card leaves – and what is not measured yet: Measured on real hardware. Results on other PCs differ.
 
 ### Updates
 Every update is included. Updates arrive inside the app: open it and it offers the newer version. Your work and your settings are kept.
@@ -988,14 +997,14 @@ Help
 How much graphics-card memory each step of Episode Factory, Voice Factory, Photo Factory and Legend Factory used when we measured it – and what is not measured yet.
 
 ### How these were measured
-- Each figure is the most graphics-card memory one step of an app used: its own use of the card, read while it ran on our own laptop's 24 GB NVIDIA graphics card.
-- Beside it is the room a smaller card leaves for an app: 5,400 MiB on a 6 GB card, 7,400 MiB on an 8 GB card and 11,400 MiB on a 12 GB card. So each figure is measured on our 24 GB card against the room a smaller card leaves – not tested on a real card of that size.
+- Each figure is the most graphics-card memory one step of an app used: its own use of the card, read while it ran on our own NVIDIA graphics card.
+- Beside it is the room a smaller card leaves for an app: 5,400 MiB on a 6 GB card, 7,400 MiB on an 8 GB card and 11,400 MiB on a 12 GB card. So each figure is measured on our card against the room a smaller card leaves – not tested on a real card of that size.
 - Where it says “held”, our card was held down to a smaller card's room while the step ran.
 - Each step was measured on its own: no card size is measured whole yet.
 - Results on other PCs differ: another card, its driver and the programs open beside the app all play a part.
 
 ### Episode Factory
-Episode Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 3.8.9).
+Episode Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 3.9.0).
 Step · Card sizes · Card memory used, at most · Measured
 Planning and checking the footage, part of it in the PC's memory · 6 GB · 5,127 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
 Narration, loaded part by part, with its word check beside it · 6 GB; 12 GB, in a PC with 16 GB of memory · 3,074 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
@@ -1017,7 +1026,7 @@ A 1 h 54 min 19 s film in 4K took 3 h 07 min: one film, first run, press to fini
 Voice Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.7.2).
 Step · Card sizes · Card memory used, at most · Measured
 Narration – Text to audio, Audio to audio and a dub's voice – loaded part by part, with its word check beside it · 6 GB · 3,086 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
-Audio to text, and a dub's listening step · 6, 8, 12, 16 and 20 GB · 2,465 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
+Audio to text, and a dub's listening step · 6, 8, 12, 16 and 20 GB · 2,466 MiB, our card held to the 5,400 MiB a 6 GB card leaves · 18 Dec 2026
 Clean audio, and a dub's step that lifts the voices off the music · 6, 8, 12, 16 and 20 GB · 2,628 MiB of the 5,400 MiB a 6 GB card leaves · 15 Dec 2026
 Translation, and a dub's translating step · 6, 8, 12, 16 and 20 GB · 1,355 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
 A dub's step that finds the songs · 6, 8, 12, 16 and 20 GB · 751 MiB of the 5,400 MiB a 6 GB card leaves · 9 Dec 2026
@@ -1038,7 +1047,7 @@ Not measured yet on these card sizes:
 - One whole dub from start to finish with the settings for 6 GB and larger cards
 
 ### Photo Factory
-Photo Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.1.1).
+Photo Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.1.2).
 Step · Card sizes · Card memory used, at most · Measured
 Writing what each picture shows, from your words · 6 GB · 4,451 MiB, our card held to 5,114 MiB – below the 5,400 MiB a 6 GB card leaves Measured in Legend Factory, which runs this same step. · 16 Dec 2026
 Painting a picture, and Remove · 6 GB · 1,815 MiB, our card held to the 3,400 MiB a 4 GB card leaves Measured within a 4 GB card's room – 6 GB cards have more. · 14 Dec 2026
@@ -1059,7 +1068,7 @@ Not measured yet on these card sizes:
 Legend Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.0.4).
 Step · Card sizes · Card memory used, at most · Measured
 The voice, loaded part by part, with its word check beside it · 6 GB · 3,086 MiB of the 5,400 MiB a 6 GB card leaves Measured in Voice Factory, which runs this same step. · 9 Dec 2026
-Your own recording written out · 6 GB, 8 GB, 12 GB, 16 GB and above · 2,465 MiB of the 5,400 MiB a 6 GB card leaves Measured in Voice Factory, which runs this same step. · 9 Dec 2026
+Your own recording written out · 6 GB, 8 GB, 12 GB, 16 GB and above · 2,466 MiB, our card held to the 5,400 MiB a 6 GB card leaves Measured in Voice Factory, which runs this same step. · 18 Dec 2026
 Writing each scene of the story: who is in it, and where · 6 GB · 4,451 MiB, our card held to 5,114 MiB – below the 5,400 MiB a 6 GB card leaves · 16 Dec 2026
 Painting the scenes, the same faces in each · 6 GB · 2,431 MiB, our card held to the 3,400 MiB a 4 GB card leaves Measured within a 4 GB card's room – 6 GB cards have more. Measured in Photo Factory, which runs this same step. · 15 Dec 2026
 The voice, loaded part by part, with its word check beside it · 8 GB · 2,945 MiB, our card held to 7,114 MiB – below the 7,400 MiB an 8 GB card leaves · 16 Dec 2026
