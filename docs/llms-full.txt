@@ -733,7 +733,7 @@ The download is a zip of about 63 MB. Right-click the zip, choose Extract All, t
 Internet
 For the install and to check your plan. Your stories, your voice and your photos never leave your machine.
 Latest version
-Legend Factory 1.0.2, 18 December 2026. Updates arrive inside the app; your work and settings are kept.
+Legend Factory 1.0.3, 18 December 2026. Updates arrive inside the app; your work and settings are kept.
 One plan
 
 ### Price
@@ -957,7 +957,7 @@ App · System · Graphics card · Download · Room on the drive · Latest versio
 Episode Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 21 MB · About 25 GB, plus about 55 GB free while a film renders · 3.8.9 · 17 December 2026
 Voice Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 15 MB · About 18 GB · 1.7.2 · 17 December 2026
 Photo Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 9 MB · About 45 to 65 GB · 1.1.1 · 17 December 2026
-Legend Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 63 MB · About 55 GB · 1.0.2 · 18 December 2026
+Legend Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 63 MB · About 55 GB · 1.0.3 · 18 December 2026
 Promo Factory · Chrome or Edge on an Android phone or on any computer. Nothing to install.
 The Windows apps do not run on a Mac.
 
@@ -1056,7 +1056,7 @@ Not measured yet on these card sizes:
 - Animate (16 GB and above)
 
 ### Legend Factory
-Legend Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.0.2).
+Legend Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.0.3).
 Step · Card sizes · Card memory used, at most · Measured
 The voice, loaded part by part, with its word check beside it · 6 GB · 3,086 MiB of the 5,400 MiB a 6 GB card leaves Measured in Voice Factory, which runs this same step. · 9 Dec 2026
 Your own recording written out · 6 GB, 8 GB, 12 GB, 16 GB and above · 2,465 MiB of the 5,400 MiB a 6 GB card leaves Measured in Voice Factory, which runs this same step. · 9 Dec 2026
