@@ -1,18 +1,18 @@
 {
   "product": "VoiceFactory",
-  "version": "1.7.2",
-  "date": "2026-12-17",
-  "applies_from": "",
-  "file": "VoiceFactory_update_1.7.2_2026-12-17.7z",
+  "version": "1.7.3",
+  "date": "2026-12-18",
+  "applies_from": "1.7.3",
+  "file": "VoiceFactory_update_1.7.3_2026-12-18.7z",
   "format": "7z",
-  "zip": "VoiceFactory_1.7.2_2026-12-17.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.7.2_2026-12-17.7z",
-  "size": 15325587,
-  "sha256": "98a2c097e4087b3f4a90a2faeb57bbe2a6742b85471f919311498a6b4f23410f",
-  "notes": "New moods: Enthusiastic, Sad and Horror. Your voice sample is cleaned by itself: hiss and hum go, and the level is set right. Every voice starts 10 to 25 seconds sooner. Long texts are split into shorter pieces, so no sentence is rushed. The rules for songs are shown once before your first song.",
+  "zip": "VoiceFactory_1.7.3_2026-12-18.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.7.3_2026-12-18.7z",
+  "size": 15959251,
+  "sha256": "fb241b0d79cc09de602b118d9c47e2011b8c39c110da6ca218bcc211886939c6",
+  "notes": "New: Edit your voice - your own recording finished by itself: every sentence you said again keeps only its last take, um and long pauses cut, noise, hum and the room taken out, levelled for YouTube, podcasts or audiobooks; Auto, or Manual with every cut changeable and undo; fix a word in your own voice. Plain messages in every language, and updates now install correctly on every copy.",
   "python": [
     "3.12",
     "3.14"
   ],
-  "signature": "6efa405f5a72ebca32897ec81700c4e623dbf22501c8af4084f0ed0610b931f6e8a3d25877d7fd7a00277b03ffc33bcec023546397852997e74c9e5714e139129c56cdf27e10b3f880900cbbfa6fae27d766046edaa25ec3948fb2bdae173df47d22b7991f7dfa8d60398a6b137b81d8a5138b77283cc2f662c3cfd460ec32ef13b41398b4d5b85ae470172352c1aad70a1358351195e543dab893f186dc5cc6cb6cc2538aa4b493e1b6298a1853d9cd236fa1417c3d9bee519f6fb1c85e2a5768a6810fafc2395a147c631341c0e2f0f6e5fae4df95cd9c626414381127f0c6567af0af793e4db51ff0610c51fb27f5b6f6a431af52d30f2bd606c90073a194"
+  "signature": "2bdd5eba9f83aa2578fd825437440a54e1b774b2878438098851480dce6da4a3e611fba464d770dc7f9ae5b5d207f61616f1cb706c31c63b556062d9ba1f35d2214a0418ef0ee35b421267931c63a8d7e590605c8f2d23cbfeacd5a6187245131d6053eac54f248e2282030ff59bb945313353a3e79d2a9f06daf22f43f241bda25b84eb3d6fbe0dfe5c00a9f3fa21cb199a98887f02c94de9d94487519b885ae67654ac5be942f27b95a81cac476d897f2e03ef807a865be813657263f3032a764c283667b91038d3dfc57ed1833411252baaf48f0865f96d506dd794be1e17de6b15e4ca56ea82ba5dac0732cec4d0ddb65b7a528e5bd48b7f8852505a0915"
 }
