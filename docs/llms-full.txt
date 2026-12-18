@@ -629,7 +629,7 @@ Legend Factory turns a story or your own recording into a finished film, with a 
 - The same faces and places in every scene
 - Effects and sounds the story asks for
 It downloads straight away – no email, no payment card. Buying opens soon: £18.99 a month or £149 a year, tax included.
-Some of the effects it adds by itself, each from the story's own words, with its sound.
+The demo: everything it does in just over a minute – every voice and picture in it made with Legend Factory.
 Needs: a Windows PC with an NVIDIA RTX card (20 series or newer), 6 GB of VRAM or higher, and 16 GB of RAM – details below. It does not run on a Mac. Not sure? Open Task Manager → Performance → GPU and read “Dedicated GPU memory”.
 Any story written, pasted, attached - or your own recording
 5 languages: English, Arabic, Spanish, Chinese and Japanese

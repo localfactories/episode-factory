@@ -531,16 +531,16 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
       <ul class="points"><li><svg class="ico"><use href="#i-check"/></svg>A narrator, or every character in their own voice</li><li><svg class="ico"><use href="#i-check"/></svg>The same faces and places in every scene</li><li><svg class="ico"><use href="#i-check"/></svg>Effects and sounds the story asks for</li></ul>
       <div class="actions">
         <a class="btn btn-primary" href="https://local-factories.com/legend-factory/download" data-app="LegendFactory" data-card="an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM" data-goatcounter-click="legend-trial-hero"><svg class="ico"><use href="#i-download"/></svg><span class="dl-label">Download free<span class="dl-more"> &ndash; 7 days, no card</span></span></a>
-        <a class="btn btn-ghost" href="#demo" data-goatcounter-click="legend-demo-button" onclick="playDemo(); return false;"><svg class="ico solid"><use href="#i-play"/></svg>See the effects</a>
+        <a class="btn btn-ghost" href="#demo" data-goatcounter-click="legend-demo-button" onclick="playDemo(); return false;"><svg class="ico solid"><use href="#i-play"/></svg>Watch the demo</a>
       </div>
       <p class="reassure" data-phone-note="On a phone? Legend Factory runs on a Windows PC &ndash; the button sends this page to your PC. Buying opens soon: £18.99 a month or £149 a year, tax included.">It downloads straight away &ndash; no email, no payment card. Buying opens soon: £18.99 a month or £149 a year, tax included.</p>
     </div>
     <div class="wrap hero-stage">
       <figure>
         <div class="frame">
-          <a class="player" id="demo" href="/img/legend-effects.mp4" data-goatcounter-click="legend-demo-thumbnail" onclick="playDemo(); return false;" aria-label="Play the demo"><img src="/img/legend-poster.jpg" alt="A dragon breathing fire over a valley, one of the effects Legend Factory adds by itself from a story's words" width="1280" height="720" fetchpriority="high"><span class="play" style="left:50%;top:50%"><svg class="ico solid"><use href="#i-play"/></svg></span></a>
+          <a class="player" id="demo" href="https://youtu.be/mVBeZsMYAP8" data-goatcounter-click="legend-demo-thumbnail" onclick="playDemo(); return false;" aria-label="Play the demo"><img src="/img/legend-poster.jpg" alt="Legend Factory demo: a grandmother hands a boy the matches at a lighthouse in a storm - a film made from a short story, every character in their own voice" width="1280" height="720" fetchpriority="high"><span class="play" style="left:50%;top:50%"><svg class="ico solid"><use href="#i-play"/></svg></span></a>
         </div>
-        <figcaption>Some of the effects it adds by itself, each from the story's own words, with its sound.</figcaption>
+        <figcaption>The demo: everything it does in just over a minute &ndash; every voice and picture in it made with Legend Factory.</figcaption>
       </figure>
       
       <div class="needs"><svg class="ico"><use href="#i-monitor"/></svg><div><b>Needs:</b> a Windows PC with an NVIDIA RTX card (20 series or newer), 6 GB of VRAM or higher, and 16 GB of RAM &ndash; <a href="#need">details below</a>. It does not run on a Mac. <span>Not sure? Open Task Manager &rarr; Performance &rarr; GPU and read &ldquo;Dedicated GPU memory&rdquo;.</span></div></div>
@@ -779,15 +779,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     p.removeAttribute("href"); p.onclick = null; p.style.cursor = "default";
     document.addEventListener("visibilitychange", function () { if (document.hidden) v.pause(); });
   }
-  // the demo plays here, on the page: the picture is swapped for the demo itself only when pressed
-  function playDemo() {
-    var p = document.getElementById("demo");
-    if (!p || p.querySelector("video")) return;
-    var v = document.createElement("video");
-    v.src = "/img/legend-effects.mp4"; v.controls = true; v.autoplay = true; v.playsInline = true;
-    v.setAttribute("poster", "/img/legend-poster.jpg");
-    p.replaceChildren(v); p.removeAttribute("href"); p.onclick = null; p.style.cursor = "default";
-  }
+  function playDemo() { playIn(document.getElementById("demo"), "mVBeZsMYAP8", "Legend Factory demo"); }
   // the bar: the Apps panel opens on a press too (a touch screen has no hover); below 1180 px the Menu sheet
   (function () {
     var bar = document.getElementById("top-bar");
