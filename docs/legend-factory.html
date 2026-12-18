@@ -256,6 +256,8 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
 
   /* ---- ONE app card: the home page, and "Also from Local Factories" ---- */
   .app-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px; }
+  /* (18 Dec 2026, five apps: the last card stood alone on the left beside an empty half) an odd last card sits in the middle */
+  .app-grid:not(.compact) > :last-child:nth-child(odd) { grid-column: 1 / -1; width: calc(50% - 13px); justify-self: center; }
   .app-grid.compact { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
   .app-card { display: flex; flex-direction: column; border-radius: 24px; border: 1px solid transparent; overflow: hidden;
     background: linear-gradient(180deg, #161b21, #0f1317) padding-box, linear-gradient(160deg, rgba(233, 182, 90, .55), rgba(255, 255, 255, .09) 38%, rgba(255, 255, 255, .05)) border-box;
@@ -365,6 +367,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     .faq { grid-template-columns: 1fr; gap: 26px; }
     .faq .head { position: static; }
     .app-grid { grid-template-columns: 1fr; max-width: 660px; margin-left: auto; margin-right: auto; }
+    .app-grid:not(.compact) > :last-child:nth-child(odd) { width: auto; }
     .app-grid.compact { grid-template-columns: 1fr 1fr; max-width: none; }
     .app-chips { display: flex; justify-content: center; }
     .foot { grid-template-columns: 1fr 1fr 1fr; }
@@ -528,7 +531,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
       <ul class="points"><li><svg class="ico"><use href="#i-check"/></svg>A narrator, or every character in their own voice</li><li><svg class="ico"><use href="#i-check"/></svg>The same faces and places in every scene</li><li><svg class="ico"><use href="#i-check"/></svg>Effects and sounds the story asks for</li></ul>
       <div class="actions">
         <a class="btn btn-primary" href="https://local-factories.com/legend-factory/download" data-app="LegendFactory" data-card="an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM" data-goatcounter-click="legend-trial-hero"><svg class="ico"><use href="#i-download"/></svg><span class="dl-label">Download free<span class="dl-more"> &ndash; 7 days, no card</span></span></a>
-        <a class="btn btn-ghost" href="#demo" data-goatcounter-click="legend-demo-button" onclick="playDemo(); return false;"><svg class="ico solid"><use href="#i-play"/></svg>Watch the demo</a>
+        <a class="btn btn-ghost" href="#demo" data-goatcounter-click="legend-demo-button" onclick="playDemo(); return false;"><svg class="ico solid"><use href="#i-play"/></svg>See the effects</a>
       </div>
       <p class="reassure" data-phone-note="On a phone? Legend Factory runs on a Windows PC &ndash; the button sends this page to your PC. Buying opens soon: £18.99 a month or £149 a year, tax included.">It downloads straight away &ndash; no email, no payment card. Buying opens soon: £18.99 a month or £149 a year, tax included.</p>
     </div>
