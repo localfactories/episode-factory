@@ -1,18 +1,18 @@
 {
   "applies_from": "",
   "date": "2026-12-18",
-  "file": "LegendFactory_update_1.0.0_2026-12-18.7z",
+  "file": "LegendFactory_update_1.0.1_2026-12-18.7z",
   "format": "7z",
-  "notes": "Ready for the Microsoft Store; updates arrive inside the app as before.",
+  "notes": "The terms name Legend Factory.",
   "product": "LegendFactory",
   "python": [
     "3.12",
     "3.14"
   ],
-  "sha256": "aad69972e8d1949348a71346a214cb6fe8bed8e4e713d562aa0ae925ed27133f",
-  "signature": "53d3204cf8febfda2719745aecfeb987dd83f01042b0cd627c2b4edad4309365742707197ec0819b44b855f59aaeae85f1bf4e54657061cf65765c4ce1a75a81f1bc77b0f01a9a5a0f34db532259efbf02286433e28f24cef331ba4b1e633bc1cc17966daccff0ce9a96445fcb5dc60ca3e252c1d9e0caafc09d5ce95340264dd0ba9606fbc47113b6b433253dbdd55bce154eb2621b9ad3808dd1680871f1da92987f8931a478bb159baba2993915c7d68d81b622ae20cf128785c6f9266be44eaebe263239d0880b806b4aa3f3e427ee59cb4e2d337f03a9d6b97f58593a7dd3520e6108b86888353c7a95ba98c6f4dc8c5d7829b8e00f9d5b7c622ae0c5d0",
-  "size": 60570963,
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/legend-factory/releases/LegendFactory_update_1.0.0_2026-12-18.7z",
-  "version": "1.0.0",
-  "zip": "LegendFactory_1.0.0_2026-12-18.zip"
+  "sha256": "9da5324b951f140009ef73e435ec7b7b8bb13bc1831bb2acd2cded6057155e13",
+  "signature": "20ee6c4719bc89ef2169f66c45cfd699ef88d108c8492aabb52a727c6875e2612d5ad05a639e8ddae67325b5976c9f74f2726c611fae557707ee2a4efb74ac55a460f13fed5213c3b20811e1afaf184d9dcfc550d66d983411769dfadd77efd1ef5825d53bb7f434d4acd8716c549380341753aabbe43059c120ad3ef999bdc37664efd6c18ff92ce3a4da9115829a5f1c27decf9ad3ee5e0ed3b375b944320d9c04699558d47203b3ea3e8bafb582bbeb6df3c34f47d22fffa379455bf6b82e012bd7f13d7f4b50db49ac4d8d8fdaf7e850eca12f6707008c7c3df1af48ce1927e8c8c60bcf019ab6ef70286d4253369154ff615747f45fa47eae8526d7ba80",
+  "size": 60569827,
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/legend-factory/releases/LegendFactory_update_1.0.1_2026-12-18.7z",
+  "version": "1.0.1",
+  "zip": "LegendFactory_1.0.1_2026-12-18.zip"
 }
