@@ -88,7 +88,7 @@ Needs: a Windows PC · NVIDIA RTX card (20 series or newer) · 6 GB of VRAM or h
 For storytellers, parents and creators
 
 #### Legend Factory
-Legend Factory turns a written story or your own recording into a finished film, with a narrator or every character in their own voice and pictures that move, on your own Windows PC.
+Legend Factory turns a story or your own recording into a finished film, with a narrator or every character in their own voice and pictures that move, on your own Windows PC.
 - A narrator or a conversation
 - Same faces, Background lock
 - Effects the story asks for
@@ -624,7 +624,7 @@ For storytellers, parents and creators
 
 ## Your story in.
 A finished film out.
-Legend Factory turns a written story or your own recording into a finished film, with a narrator or every character in their own voice and pictures that move, on your own Windows PC.
+Legend Factory turns a story or your own recording into a finished film, with a narrator or every character in their own voice and pictures that move, on your own Windows PC.
 - A narrator, or every character in their own voice
 - The same faces and places in every scene
 - Effects and sounds the story asks for
@@ -659,32 +659,47 @@ Fire, snow, storms, magic and the sounds that go with them come by themselves, w
 Each picture is checked before it goes into the film, and a wrong one is painted again. Change a line later and only that part is made again.
 See it
 
-### Effects the story asks for
-Every picture below is a frame of a real film Legend Factory made: each effect, and its sound, chosen by the app from the story's own words.
+### Everything it does, in its own window
+Every picture below is Legend Factory's own window, after a real run.
 
-#### Fire
-"The dragon breathed fire over the valley." The flames, the sparks and the roar come with the sentence.
-- Fire
-- Sparks
-- Its sound
+#### A narrator, or a conversation
+One storyteller for the whole story, or every character speaking in a voice of their own.
+- Narrator
+- Conversation
+- A voice for each character
 
-#### Snow and ice
-"The snow queen hurled ice at the gate." Snow falls, ice flies, the wind blows.
+#### The same faces, the same places
+Characters are drawn once and keep their face in every scene. With Background lock a place is drawn once and kept, scene after scene.
+- Same faces
+- Background lock
+- Your own character
+
+#### Effects the story asks for
+Rain, lightning, snow, fire and magic come by themselves where the words say so, each with its sound.
+- Storms
 - Snow
-- Ice
-- Wind
+- Fire
+- Magic
 
-#### Rain and light
-"Rain fell softly on the old street." Rain, storms, lightning and the light of a lamp at night.
-- Rain
-- Storm
-- Night light
+#### Your own voice, or ours
+Ready narrators in eight moods, or ten seconds of your own voice, cleaned by itself.
+- Ready narrators
+- Moods
+- Your own voice
 
-#### Small things too
-"Butterflies fluttered over the meadow." Butterflies, fireflies, birds, falling leaves and petals.
-- Butterflies
-- Fireflies
-- Petals
+#### Five languages
+English, Arabic, Spanish, Chinese and Japanese: the window, the voice and the subtitles - here Arabic, right to left.
+- English
+- Arabic
+- Spanish
+- Chinese
+- Japanese
+
+#### Wide or tall
+Wide for YouTube, or the same story made tall for a phone.
+- 16:9
+- 9:16
+- Subtitles if you want them
 Four steps
 
 ### How it works
@@ -1045,7 +1060,7 @@ Address: https://local-factories.com/about
 Company
 
 ## About Local Factories
-Local Factories makes apps that do a studio's work on your own device. Episode Factory turns a written script into a finished, narrated long-form 4K film for your YouTube channel, with footage matched to the words, on your own Windows PC. Voice Factory turns any text into a checked narration with subtitles, and dubs videos into another language in the speakers' own voices, on your own Windows PC. Promo Factory turns your shop's photos, video clips or website into a finished video ad with music, made in the browser on your phone or computer. Photo Factory turns a few words, a story or an attached file into pictures with the same characters, edits your own photos and brings them to life, on your own Windows PC. Legend Factory turns a written story or your own recording into a finished film, with a narrator or every character in their own voice and pictures that move, on your own Windows PC.
+Local Factories makes apps that do a studio's work on your own device. Episode Factory turns a written script into a finished, narrated long-form 4K film for your YouTube channel, with footage matched to the words, on your own Windows PC. Voice Factory turns any text into a checked narration with subtitles, and dubs videos into another language in the speakers' own voices, on your own Windows PC. Promo Factory turns your shop's photos, video clips or website into a finished video ad with music, made in the browser on your phone or computer. Photo Factory turns a few words, a story or an attached file into pictures with the same characters, edits your own photos and brings them to life, on your own Windows PC. Legend Factory turns a story or your own recording into a finished film, with a narrator or every character in their own voice and pictures that move, on your own Windows PC.
 
 ### Who we are
 Local Factories is an independent software maker in the United Kingdom. Every app is designed, built and tested
