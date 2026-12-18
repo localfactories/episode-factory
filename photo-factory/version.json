@@ -1,18 +1,18 @@
 {
-  "applies_from": "",
-  "date": "2026-12-17",
-  "file": "PhotoFactory_update_1.1.1_2026-12-17.7z",
+  "applies_from": "1.1.2",
+  "date": "2026-12-18",
+  "file": "PhotoFactory_update_1.1.2_2026-12-18.7z",
   "format": "7z",
-  "notes": "Story pictures can now happen in a photo of your own place (My own background). The auto check also finds a person painted twice, and a new install brings it with it. Animate no longer makes a good clip again for nothing.",
+  "notes": "Updates now go in whole while Photo Factory is open: every file is put in place or none is, so a copy is never left half updated.",
   "product": "PhotoFactory",
   "python": [
     "3.12",
     "3.14"
   ],
-  "sha256": "0d346608a3e11d100118f0ac5ac72aeb237c00d0053f29317bbfafc65946274e",
-  "signature": "5f2a9380433ecf4ffcbc7f6f273311df5cffa18a22866a0dc7e1f80096386a6802ca59527e78a5feb4cd05648a7adf635289a4ac8646ea3320b94720a8dd0fecd4a89e9d4ade90a6254d872248cd07db3cbad9f6b2b53d3f16a54dc2307ab554a4adcbc39d0d2384b41f7c1e21e5d928403a4662f3910a24e23f98574c44f9436b42054b962df9fd15923335261fb8a96b7cf1ee47f9ad698d67d0d833840a208de93ed0ae6138d133eba465c7bc940d6404a6c0fb35de8e75944b2c835c553111692bcc9873008f73ec121b3168f1b084236d5dfa4c176f94df43fe6e3768a0149a0aea8872cdcdc7098302125eef9a2fbc5bec51e5ec1f48cedba65c05ef3f",
-  "size": 8937475,
-  "url": "",
-  "version": "1.1.1",
-  "zip": "PhotoFactory_1.1.1_2026-12-17.zip"
+  "sha256": "1855c9a1b7e9a97cb798145cf79ae7b414782252809fa91c244bcc2fdc991ab8",
+  "signature": "4875d7a3b15376e31b5a54b8a67a954a70bd0190664cf34b73284fc4d5d39778c213dc68226163de6a9ccba59efdd0ed552cdaeda7474fd9aee96d4a5828e12c931519e7fdc921718e6bfbe923ecbb2a7af652423bd4094c33f7729df1cb31f722ce5fb3d8775e2a3e9eb92d28810e316f21ac3af5063e55701af85ae12ee601d4a5d01a3a125d8986a24632a32ae6ba5028d374ae88347d476391062079c14129a750518d7ffcdd7d2be36223ad3f5b3e4728af46329d8d61c6e0af3fe7f7103cbc484d8a499737d99d31c470ffde3e852758a69854ed20160ad1cd00f1e5a4dfa168ff67066c1a2569f100ca4f063f15dd43fca551ed2953aecd60243e6092",
+  "size": 9081219,
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/photo-factory/releases/PhotoFactory_update_1.1.2_2026-12-18.7z",
+  "version": "1.1.2",
+  "zip": "PhotoFactory_1.1.2_2026-12-18.zip"
 }
