@@ -94,7 +94,7 @@ Legend Factory turns a story or your own recording into a finished film, with a 
 - A narrator or a conversation
 - Same faces, Background lock
 - Effects the story asks for
-- Your own voice, or ours
+- Any voice, even yours
 - Five languages
 - Wide or tall for a phone
 Needs: a Windows PC · NVIDIA RTX card (20 series or newer) · 6 GB of VRAM or higher · 16 GB of RAM
@@ -646,7 +646,7 @@ Write, paste or attach a story – or read it aloud. Legend Factory voices it, p
 One storyteller for the whole story, or every character speaking in a voice of their own.
 
 #### Voices with feeling
-Ready narrators in moods – natural, excited, enthusiastic, sad or horror – or your own voice from a ten-second recording, cleaned by itself.
+Ready narrators in eight moods, or 10–15 seconds of your own voice – cleaned, enhanced and trimmed by itself. Every line is listened to: a repeated phrase is cut out, a wrong one is said again.
 
 #### The same faces, the same places
 Characters are made once and keep their face in every scene, and with Background lock a place is drawn once and kept wherever the story goes back to it. Or bring your own character and your own background.
@@ -683,11 +683,11 @@ Rain, lightning, snow, fire and magic come by themselves where the words say so,
 - Fire
 - Magic
 
-#### Your own voice, or ours
-Ready narrators in eight moods, or ten seconds of your own voice, cleaned by itself.
+#### Any voice, even yours
+Ready narrators in eight moods, or 10–15 seconds of your own voice – cleaned, enhanced and trimmed by itself. Every line is listened to: a repeated phrase is cut out, a wrong one is said again.
 - Ready narrators
-- Moods
-- Your own voice
+- Eight moods
+- Your voice, cleaned
 
 #### Five languages
 English, Arabic, Spanish, Chinese and Japanese: the window, the voice and the subtitles – here Arabic, right to left.
