@@ -1,18 +1,18 @@
 {
   "product": "EpisodeFactory",
-  "version": "3.8.9",
-  "date": "2026-12-17",
-  "applies_from": "",
-  "file": "EpisodeFactory_update_3.8.9_2026-12-17.7z",
+  "version": "3.9.0",
+  "date": "2026-12-18",
+  "applies_from": "3.9.0",
+  "file": "EpisodeFactory_update_3.9.0_2026-12-18.7z",
   "format": "7z",
-  "zip": "EpisodeFactory_3.8.9_2026-12-17.zip",
-  "url": "",
-  "size": 20388883,
-  "sha256": "cc0d514397b1e90090672f4015744855f4f7f9cf6b4084826689cd211e95f335",
-  "notes": "New moods: Enthusiastic, Sad and Horror. The narrator's sample is cleaned by itself: hiss and hum go, and the level is set right. Every part starts 10 to 25 seconds sooner. Long scripts are split into shorter pieces, so no sentence is rushed. Chinese and Arabic readings are checked more fairly.",
+  "zip": "EpisodeFactory_3.9.0_2026-12-18.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.9.0_2026-12-18.7z",
+  "size": 20432499,
+  "sha256": "e69f6ea6ca42e550b1cfae88af5ba2f84a932ef54b611c791f7db92cbdfe6e2e",
+  "notes": "Updates now go in whole while Episode Factory is open: every file is put in place or none is, so a copy is never left half updated.",
   "python": [
     "3.12",
     "3.14"
   ],
-  "signature": "a597107c7353accf601450e45eb4688b387c369feef99cd3daf87ae2b6a4261e9c0809bc4df20cb1114f58537e63e47caaf6576255ac29d4352307a9ae64f7f447e3fffadaf18ef1e43ef46f485e4880e5b548a4c884c5db98105409843d9df94fcd7b19f5c5aaaaa30cbe629f8a047b7b308e84f895315bf4a0b01127814382354587006b3ccf3b5abcf80c94c94c9e69e7ca398153d35a693ff62e7193c6b21f64a26ab59002b23d81491b3ebb298fb552d95ad45e14d10fe7bd254c3b489f67036b8e2d0378654ef8eb8aa1f788fa3d063f48f90d7c11da44581f548befff89bf239025983a127a46800afdcb41ac84a02f43f8448dc707b494f51c65aa40"
+  "signature": "1a8495133e884e58b3b23eefdb3ce127b40d81cdf6c2b5bb55308e1a3b27b81c057d23df1c299f9b959f4148edbc3e88c788801ed0390a71fb18dbf531b523e7bb222eb2af1b673fc0ae4c7fdef117bbe32df1e52596de240455df03b04d7316963c543c418fd8025d18ae7973155349df07b404ce9af421d6de1ee19acb46946dd83840bccf81ae1d09d353c61cb08bded8ba775868b41063b0462cfb04856f0f46c7e113577d484cad8f3016a711037d58c712935a34c439fa1924d2948d0ef9ae8c5f286ef283894685220ed816a775fba95e4968b6ed56fe03b5c872beba1b0f23ca95e2a778467677ae779664bdf44369a12ca106e865ee6efac4d68a64"
 }
