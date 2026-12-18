@@ -111,7 +111,7 @@ No – each app is its own plan. Episode Factory is £18.99 a month or £149 a y
 Episode Factory, Voice Factory, Photo Factory and Legend Factory go online to install, to fetch their updates and to check your plan. Episode Factory also searches the footage libraries with a few words from your script (never the script) and downloads the clips. Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer. Captions are written on your device too. It fetches only the music you choose, the part that writes captions (downloaded once, the first time you add them) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether your free Pro week was used – never your photos, voice or ads. Privacy says what we keep, and for how long.
 
 #### How do I install a Windows app?
-Press Download free on your Windows PC: Episode Factory is a zip of about 21 MB; Voice Factory is a zip of about 15 MB; Photo Factory is a zip of about 9 MB; Legend Factory is a zip of about 63 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs (the room each app takes is above) and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. Windows shows it for a new app it does not know yet: ours come from a small maker and are not in the Microsoft Store yet. Episode Factory, Voice Factory, Photo Factory and Legend Factory are coming to the Microsoft Store: from there each installs with one click, with no zip to unpack and no blue box. The first start still fetches what your card needs. More on Help and install.
+Press Download free on your Windows PC: Episode Factory is a zip of about 21 MB; Voice Factory is a zip of about 15 MB; Photo Factory is a zip of about 9 MB; Legend Factory is a zip of about 64 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs (the room each app takes is above) and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. Windows shows it for a new app it does not know yet: ours come from a small maker and are not in the Microsoft Store yet. Episode Factory, Voice Factory, Photo Factory and Legend Factory are coming to the Microsoft Store: from there each installs with one click, with no zip to unpack and no blue box. The first start still fetches what your card needs. More on Help and install.
 
 ---
 
@@ -729,11 +729,11 @@ Hardware you own.
 Computer
 Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM. It reads your card and sets itself up to fit it – nothing to choose. How much of the card each step used, as we measured it: Measured on real hardware.
 Download and install
-The download is a zip of about 63 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs – about 55 GB on the drive – and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. A Microsoft Store version is coming: from there it installs with one click. Already have Photo Factory or Voice Factory? Legend Factory downloads much less.
+The download is a zip of about 64 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs – about 55 GB on the drive – and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. A Microsoft Store version is coming: from there it installs with one click. Already have Photo Factory or Voice Factory? Legend Factory downloads much less.
 Internet
 For the install and to check your plan. Your stories, your voice and your photos never leave your machine.
 Latest version
-Legend Factory 1.0.3, 18 December 2026. Updates arrive inside the app; your work and settings are kept.
+Legend Factory 1.0.4, 18 December 2026. Updates arrive inside the app; your work and settings are kept.
 One plan
 
 ### Price
@@ -957,7 +957,7 @@ App · System · Graphics card · Download · Room on the drive · Latest versio
 Episode Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 21 MB · About 25 GB, plus about 55 GB free while a film renders · 3.8.9 · 17 December 2026
 Voice Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 15 MB · About 18 GB · 1.7.2 · 17 December 2026
 Photo Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 9 MB · About 45 to 65 GB · 1.1.1 · 17 December 2026
-Legend Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 63 MB · About 55 GB · 1.0.3 · 18 December 2026
+Legend Factory · Windows 10 or 11 · NVIDIA RTX (20 series or newer), 6 GB of VRAM or higher; 16 GB of RAM · A zip of about 64 MB · About 55 GB · 1.0.4 · 18 December 2026
 Promo Factory · Chrome or Edge on an Android phone or on any computer. Nothing to install.
 The Windows apps do not run on a Mac.
 
@@ -1056,7 +1056,7 @@ Not measured yet on these card sizes:
 - Animate (16 GB and above)
 
 ### Legend Factory
-Legend Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.0.3).
+Legend Factory needs an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM, so the table starts there. Measured with our own working copy on the days shown, not with the download itself (version 1.0.4).
 Step · Card sizes · Card memory used, at most · Measured
 The voice, loaded part by part, with its word check beside it · 6 GB · 3,086 MiB of the 5,400 MiB a 6 GB card leaves Measured in Voice Factory, which runs this same step. · 9 Dec 2026
 Your own recording written out · 6 GB, 8 GB, 12 GB, 16 GB and above · 2,465 MiB of the 5,400 MiB a 6 GB card leaves Measured in Voice Factory, which runs this same step. · 9 Dec 2026
