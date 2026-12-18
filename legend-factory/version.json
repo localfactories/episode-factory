@@ -1,17 +1,18 @@
 {
   "applies_from": "",
   "date": "2026-12-18",
-  "file": "",
-  "format": "",
-  "notes": "The first release: a story becomes a film, with your voice or ours, your photos or ours.",
+  "file": "LegendFactory_update_1.0.0_2026-12-18.7z",
+  "format": "7z",
+  "notes": "Ready for the Microsoft Store; updates arrive inside the app as before.",
   "product": "LegendFactory",
   "python": [
     "3.12",
     "3.14"
   ],
-  "sha256": "",
-  "size": 0,
-  "url": "",
-  "version": "0.1.0",
-  "zip": "LegendFactory_0.1.0_2026-12-18.zip"
+  "sha256": "aad69972e8d1949348a71346a214cb6fe8bed8e4e713d562aa0ae925ed27133f",
+  "signature": "53d3204cf8febfda2719745aecfeb987dd83f01042b0cd627c2b4edad4309365742707197ec0819b44b855f59aaeae85f1bf4e54657061cf65765c4ce1a75a81f1bc77b0f01a9a5a0f34db532259efbf02286433e28f24cef331ba4b1e633bc1cc17966daccff0ce9a96445fcb5dc60ca3e252c1d9e0caafc09d5ce95340264dd0ba9606fbc47113b6b433253dbdd55bce154eb2621b9ad3808dd1680871f1da92987f8931a478bb159baba2993915c7d68d81b622ae20cf128785c6f9266be44eaebe263239d0880b806b4aa3f3e427ee59cb4e2d337f03a9d6b97f58593a7dd3520e6108b86888353c7a95ba98c6f4dc8c5d7829b8e00f9d5b7c622ae0c5d0",
+  "size": 60570963,
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/legend-factory/releases/LegendFactory_update_1.0.0_2026-12-18.7z",
+  "version": "1.0.0",
+  "zip": "LegendFactory_1.0.0_2026-12-18.zip"
 }
