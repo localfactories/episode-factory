@@ -1,18 +1,18 @@
 {
   "applies_from": "",
   "date": "2026-12-18",
-  "file": "LegendFactory_update_1.0.2_2026-12-18.7z",
+  "file": "LegendFactory_update_1.0.3_2026-12-18.7z",
   "format": "7z",
-  "notes": "A group in your story gets a face for each of its people, and an edited story's characters are read again. Fire and light are never drawn as people, an effect comes when its words are said, and two copies on one PC share one plan.",
+  "notes": "Groups of people are each drawn as themselves, effects carry on smoothly from one scene to the next, plainer messages when something goes wrong, and two copies on one PC share one plan more safely.",
   "product": "LegendFactory",
   "python": [
     "3.12",
     "3.14"
   ],
-  "sha256": "7e611c928f89a94ee1a0cadb90ead92ef2d5d85f47af854a51035f407e6a033d",
-  "signature": "98edfc7f025e98abedc055e4dd1ece41ca724577d91e2574b6d577b55847450dacb798edd0d90868a63e1172b9065429969ed05eba51ee4b1164674bfd0d01813f8e78ee66091e67005d073b3efdbc28088befa1c55564b582fe0427d33624f6052e8b3fa5d8f97fbf36aeb6c4c8309254881ac1bfc1a70ab6054e81473c8889dd988c7d12ac5bc0dda8436e3b4481d3d96247f43289f50e4e8a3450e1ba76e62cd4b765f8b3556a4ca04b4bd2a2d44120eb04a35a0ba993cd59e684501cbc7928d92ddbfbf8aa02c5b528c60a4d0ca3c968b92aa2c706bee9e07cb7f63e69ab6c4f4d580ec521f3990d3ddb0109694c9f2267538c175aa17f3dd05d328508d5",
-  "size": 60641939,
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/legend-factory/releases/LegendFactory_update_1.0.2_2026-12-18.7z",
-  "version": "1.0.2",
-  "zip": "LegendFactory_1.0.2_2026-12-18.zip"
+  "sha256": "4345475dcd92257f0bffe634e9e7a484e0ba3a6f1f5d8db97fedb460a7460444",
+  "signature": "1a1413739e4d3e61d718f621633a9d363ed17be423a6e8c8ebee0a75d4a28d58fd54b10da7a980cd419b9257e07c611afbb8aa2d68a8ee2b20c24db7b14ee85f0c45fb60c6bcd3fcdaa58b2cba9f6db438ad5a8c64d46667cf59bf5ec9dbec5dfe5f02dc61c00a8d7e21b476d714b596a60452cce96f280f39ad11398226ff5b2dd7f8d3f70d00d146f230c074ff610826c654e8bc8bf9f30faa8ad4a4768d87a07bea85ca85717b6325c8b47223182d14c687670f8af582032a8ca9c50951c76d6c0e294d3e7d0fc20335f3ac68d5f2a1e293899516a80e47f8538209cae90c1236fdd95774c16b5979e7e59b9ebfe57791c82fc0c4c1e83532ce3c8fdc7e27",
+  "size": 60701443,
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/legend-factory/releases/LegendFactory_update_1.0.3_2026-12-18.7z",
+  "version": "1.0.3",
+  "zip": "LegendFactory_1.0.3_2026-12-18.zip"
 }
