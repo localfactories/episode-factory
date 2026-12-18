@@ -90,7 +90,7 @@ For storytellers, parents and creators
 #### Legend Factory
 Legend Factory turns a written story or your own recording into a finished film, with a narrator or every character in their own voice and pictures that move, on your own Windows PC.
 - A narrator or a conversation
-- The same faces in every scene
+- Same faces, Background lock
 - Effects the story asks for
 - Your own voice, or ours
 - Five languages
@@ -626,7 +626,7 @@ For storytellers, parents and creators
 A finished film out.
 Legend Factory turns a written story or your own recording into a finished film, with a narrator or every character in their own voice and pictures that move, on your own Windows PC.
 - A narrator, or every character in their own voice
-- Pictures that move, with the same faces
+- The same faces and places in every scene
 - Effects and sounds the story asks for
 It downloads straight away – no email, no payment card. Buying opens soon: £18.99 a month or £149 a year, tax included.
 Some of the effects it adds by itself, each from the story's own words, with its sound.
@@ -646,8 +646,8 @@ One storyteller for the whole story, or every character speaking in a voice of t
 #### Voices with feeling
 Ready narrators in moods - natural, excited, enthusiastic, sad or horror - or your own voice from a ten-second recording, cleaned by itself.
 
-#### The same faces in every scene
-The characters are made once and stay the same from the first picture to the last. Or bring your own character and your own background.
+#### The same faces, the same places
+Characters are made once and keep their face in every scene, and with Background lock a place is drawn once and kept wherever the story goes back to it. Or bring your own character and your own background.
 
 #### Pictures that move
 Every picture moves like a camera, the people breathe gently, and one scene melts softly into the next.
