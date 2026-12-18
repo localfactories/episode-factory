@@ -1,18 +1,18 @@
 {
-  "applies_from": "",
+  "applies_from": "1.0.4",
   "date": "2026-12-18",
-  "file": "LegendFactory_update_1.0.3_2026-12-18.7z",
+  "file": "LegendFactory_update_1.0.4_2026-12-18.7z",
   "format": "7z",
-  "notes": "Groups of people are each drawn as themselves, effects carry on smoothly from one scene to the next, plainer messages when something goes wrong, and two copies on one PC share one plan more safely.",
+  "notes": "Updates now put every new file in place even while the program runs, and groups of people are each drawn as themselves.",
   "product": "LegendFactory",
   "python": [
     "3.12",
     "3.14"
   ],
-  "sha256": "4345475dcd92257f0bffe634e9e7a484e0ba3a6f1f5d8db97fedb460a7460444",
-  "signature": "1a1413739e4d3e61d718f621633a9d363ed17be423a6e8c8ebee0a75d4a28d58fd54b10da7a980cd419b9257e07c611afbb8aa2d68a8ee2b20c24db7b14ee85f0c45fb60c6bcd3fcdaa58b2cba9f6db438ad5a8c64d46667cf59bf5ec9dbec5dfe5f02dc61c00a8d7e21b476d714b596a60452cce96f280f39ad11398226ff5b2dd7f8d3f70d00d146f230c074ff610826c654e8bc8bf9f30faa8ad4a4768d87a07bea85ca85717b6325c8b47223182d14c687670f8af582032a8ca9c50951c76d6c0e294d3e7d0fc20335f3ac68d5f2a1e293899516a80e47f8538209cae90c1236fdd95774c16b5979e7e59b9ebfe57791c82fc0c4c1e83532ce3c8fdc7e27",
-  "size": 60701443,
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/legend-factory/releases/LegendFactory_update_1.0.3_2026-12-18.7z",
-  "version": "1.0.3",
-  "zip": "LegendFactory_1.0.3_2026-12-18.zip"
+  "sha256": "15058897db5d2fb751c3601b1033ccef76760817f4c0abd2fe19a93958c0b873",
+  "signature": "5774e3cbb2504fddced0a3ff7f49a972093bc9be6227eaacdbbe46e181b575b23c37c6d3e019fd9fd2c31810f74147ab1232066fa99a626c29a99b81366064bb0c790b4e2c02ada698693fa1b81b107f5ae8a56082382aaa6ecc6552f4b91ec63d2a211e92585b74ce42f4209906849fd74a29909f7bd509f3012d6df31d37c99f29b3b937fc93b31e5dfd12acb473f2c9a746425e4721c0a028ab27fd5f271dd17c1f0cd7e159c21ebafbc66a7d62d7dce94d29b7c7abe495255133d690a5ce6e234c2df817a151b74abc0e3b08474b2e879387ed23f64e02822fc454066a149ab743b2910d4b4706638e9ddefc9f7576919db515c74149cb15093dd599915b",
+  "size": 60750883,
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/legend-factory/releases/LegendFactory_update_1.0.4_2026-12-18.7z",
+  "version": "1.0.4",
+  "zip": "LegendFactory_1.0.4_2026-12-18.zip"
 }
