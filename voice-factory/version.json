@@ -1,18 +1,18 @@
 {
   "product": "VoiceFactory",
-  "version": "1.7.3",
-  "date": "2026-12-18",
+  "version": "1.7.4",
+  "date": "2026-12-19",
   "applies_from": "1.7.3",
-  "file": "VoiceFactory_update_1.7.3_2026-12-18.7z",
+  "file": "VoiceFactory_update_1.7.4_2026-12-19.7z",
   "format": "7z",
-  "zip": "VoiceFactory_1.7.3_2026-12-18.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.7.3_2026-12-18.7z",
-  "size": 15959251,
-  "sha256": "fb241b0d79cc09de602b118d9c47e2011b8c39c110da6ca218bcc211886939c6",
-  "notes": "New: Edit your voice - your own recording finished by itself: every sentence you said again keeps only its last take, um and long pauses cut, noise, hum and the room taken out, levelled for YouTube, podcasts or audiobooks; Auto, or Manual with every cut changeable and undo; fix a word in your own voice. Plain messages in every language, and updates now install correctly on every copy.",
+  "zip": "VoiceFactory_1.7.4_2026-12-19.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/voice-factory/releases/VoiceFactory_update_1.7.4_2026-12-19.7z",
+  "size": 16257491,
+  "sha256": "e0b9a8ff78ed68d0fdff4e9abeefe63cb14bd07e2d3eb38c9255dace0f72081b",
+  "notes": "Make music: a new music engine on every card from 6 GB - clearly sung songs, every take checked for stray tones; pages stay still while work runs; the update button answers within 4 seconds.",
   "python": [
     "3.12",
     "3.14"
   ],
-  "signature": "2bdd5eba9f83aa2578fd825437440a54e1b774b2878438098851480dce6da4a3e611fba464d770dc7f9ae5b5d207f61616f1cb706c31c63b556062d9ba1f35d2214a0418ef0ee35b421267931c63a8d7e590605c8f2d23cbfeacd5a6187245131d6053eac54f248e2282030ff59bb945313353a3e79d2a9f06daf22f43f241bda25b84eb3d6fbe0dfe5c00a9f3fa21cb199a98887f02c94de9d94487519b885ae67654ac5be942f27b95a81cac476d897f2e03ef807a865be813657263f3032a764c283667b91038d3dfc57ed1833411252baaf48f0865f96d506dd794be1e17de6b15e4ca56ea82ba5dac0732cec4d0ddb65b7a528e5bd48b7f8852505a0915"
+  "signature": "5d718d10b0d35866554d06c089887c745b29cfc687955ec1dce8f2e3872252e0d9df6892ea359aff18f613053c8387da0bb108482ba204e22933ba5d6668736be1ce90e88d86b0b19078610e85434e344d9ac2407b46d1a4b5f32fb7675ae09838d83117c19f5ae42277c52d056712727ac2963fbe77dffd8a4f77f8cdd66732e9070727491c3e897843fa899d47e4016f2cfcc9f72689f908d47612f56268f94caaec85fe4d317b4d5a033adf7a47dd3f4a702514a1f1fae869a41e281139162b6ec6e4750aa1d0630aa394032837601e8d0696d5c0e25b6c922a0104098f271235a557a91e90df1c5c047e2ef2dd4ed5a74417f831765bd0f18e1007fdf130"
 }
