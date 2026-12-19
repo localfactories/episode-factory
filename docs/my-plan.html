@@ -524,7 +524,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
 <main class="doc">
   <p class="eyebrow">Your plan</p>
   <h1>My plan</h1>
-  <p class="lead">See your plan and the computer it runs on. Type the email you paid with &ndash; a 6-digit code is sent
+  <p class="lead">See your plan and the computer it runs on. Type the email you paid with &ndash; a code is sent
   to it. No password, nothing to remember.</p>
 
   <div class="mp" id="mp">
@@ -542,8 +542,8 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
         <button class="btn btn-primary" type="submit">Send code</button></div>
     </form>
     <form id="mp-code" hidden>
-      <div class="mp-row"><input type="text" id="mp-digits" inputmode="numeric" maxlength="6" autocomplete="one-time-code"
-        placeholder="6-digit code" aria-label="6-digit code">
+      <div class="mp-row"><input type="text" id="mp-digits" inputmode="numeric" maxlength="12" autocomplete="one-time-code"
+        placeholder="Code" aria-label="The code we emailed you">
         <button class="btn btn-primary" type="submit">See my plan</button></div>
     </form>
     <p class="mp-say" id="mp-say" role="status"></p>
@@ -607,14 +607,14 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     email = $('mp-email').value.trim();
     if (!email) return;
     post('start', { email: email }).then(function (j) {
-      if (j.ok) { $('mp-code').hidden = false; $('mp-digits').focus(); say('An email is on its way to ' + email + ': your 6-digit code - or, if no plan was paid for with this email, a note that says so. Look in spam too.'); }
+      if (j.ok) { $('mp-code').hidden = false; $('mp-digits').focus(); say('An email is on its way to ' + email + ': your code - or, if no plan was paid for with this email, a note that says so. Look in spam too.'); }
       else say(words(j), true);
     }).catch(function () { say('No connection - try again.', true); });
   };
   $('mp-code').onsubmit = function (e) {
     e.preventDefault();
     var c = $('mp-digits').value.replace(/\s+/g, '');
-    if (!/^\d{6}$/.test(c)) { say('The code is six digits.', true); return; }
+    if (!c) { say('Please type the whole code from the email.', true); return; }
     post('finish', { email: email, code: c }).then(function (j) {
       if (j.ok) { token = j.token; $('mp-ask').hidden = true; $('mp-code').hidden = true; say(''); show(j); }
       else say(words(j), true);

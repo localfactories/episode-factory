@@ -108,7 +108,7 @@ Anything else: support@local-factories.com · Help and install
 No – each app is its own plan. Episode Factory is £18.99 a month or £149 a year; Voice Factory is £8.99 a month or £69 a year; Promo Factory is free to make ads, and its Pro plan is £4.99 a month or £29.99 a year after a free week; Photo Factory is £4.99 a month or £29.99 a year; Legend Factory will be £18.99 a month or £149 a year once buying opens. Every price includes tax, and each plan can be cancelled at any time. Every plan side by side.
 
 #### What goes online?
-Episode Factory, Voice Factory, Photo Factory and Legend Factory go online to install, to fetch their updates and to check your plan. Episode Factory also searches the footage libraries with a few words from your script (never the script) and downloads the clips. Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer. Captions are written on your device too. It fetches only the music you choose, the part that writes captions (downloaded once, the first time you add them) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether your free Pro week was used – never your photos, voice or ads. Privacy says what we keep, and for how long.
+Episode Factory, Voice Factory, Photo Factory and Legend Factory go online to install, to fetch their updates and to check your plan. Episode Factory also searches the footage libraries with a few words from your script (never the script) and downloads the clips. Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer, and captions are written there too. It fetches only what it needs to work – the music you choose and, only when you type its address, your shop's web page with its pictures. From us it gets only your plan and the price for your country – never your photos, voice or ads. Privacy says what we keep, and for how long.
 
 #### How do I install a Windows app?
 Press Download free on your Windows PC: Episode Factory is a zip of about 21 MB; Voice Factory is a zip of about 16 MB; Photo Factory is a zip of about 10 MB; Legend Factory is a zip of about 66 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs (the room each app takes is above) and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. Windows shows it for a new app it does not know yet: ours come from a small maker and are not in the Microsoft Store yet. Episode Factory, Voice Factory, Photo Factory and Legend Factory are coming to the Microsoft Store: from there each installs with one click, with no zip to unpack and no blue box. The first start still fetches what your card needs. More on Help and install.
@@ -238,7 +238,7 @@ Any time, at local-factories.com/manage – no notice needed. Your plan runs to 
 Not for a change of mind or for time you did not use – that is what the free week is for. After each yearly renewal you have a new 14 days to cancel and be refunded for the time you did not use. If the program is faulty or not as described, write to us: we put it right or refund you. If the install does not finish on a computer that meets the needs above, write to us and we get it running with you.
 
 #### Can I move it to a new computer?
-Yes. Open the program on the new computer and choose “Move your plan here”: type the email you paid with, then the 6-digit code that arrives. You can also see your plan and unlink a computer on My plan.
+Yes. Open the program on the new computer and choose “Move your plan here”: type the email you paid with, then the code we email you. You can also see your plan and unlink a computer on My plan.
 Also from Local Factories
 
 ### The other factories
@@ -317,7 +317,7 @@ See it
 Every picture below is Voice Factory's own window, after a real run.
 
 #### Edit your voice – the last take kept
-Drop your own recording. Every sentence you said again keeps only its last take; slips, “um” and long pauses go; noise, hum and the room go, and the voice is levelled for YouTube, a podcast or an audiobook. Auto does it all – Manual shows every cut, and each one can be put back with one click.
+Drop your own recording. Every sentence you said again keeps only its last take; slips, “um” and long pauses go; noise, hum and the room go, and the voice is levelled for YouTube, a podcast or an audiobook. Auto does it all – Manual shows every cut, and any of them can be put back.
 - Auto · Manual
 - Last take kept
 - Audiobook check
@@ -371,7 +371,7 @@ Hardware you own.
 Computer
 Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM. It reads your card and sets itself up to fit it – nothing to choose. How much of the card each step used, as we measured it: Measured on real hardware.
 Download and install
-The download is a zip of about 16 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs – about 18 GB on the drive – and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. A Microsoft Store version is coming: from there it installs with one click. Already have Episode Factory? Voice Factory downloads much less. Making music downloads its own part the first time you make a song – the studio says how much for your PC first.
+The download is a zip of about 16 MB. Right-click the zip, choose Extract All, then double-click INSTALL.bat in the folder it makes. The install then fetches what your card needs – about 18 GB on the drive – and says the exact figure for your PC before anything is downloaded. If Windows shows a blue “Windows protected your PC” box, press More info, then Run anyway. A Microsoft Store version is coming: from there it installs with one click. Already have Episode Factory? Voice Factory downloads much less. Making music downloads its own part the first time you make a song – the studio says how much for your PC first. On a card of 20 GB or more, Make music uses its fuller form, which needs a PC with 32 GB of RAM.
 Internet
 For the install and to check your plan. Your text, your voice and your files never leave your machine.
 Latest version
@@ -415,7 +415,7 @@ Any time, at local-factories.com/manage or from the link in your receipt. Your p
 Not for a change of mind or for time you did not use – that is what the free week is for. After each yearly renewal you have a new 14 days to cancel and be refunded for the time you did not use. If the studio is faulty or not as described, write to us: we put it right or refund you. If the install does not finish on a computer that meets the needs above, write to us and we get it running with you.
 
 #### Can I move it to a new computer?
-Yes. Open the studio on the new computer and choose “Move your plan here”: type the email you paid with, then the 6-digit code that arrives. You can also see your plan and unlink a computer on My plan.
+Yes. Open the studio on the new computer and choose “Move your plan here”: type the email you paid with, then the code we email you. You can also see your plan and unlink a computer on My plan.
 Also from Local Factories
 
 ### The other factories
@@ -596,7 +596,7 @@ Any time, at local-factories.com/manage or from the link in your receipt. Your p
 Not for a change of mind or for time you did not use – that is what the free week is for. After each yearly renewal you have a new 14 days to cancel and be refunded for the time you did not use. If the app is faulty or not as described, write to us: we put it right or refund you. If the install does not finish on a computer that meets the needs above, write to us and we get it running with you.
 
 #### Can I move it to a new computer?
-Yes. Open Photo Factory on the new computer and choose “Move your plan here”: type the email you paid with, then the 6-digit code that arrives. You can also see your plan and unlink a computer on My plan.
+Yes. Open Photo Factory on the new computer and choose “Move your plan here”: type the email you paid with, then the code we email you. You can also see your plan and unlink a computer on My plan.
 Also from Local Factories
 
 ### The other factories
@@ -878,7 +878,7 @@ Our Windows apps do their work on your own computer; many tools of this kind do 
 - Your scripts, voices or photos should stay on your own computer.
 
 ### Promo Factory: in between
-Promo Factory works in Chrome or Edge on an Android phone or on any computer: nothing to install and no graphics card needed. Even so, your photos, your voice and the ads you make stay on your phone or computer. Captions are written on your device too. It fetches only the music you choose, the part that writes captions (downloaded once, the first time you add them) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether your free Pro week was used – never your photos, voice or ads.
+Promo Factory works in Chrome or Edge on an Android phone or on any computer: nothing to install and no graphics card needed. Even so, your photos, your voice and the ads you make stay on your phone or computer, and captions are written there too. It fetches only what it needs to work – the music you choose and, only when you type its address, your shop's web page with its pictures. From us it gets only your plan and the price for your country – never your photos, voice or ads.
 Every app can be tried free first: which app for which job · prices.
 
 ---
@@ -910,7 +910,7 @@ Your photos or your website in. A video ad out.
 Making ads Free for everyone
 Pro, monthly £4.99 a month, tax included
 Pro, yearly £29.99 a year, tax included – equal to £2.50 a month
-- Pro can be tried free for 7 days, once per device and per person, with no payment card.
+- Pro can be tried free for 7 days, once per person, with no payment card.
 - Lower-income countries: £1.99 a month or £11.99 a year in countries the World Bank does not class as high income.
 - Chrome or Edge on an Android phone or on any computer.
 
@@ -1134,11 +1134,11 @@ Address: https://local-factories.com/privacy
 Company
 
 ## Privacy
-Last updated 18 December 2026
+Last updated 19 December 2026
 We keep almost nothing about you. Our apps do their work on your own device: your scripts, stories,
 voices, photos, recordings and finished work stay with you and never come to us.
 For the work itself, Episode Factory searches the footage libraries with a few words from your script (never the
-script). Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer. Captions are written on your device too. It fetches only the music you choose, the part that writes captions (downloaded once, the first time you add them) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether your free Pro week was used – never your photos, voice or ads. Your shop's page is read for you and handed straight back – we keep nothing of it. Voice Factory, Photo Factory and Legend Factory send nothing of your work anywhere: your words,
+script). Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer, and captions are written there too. It fetches only what it needs to work – the music you choose and, only when you type its address, your shop's web page with its pictures. From us it gets only your plan and the price for your country – never your photos, voice or ads. Your shop's page is read for you and handed straight back – we keep nothing of it. Voice Factory, Photo Factory and Legend Factory send nothing of your work anywhere: your words,
 stories, voices, photos, songs and films are made and kept on your PC.
 
 ### What we keep, and why
@@ -1152,7 +1152,7 @@ free trial or your plan, and removed with it.
 price and whether it is monthly or yearly; and which emails about your plan we sent you (what you bought,
 reminders that it is running, that it has ended) and on which day. It is kept with your plan and removed with
 it.
-- When you ask for a 6-digit code – on My plan or with Move your plan here: the code, only
+- When you ask for a code by email – on My plan or with Move your plan here: the code, only
 until it is used or runs out.
 - To stop misuse – only what keeps the service safe and fair for everyone, and nothing that
 tells us who you are.
@@ -1171,7 +1171,7 @@ reach us. Change your card or cancel any time at local-factories.com/manage.
 themselves.
 - The amounts you paid: six years, because the law asks us to keep our accounts.
 - What keeps free trials fair and stops misuse: two years at most, then it is forgotten.
-- A 6-digit code: 15 minutes at most. A visit to My plan: 30 minutes.
+- A code we email you, and a visit to My plan: a short while, then they are gone.
 - Your messages to us: the automatic assistant keeps nothing of a question once it has answered it. The email
 itself stays in our mailbox only while we need it to help you.
 - A problem you report: your own words and your email address are kept with it, only so we can fix it and tell
@@ -1180,7 +1180,7 @@ you when it is fixed. They are removed by themselves 14 days after that, or afte
 
 ### Your plan and your email
 When you use My plan or Move your plan here, the email you type is used only
-to send you a 6-digit code. If no plan was paid for with that email, the email says so instead.
+to send you a code. If no plan was paid for with that email, the email says so instead.
 
 ### This website
 The site sets no cookies. We count visits without cookies and without knowing who you are. The demo video loads
@@ -1208,20 +1208,20 @@ Address: https://local-factories.com/terms
 Company
 
 ## Terms and refunds
-Last updated 18 December 2026
+Last updated 19 December 2026
 The short version: try every app free first, pay monthly or yearly if you keep it, and cancel any
 time. We do not refund a change of mind or time you did not use – the free trial is there so you know before
 you pay. If something is faulty, we put it right or refund you.
 
 ### Agreeing to these terms
 Every app shows these points before you start and asks you to agree. If the terms change in a way that matters, the
-app asks again. These are the terms of 7 December 2026. Photo Factory, Legend Factory, the yearly plans, what your PC needs and the rules for songs were added on 18 December 2026.
+app asks again. These are the terms of 7 December 2026. Photo Factory, Legend Factory, the yearly plans, what your PC needs and the rules for songs were added on 18 December 2026. On 19 December 2026 the rules for songs and for moving a plan were made simpler, and nothing was taken away.
 
 ### The free trial
 - Episode Factory, Voice Factory, Photo Factory and Legend Factory: 7 days free, with no payment card and no email. The days
 start by themselves the first time you open the program on your PC. When they end, the program tells you, and you
 can subscribe from inside it.
-- Promo Factory: making ads is free. Pro can be tried free for 7 days, once per device and per person, with no payment card. To keep Pro after the 7 days, add a card from the email you get when they start; without one, Pro simply stops and nothing is charged.
+- Promo Factory: making ads is free. Pro can be tried free for 7 days, once per person, with no payment card. To keep Pro after the 7 days, add a card from the email you get when they start; without one, Pro simply stops and nothing is charged.
 
 ### Prices and billing
 - Episode Factory: £18.99 a month or £149 a year. Voice Factory: £8.99 a month or £69 a year. Promo Factory Pro: £4.99 a month or £29.99 a year, or £1.99 a month or £11.99 a year in countries the World Bank does not class as high income. Photo Factory: £4.99 a month or £29.99 a year. Every price is what you pay: any VAT or sales tax is already included.
@@ -1257,10 +1257,10 @@ Write to support@local-factories.com and we answer directly.
 
 ### One device at a time
 Each subscription runs on one computer (Episode Factory, Voice Factory, Photo Factory, Legend Factory) or one device (Promo Factory Pro) at a time.
-Setting a program up again on the same computer needs nothing – it carries on by itself. To move to a different
-computer or device, open the app there and choose Move your plan here: type the email you paid with,
-then the 6-digit code that arrives (it works for 15 minutes). A plan can move three times a month; for anything more,
-write to support@local-factories.com.
+Setting a program up again on the same computer needs nothing. To move to a different
+computer or device, open the app there and choose Move your plan here, then type the code we email
+you. A plan moves for a real change of computer; if a move is ever refused, write to
+support@local-factories.com.
 
 ### What you need
 - Episode Factory, Voice Factory, Photo Factory and Legend Factory: Windows 10 or 11 and an NVIDIA RTX graphics card (20 series or newer) with 6 GB of VRAM or higher, in a PC with 16 GB of RAM. They do not run on a Mac.
@@ -1273,11 +1273,8 @@ yours or that you have permission to use.
 is lawful where you live and where you publish it.
 - Episode Factory's footage comes from Pexels and Pixabay under their own licences. Read their terms before you
 publish for money – they are the vendors' terms, not ours. Local Factories is not affiliated with them.
-- Songs: Voice Factory's music engine is made by ACE Music. Do not use
-it or its songs to imitate a real singer or artist without their consent, to train or improve another AI model, to
-mislead people about elections or public health, or for anything else its
-licence forbids
-(its Section 5 and Exhibit A). By making a song you agree to those rules.
+- Songs: do not use Make music to imitate a real singer or artist without their consent, or to mislead people
+about who made a song.
 - Use your plan yourself. Please do not share, resell or tamper with it or with the free trial.
 
 ### What you make
@@ -1347,4 +1344,4 @@ Address: https://local-factories.com/promo-factory/
 
 (Its page is the app itself, in the browser.)
 
-Promo Factory turns your shop's photos, video clips or website into a finished video ad with music, made in the browser on your phone or computer. Runs in Chrome or Edge on an Android phone or on any computer. Nothing to install. Making ads is free; Promo Factory Pro is £4.99 a month or £29.99 a year, tax included, and can be tried free for 7 days with no payment card (£1.99 a month or £11.99 a year in countries the World Bank does not class as high income). Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer. Captions are written on your device too. It fetches only the music you choose, the part that writes captions (downloaded once, the first time you add them) and – only when you type its address – your shop's web page with its pictures. When it opens it also asks our plan service for the price in your country and whether your free Pro week was used – never your photos, voice or ads.
+Promo Factory turns your shop's photos, video clips or website into a finished video ad with music, made in the browser on your phone or computer. Runs in Chrome or Edge on an Android phone or on any computer. Nothing to install. Making ads is free; Promo Factory Pro is £4.99 a month or £29.99 a year, tax included, and can be tried free for 7 days with no payment card (£1.99 a month or £11.99 a year in countries the World Bank does not class as high income). Promo Factory makes the ad in your browser: your photos, your voice and the ads you make stay on your phone or computer, and captions are written there too. It fetches only what it needs to work – the music you choose and, only when you type its address, your shop's web page with its pictures. From us it gets only your plan and the price for your country – never your photos, voice or ads.
