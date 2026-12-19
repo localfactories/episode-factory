@@ -1,18 +1,18 @@
 {
   "product": "EpisodeFactory",
-  "version": "3.9.0",
-  "date": "2026-12-18",
+  "version": "3.9.1",
+  "date": "2026-12-19",
   "applies_from": "3.9.0",
-  "file": "EpisodeFactory_update_3.9.0_2026-12-18.7z",
+  "file": "EpisodeFactory_update_3.9.1_2026-12-19.7z",
   "format": "7z",
-  "zip": "EpisodeFactory_3.9.0_2026-12-18.zip",
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.9.0_2026-12-18.7z",
-  "size": 20432499,
-  "sha256": "e69f6ea6ca42e550b1cfae88af5ba2f84a932ef54b611c791f7db92cbdfe6e2e",
-  "notes": "Updates now go in whole while Episode Factory is open: every file is put in place or none is, so a copy is never left half updated.",
+  "zip": "EpisodeFactory_3.9.1_2026-12-19.zip",
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/releases/EpisodeFactory_update_3.9.1_2026-12-19.7z",
+  "size": 20458163,
+  "sha256": "b2e83d063db45fda7f8287584de4ddd289fdbb08ced8fdc2dbcf8d5a5c12b96e",
+  "notes": "Pages stay still while work runs; the update button answers within 4 seconds.",
   "python": [
     "3.12",
     "3.14"
   ],
-  "signature": "1a8495133e884e58b3b23eefdb3ce127b40d81cdf6c2b5bb55308e1a3b27b81c057d23df1c299f9b959f4148edbc3e88c788801ed0390a71fb18dbf531b523e7bb222eb2af1b673fc0ae4c7fdef117bbe32df1e52596de240455df03b04d7316963c543c418fd8025d18ae7973155349df07b404ce9af421d6de1ee19acb46946dd83840bccf81ae1d09d353c61cb08bded8ba775868b41063b0462cfb04856f0f46c7e113577d484cad8f3016a711037d58c712935a34c439fa1924d2948d0ef9ae8c5f286ef283894685220ed816a775fba95e4968b6ed56fe03b5c872beba1b0f23ca95e2a778467677ae779664bdf44369a12ca106e865ee6efac4d68a64"
+  "signature": "48b19c57317255fde939e380feaba2c1b20079c42557fa79a81df58d9b4c017451968871f530fd7d11efd7607666fb0413b32a335a951432a94b361889bbfcae092426582a3a94eafeac6cea808b4630d2d48dc7a9f2cd83a674bb4be9c4200ca536f2c8b677a6633efad72c6fd1ac254268ec9dcfdb551c8d345666839e4768e45f7e3e502f31a493f2cd8c5a2cc97f687ec137b470182360895dc8a3664b021fec1ff1dca3c62dc774de0fa19bbceaa6ddbcccdc9114bf643882f11b4a10933d5f05ec98bf9fc8b51fedf686528aa481912a29d0cdf16d43dfb9b174232e74b880f50fb0ead688f7d289eb51023f8e6db68ee569bde600e979636fc0f51ffe"
 }
