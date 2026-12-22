@@ -152,6 +152,10 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
   .frame { border-radius: 20px; padding: 1px; background: linear-gradient(160deg, rgba(233, 182, 90, .75), rgba(255, 255, 255, .14) 38%, rgba(255, 255, 255, .07)); box-shadow: 0 60px 140px -50px #000, 0 0 0 8px rgba(10, 12, 15, .35), 0 0 180px -60px rgba(233, 182, 90, .5); }
   .player { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 19px; overflow: hidden; background: #000; cursor: pointer; }
   .player img, .player video { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .6s cubic-bezier(.2, .7, .2, 1); }
+  .player video[controls] { object-fit: contain; }   /* a film being watched is shown whole, whatever its shape (22 Dec 2026) */
+  .frame.tall { max-width: 400px; margin: 0 auto; }
+  .player.tall { aspect-ratio: 9 / 16; }              /* an app page's demo made for a phone: "tall": True beside it */
+  .player.tall .play { width: 20%; }
   .player:hover img { transform: scale(1.025); }
   .player .play { position: absolute; left: 50%; top: 50%; width: 10.8%; min-width: 54px; aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 22%; display: grid; place-items: center; color: var(--ink); background: linear-gradient(180deg, #f9d692, #e6ab4a); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), 0 14px 34px -10px rgba(0, 0, 0, .75); transition: transform .2s; }
   .player .play .ico { width: 40%; height: 40%; margin-left: 6%; }
@@ -508,7 +512,7 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
 <main class="doc">
   <p class="eyebrow">Company</p>
   <h1>Privacy</h1>
-  <p class="updated">Last updated 19 December 2026</p>
+  <p class="updated">Last updated 22 December 2026</p>
   <p class="lead">We keep almost nothing about you. Our apps do their work on your own device: your scripts, stories,
   voices, photos, recordings and finished work stay with you and never come to us.</p>
   <p>For the work itself, Episode Factory searches the footage libraries with a few words from your script (never the
@@ -517,8 +521,8 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
 
   <h2>What we keep, and why</h2>
   <ul>
-    <li><strong>If you only try our apps</strong> &ndash; nothing that tells us who you are; only what keeps each free
-    trial fair.</li>
+    <li><strong>If you only install or try our apps</strong> &ndash; nothing that tells us who you are; only what keeps
+    each free trial and our downloads fair.</li>
     <li><strong>If you subscribe</strong> &ndash; the email you paid with and your plan's details, so your plan works
     and your payment is right.</li>
     <li><strong>When you agree to our terms</strong> &ndash; which version you agreed to and when. It is kept with your
@@ -549,10 +553,12 @@ if (location.protocol === "http:" && /(^|\.)local-factories\.com$/.test(location
     <li>The amounts you paid: six years, because the law asks us to keep our accounts.</li>
     <li>What keeps free trials fair and stops misuse: two years at most, then it is forgotten.</li>
     <li>A code we email you, and a visit to My plan: a short while, then they are gone.</li>
-    <li>Your messages to us: the automatic assistant keeps nothing of a question once it has answered it. The email
-    itself stays in our mailbox only while we need it to help you.</li>
-    <li>A problem you report: your own words and your email address are kept with it, only so we can fix it and tell
-    you when it is fixed. They are removed by themselves 14 days after that, or after
+    <li>Your messages to us: the email stays in our mailbox only while we need it to help you. The automatic assistant
+    itself keeps no list of questions. Its first answer is written by an outside service we use, which keeps your message
+    and its answer for about 30 days, to keep the service safe, then removes them by itself; longer only if misuse has
+    to be looked into or the law asks for it.</li>
+    <li>A problem or a wish you send us: your own words, our answers and your email address are kept with it, only so we can act on it
+    and can write to you when it is done. They are removed by themselves 14 days after that, or after
     90 days if the problem is still open.</li>
   </ul>
 
