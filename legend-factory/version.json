@@ -1,18 +1,18 @@
 {
   "applies_from": "1.0.4",
-  "date": "2026-12-19",
-  "file": "LegendFactory_update_1.0.5_2026-12-19.7z",
+  "date": "2026-12-24",
+  "file": "LegendFactory_update_1.0.6_2026-12-24.7z",
   "format": "7z",
-  "notes": "Pages stay still while a film is made; the update button answers within 4 seconds; the newest voice part.",
+  "notes": "The empty place behind a story is painted without strangers in it. Small safety repairs.",
   "product": "LegendFactory",
   "python": [
     "3.12",
     "3.14"
   ],
-  "sha256": "47590f951361b292ba7d34acc7b105aab8f71db3df6ce65d0e8c817277ce391a",
-  "signature": "70714d17ab616fa0f80842f6333a17bcba9e97e652f94316e3603c0455aa419510076c8fac515272c534f9417ab21ded1420d9040ff4bdeb159f8b63d7a0fe969ce32f27841508a10488c768c87669f16f9c40c7c951e05529c308d454a36b4b4a75a08f0467453dcf3e676b24511b71e37b4f8e053e5c9ed1d6467b17b52e65d4598f225052f529e62c7d65e4b61553cde5bf6bbe58d16164925f6dcf6a5fdf2faebfbbdddb07e180234620bbd6b9a71f523f979a46c1add89cf85dc698a72c4d65c8e5d60c13c2bc591829045a18e90104aa2691e3314ea0dc40daf9e13716ecd2e03a06c968ee1031f1de3761e83e9d16cb0b69bad62939b6af9ec856804a",
-  "size": 62690275,
-  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/legend-factory/releases/LegendFactory_update_1.0.5_2026-12-19.7z",
-  "version": "1.0.5",
-  "zip": "LegendFactory_1.0.5_2026-12-19.zip"
+  "sha256": "486b392b01622188244108295aed24581876d77efc7dd74fd5f953c415d7a23d",
+  "signature": "5648d02bde9007cc73e59e50c8ece3beaa4a79694b118e65a5b6b89f6b89d1e771ded22cfebbe24c4eaf440e93885a770317f30caa3a3ae87e64281b0683e3d7a6dcfb15297c8a83c9a7356a2e4d20be756cda93b29fc9d919991dd91f1bad23b9405a7e83f4d31aa895ed26be235fbb1be428884a4b729227dc220d2653e798f6164a9f059eb772671f14c88823417f624ec09820ba228a143e5a40e5d5505be7ec7277c8f53625747b4f0ced582881432c70271b86c4c9ed6a466038a0f573220dbe02e1f6873a949e014a1e4e0de9fbfe718e1dbafdca6167fb82b887c14d3283dad1c726b41b51fe3ef281412a59258ff437e5bc633da79100d0189db436",
+  "size": 63342707,
+  "url": "https://raw.githubusercontent.com/localfactories/episode-factory/main/legend-factory/releases/LegendFactory_update_1.0.6_2026-12-24.7z",
+  "version": "1.0.6",
+  "zip": "LegendFactory_1.0.6_2026-12-24.zip"
 }
